@@ -1,0 +1,46 @@
+
+
+DTP PMC and Project Lead Meeting Minutes: November 4, 2008
+==========================================================
+
+← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+
+Contents
+--------
+
+*   [1 Attendees](#Attendees)
+*   [2 Regrets](#Regrets)
+*   [3 Agenda](#Agenda)
+*   [4 Minutes](#Minutes)
+*   [5 Action Items](#Action-Items)
+
+Attendees
+---------
+
+*   Brian Fitzpatrick
+*   Linda Chan
+*   Sheila Sholars
+*   Brian Payton
+*   Larry Dunnell
+*   Der Ping Chou
+*   Emily Kapner
+*   Hung Hsi
+*   John Graham
+
+Regrets
+-------
+
+Agenda
+------
+
+*   TBD
+*   \[Weekly Nag\] We are at X bugs with no target milestone set that need to be dispositioned. Please keep at this list daily if at all possible. [\[Here's the query.](http://tinyurl.com/6robrj)\]
+*   Sub-project status (from team leads)
+*   Open discussion
+
+Minutes
+-------
+
+Action Items
+------------
+

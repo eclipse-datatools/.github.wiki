@@ -1,0 +1,43 @@
+
+
+DTP PMC and Project Lead Meeting Minutes: May 18, 2009
+======================================================
+
+← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+
+Contents
+--------
+
+*   [1 Attendees](#Attendees)
+*   [2 Regrets](#Regrets)
+*   [3 Agenda](#Agenda)
+*   [4 Minutes](#Minutes)
+*   [5 Action Items](#Action-Items)
+
+Attendees
+---------
+
+*   Linda Chan
+*   John Graham
+*   Brian Payton
+*   Emily Kapner
+*   Hemant Kolwalkar
+*   Larry Dunnell
+
+Regrets
+-------
+
+Agenda
+------
+
+*   Decision to postpone bug petitions for RC1 to RC2.
+*   Status
+*   Only three bugs with no TM.
+*   Open discussion
+
+Minutes
+-------
+
+Action Items
+------------
+

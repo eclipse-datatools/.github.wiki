@@ -1,0 +1,29 @@
+
+
+DTP Connectivity Project Committers Meeting Minutes: January to June, 2008
+==========================================================================
+
+← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+
+Description
+-----------
+
+A weekly meeting of the committers on the DTP Connectivity project. Please contact [dtp-connect-dev@eclipse.org](mailto:dtp-connect-dev@eclipse.org) for more details.
+
+Minutes
+-------
+
+*   [January 28, 2008](/DTP_Connectivity_Project_Committers_Meeting_Minutes:_January_28,_2008 "DTP Connectivity Project Committers Meeting Minutes: January 28, 2008")
+*   [February 11, 2008](/DTP_Connectivity_Project_Committers_Meeting_Minutes:_February_11,_2008 "DTP Connectivity Project Committers Meeting Minutes: February 11, 2008")
+*   [February 25, 2008](/DTP_Connectivity_Project_Committers_Meeting_Minutes:_February_25,_2008 "DTP Connectivity Project Committers Meeting Minutes: February 25, 2008")
+*   [March 24, 2008](/DTP_Connectivity_Project_Committers_Meeting_Minutes:_March_24,_2008 "DTP Connectivity Project Committers Meeting Minutes: March 24, 2008")
+*   [April 7, 2008](/DTP_Connectivity_Project_Committers_Meeting_Minutes:_April_7,_2008 "DTP Connectivity Project Committers Meeting Minutes: April 7, 2008")
+*   [April 14, 2008](/DTP_Connectivity_Project_Committers_Meeting_Minutes:_April_14,_2008 "DTP Connectivity Project Committers Meeting Minutes: April 14, 2008")
+*   [April 21, 2008](/DTP_Connectivity_Project_Committers_Meeting_Minutes:_April_21,_2008 "DTP Connectivity Project Committers Meeting Minutes: April 21, 2008")
+*   [April 28, 2008](/DTP_Connectivity_Project_Committers_Meeting_Minutes:_April_28,_2008 "DTP Connectivity Project Committers Meeting Minutes: April 28, 2008")
+*   [May 5, 2008](/DTP_Connectivity_Project_Committers_Meeting_Minutes:_May_5,_2008 "DTP Connectivity Project Committers Meeting Minutes: May 5, 2008")
+*   [May 12, 2008](/DTP_Connectivity_Project_Committers_Meeting_Minutes:_May_12,_2008 "DTP Connectivity Project Committers Meeting Minutes: May 12, 2008")
+*   [June 2, 2008](/DTP_Connectivity_Project_Committers_Meeting_Minutes:_June_2,_2008 "DTP Connectivity Project Committers Meeting Minutes: June 2, 2008")
+*   [June 16, 2008](/DTP_Connectivity_Project_Committers_Meeting_Minutes:_June_16,_2008 "DTP Connectivity Project Committers Meeting Minutes: June 16, 2008")
+*   [June 30, 2008](/DTP_Connectivity_Project_Committers_Meeting_Minutes:_June_30,_2008 "DTP Connectivity Project Committers Meeting Minutes: June 30, 2008")
+
