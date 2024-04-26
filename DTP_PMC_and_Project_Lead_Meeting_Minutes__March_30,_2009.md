@@ -1,0 +1,52 @@
+
+
+DTP PMC and Project Lead Meeting Minutes: March 30, 2009
+========================================================
+
+← [Back to DTP PMC and Project Lead Meeting page](./DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+
+Contents
+--------
+
+*   [1 Attendees](#Attendees)
+*   [2 Regrets](#Regrets)
+*   [3 Agenda](#Agenda)
+*   [4 Minutes](#Minutes)
+*   [5 Action Items](#Action-Items)
+
+Attendees
+---------
+
+*   Brian Fitzpatrick
+*   John Graham
+*   Emily Kapner
+*   Linda Chan
+
+*   Larry Dunnell
+*   Hung Hsi
+*   Hemant Kolwalkar
+
+Regrets
+-------
+
+*   Brian Payton (meeting conflict)
+
+Agenda
+------
+
+*   Need help with some bizarre installation issues being reported against Ganymede: [bug 270124](https://bugs.eclipse.org/270124), [bug 267183](https://bugs.eclipse.org/267183)
+*   Quick update on SQL Dev refactoring [bug 252005](https://bugs.eclipse.org/252005)\- Brian P sends his apologies but will try to look at it today
+*   EclipseCon Thoughts/Impressions
+    *   DTP sessions
+    *   News (Amazon Web Services tooling plans)
+    *   Other...
+*   Status
+*   \[Weekly Nag\] We are at ~15 bugs with no target milestone set that need to be dispositioned. Please keep at this list daily if at all possible. [\[Here's the query.](http://tinyurl.com/6robrj)\]
+*   Open discussion
+
+Minutes
+-------
+
+Action Items
+------------
+

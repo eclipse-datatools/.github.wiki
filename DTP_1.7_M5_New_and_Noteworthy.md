@@ -3,7 +3,7 @@
 DTP 1.7 M5 New and Noteworthy
 =============================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
 This page documents a few of the things we think are New & Noteworthy for the DTP 1.7 (Galileo) M5 milestone release.
 

@@ -3,7 +3,7 @@
 DTP 1.7 M7 New and Noteworthy
 =============================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
 This page documents a few of the things we think are New & Noteworthy for the DTP 1.7 (Galileo) M7 milestone release.
 
@@ -63,6 +63,6 @@ In prior releases, the order of columns in the SQL Results View has been static.
 
 ### Other Milestone New & Noteworthies
 
-*   [Galileo (1.7) M5 New and Noteworthy](/DTP_1.7_M5_New_and_Noteworthy "DTP 1.7 M5 New and Noteworthy")
-*   [Galileo (1.7) M6 New and Noteworthy](/DTP_1.7_M6_New_and_Noteworthy "DTP 1.7 M6 New and Noteworthy")
+*   [Galileo (1.7) M5 New and Noteworthy](./DTP_1.7_M5_New_and_Noteworthy "DTP 1.7 M5 New and Noteworthy")
+*   [Galileo (1.7) M6 New and Noteworthy](./DTP_1.7_M6_New_and_Noteworthy "DTP 1.7 M6 New and Noteworthy")
 
