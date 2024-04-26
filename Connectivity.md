@@ -3,7 +3,7 @@
 Connectivity
 ============
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
   
 
@@ -83,40 +83,40 @@ _ODA Overview Document_ \[[HTML](https://www.eclipse.org/datatools/project_conne
 
 _ODA API Use Cases_
 
-*   [Creating a Custom ODA Data Source](/Use_Case_-_Create_a_Custom_ODA_Data_Source "Use Case - Create a Custom ODA Data Source")
-*   [Extending an ODA Runtime Driver](/Use_Case_-_Extending_an_ODA_Runtime_Driver "Use Case - Extending an ODA Runtime Driver")
-*   [Consuming ODA Data Sources](/Use_Case_-_Consuming_ODA_Data_Sources "Use Case - Consuming ODA Data Sources")
+*   [Creating a Custom ODA Data Source](./Use_Case_-_Create_a_Custom_ODA_Data_Source "Use Case - Create a Custom ODA Data Source")
+*   [Extending an ODA Runtime Driver](./Use_Case_-_Extending_an_ODA_Runtime_Driver "Use Case - Extending an ODA Runtime Driver")
+*   [Consuming ODA Data Sources](./Use_Case_-_Consuming_ODA_Data_Sources "Use Case - Consuming ODA Data Sources")
 
 Developer Documentation
 -----------------------
 
-[Connectivity framework developer documentation](/Connectivity_Developer_Documentation "Connectivity Developer Documentation")
+[Connectivity framework developer documentation](./Connectivity_Developer_Documentation "Connectivity Developer Documentation")
 
 Usability
 ---------
 
-Help improve the DTP user experience by telling us what you like and don't like about using the DTP connectivity layer on the [connectivity usability discussion page](/Connectivity:Usability "Connectivity:Usability").
+Help improve the DTP user experience by telling us what you like and don't like about using the DTP connectivity layer on the [connectivity usability discussion page](./Connectivity_Usability "Connectivity:Usability").
 
 We have started to do some planning and design to address many of the items brought up during the usability discussion. The first document generated during this process is the High Level Plan, and that will be followed up with other documents as planning and design continue.
 
 ### Documents
 
-[High Level Plan for DTP Usability](/Connectivity:Usability:HighLevelPlan "Connectivity:Usability:HighLevelPlan")
+[High Level Plan for DTP Usability](./Connectivity_Usability_HighLevelPlan "Connectivity:Usability:HighLevelPlan")
 
-[High Level Design for DTP Usability](/Connectivity:Usability:High_Level_Design "Connectivity:Usability:High Level Design")
+[High Level Design for DTP Usability](./Connectivity_Usability_High_Level_Design "Connectivity:Usability:High Level Design")
 
-[Final discussion page for Ganymede Connectivity usability changes](/Connectivity_Usability_Ganymede "Connectivity Usability Ganymede")
+[Final discussion page for Ganymede Connectivity usability changes](./Connectivity_Usability_Ganymede "Connectivity Usability Ganymede")
 
 Release Planning
 ----------------
 
 ### Connectivity Europa Features
 
-[Discussion page for Europa Connectivity features](/Connectivity_Europa_Features "Connectivity Europa Features")
+[Discussion page for Europa Connectivity features](./Connectivity_Europa_Features "Connectivity Europa Features")
 
 ### Connectivity Callisto Features
 
-[Discussion page for Callisto Connectivity features](/Connectivity_Callisto_Features "Connectivity Callisto Features")
+[Discussion page for Callisto Connectivity features](./Connectivity_Callisto_Features "Connectivity Callisto Features")
 
 Committers
 ----------
