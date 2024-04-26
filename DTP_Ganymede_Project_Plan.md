@@ -79,7 +79,7 @@ Ganymede, like Europa, is designed to shrink the lag time between platform miles
 Summary Timeline
 ----------------
 
-![Dtp ganymede timeline summary.gif](https://raw.githubusercontent.com/eclipse-datatools/master/docs/images/Dtp_ganymede_timeline_summary.gif)
+![Dtp ganymede timeline summary.gif](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Dtp_ganymede_timeline_summary.gif)
 
 Target Operating Environments
 -----------------------------

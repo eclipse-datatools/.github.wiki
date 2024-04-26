@@ -58,7 +58,7 @@ Rampdown Cycles
 
 ### Summary
 
-![DTP 1.6 Rampdown.jpg](https://raw.githubusercontent.com/eclipse-datatools/master/docs/images/DTP_1.6_Rampdown.jpg)
+![DTP 1.6 Rampdown.jpg](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/DTP_1.6_Rampdown.jpg)
 
 ### DTP 1.6RC0(M7): May 5 (Monday)
 

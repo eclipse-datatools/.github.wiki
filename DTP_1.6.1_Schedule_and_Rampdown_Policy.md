@@ -39,7 +39,7 @@ Schedule
 *   1.6.1 Release - September 24, 2008
     *   Ganymede SR1 release train as a +1 project. Those dates are [\[here](http://wiki.eclipse.org/Ganymede#Coordinated_Service_Releases_.28Proposed.29)\].
 
-![1.6.1 calendar 20080820.jpg](https://raw.githubusercontent.com/eclipse-datatools/master/docs/images/1.6.1_calendar_20080820.jpg)
+![1.6.1 calendar 20080820.jpg](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/1.6.1_calendar_20080820.jpg)
 
 Things to Keep in Mind
 ----------------------
