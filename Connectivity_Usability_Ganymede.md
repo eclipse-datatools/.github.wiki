@@ -24,7 +24,7 @@ Over the course of the last three months, we've asked for feedback from the comm
 
 As we approach the DTP 1.6M7 milestone and now that we've had time to consider some of the feedback we received at EclipseCon 2008, I wanted to document "the plan" for what is going to make it into the DTP 1.6 release.
 
-If you want to look at some of the prior discussion that has gone on, you can click here: [Connectivity:Usability:High\_Level\_Design](/Connectivity:Usability:High_Level_Design "Connectivity:Usability:High Level Design")
+If you want to look at some of the prior discussion that has gone on, you can click here: [Connectivity:Usability:High\_Level\_Design](./Connectivity_Usability_High_Level_Design "Connectivity:Usability:High Level Design")
 
 ### The Plan
 
@@ -40,7 +40,7 @@ You have until Friday, April 11 to submit comments. On Monday, April, 14, I will
 
 For the past few releases (0.9, 1.0, and 1.5), the Driver Drop-down list has provided a simple combo box with a sorted list of all available drivers or a filtered list, and a "..." button that opens the Driver Definitions dialog (basically the Driver Definitions preference page hosted on a dialog), where users can create their own drivers, manipulate existing drivers, and so on.
 
-[![Drop-downs-revised.JPG](/images/f/fa/Drop-downs-revised.JPG)](/File:Drop-downs-revised.JPG)
+![Drop-downs-revised.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Drop-downs-revised.JPG)
 
 The Ganymede version of the Driver Combo box makes the buttons to the right of the combo box a toolbar, which provides some nice functionality for free and easier addition of buttons in the future should we need them. There are two buttons:
 
@@ -59,11 +59,12 @@ However, there was a call from the community to streamline the wizard to simplif
 
 So we've combined the Name/Description page with the Profile Type selection page at the beginning of the wizard. This also allows us to provide a default name for the new profile that can then be edited in the case that a profile with that name already exists.
 
-[![Newcpwizard-profiletype-profilename-page.JPG](/images/c/c2/Newcpwizard-profiletype-profilename-page.JPG)](/File:Newcpwizard-profiletype-profilename-page.JPG)
+[![Newcpwizard-profiletype-profilename-page.JPG](./images/Newcpwizard-profiletype-profilename-page.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Newcpwizard-profiletype-profilename-page.JPG)
 
 Also, at the top of this wizard there is a text box. This is similar to the text box on top of the preference dialog where you can filter which preference pages you see, allowing the user to simply filter the profile type they want... For example, typing "D" provides the following:
 
-[![Newcpwizard-profiletype-profilename-page-filtered.JPG](/images/a/a6/Newcpwizard-profiletype-profilename-page-filtered.JPG)](/File:Newcpwizard-profiletype-profilename-page-filtered.JPG)
+[![Newcpwizard-profiletype-profilename-page-filtered.JPG](./images/Newcpwizard-profiletype-profilename-page-filtered.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Newcpwizard-profiletype-profilename-page-filtered.JPG)
+
 
 #### Profile Details Page (Page 2 of New Connection Profile Wizard)
 
@@ -71,13 +72,13 @@ And we've moved the Auto-connect checkboxes from the Name/Description page to th
 
 Also, we've broken the "auto-connect" functionality into two separate parts. If the user wants to auto-connect every time the workbench is started, they can select "auto-connect at startup". If they want the profile to connect when they are done with the wizard, they can select "auto-connect at finish". And they can obviously click both. This gives them finer-grain control over when they actually want the profile to connect.
 
-[![Newcpwizard-profiledetails.JPG](/images/6/6d/Newcpwizard-profiledetails.JPG)](/File:Newcpwizard-profiledetails.JPG)
+[![Newcpwizard-profiledetails.JPG](./images/Newcpwizard-profiledetails.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Newcpwizard-profiledetails.JPG)
 
 #### Profile Summary Page (Page 3 of New Connection Profile Wizard)
 
 The profile summary page has not changed for this release. We debated adding the auto-connect checkboxes on the summary page, but have instead chosen to put them on the details page (page 2).
 
-[![Newcpwizard-summary.JPG](/images/3/39/Newcpwizard-summary.JPG)](/File:Newcpwizard-summary.JPG)
+[![Newcpwizard-summary.JPG](./images/Newcpwizard-summary.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Newcpwizard-summary.JPG)
 
 ### Part 3 -- The Driver Definitions Dialog and Preference Page
 
@@ -99,19 +100,19 @@ We've boiled the process down quite a bit.
 
 So the first tab of the new dialog allows you to specify the type of driver you're creating and give it a name.
 
-[![Newdriverdialog-tab1.JPG](/images/d/d5/Newdriverdialog-tab1.JPG)](/File:Newdriverdialog-tab1.JPG)
+[![Newdriverdialog-tab1.JPG](./images/Newdriverdialog-tab1.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Newdriverdialog-tab1.JPG)
 
 The second tab of the new dialog allows you to specify the locations of the jars. (Note that if a jar list is not required, this tab will not appear. Not really a case for JDBC database profiles, but is a case for other uses of drivers.)
 
-[![Newdriverdialog-tab2.JPG](/images/2/23/Newdriverdialog-tab2.JPG)](/File:Newdriverdialog-tab2.JPG)
+[![Newdriverdialog-tab2.JPG](./images/Newdriverdialog-tab2.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Newdriverdialog-tab2.JPG)
 
 And the third tab of the new dialog allows you to customize the properties for the driver definition.
 
-[![Newdriverdialog-tab3.JPG](/images/5/5d/Newdriverdialog-tab3.JPG)](/File:Newdriverdialog-tab3.JPG)
+[![Newdriverdialog-tab3.JPG](./images/Newdriverdialog-tab3.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Newdriverdialog-tab3.JPG)
 
 Here's a screen shot of the dialog in "edit" mode.
 
-[![Editdriverdialog.JPG](/images/8/8c/Editdriverdialog.JPG)](/File:Editdriverdialog.JPG)
+[![Editdriverdialog.JPG](./images/Editdriverdialog.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Editdriverdialog.JPG)
 
 #### New/Edit Driver Preferences
 
@@ -124,5 +125,5 @@ As noted earlier, managing the list of driver definitions falls to the driver pr
 
 The major difference between this version and previous versions is that we've gotten rid of the tree, which was painful to navigate, and replaced it with a table. The table has sortable columns and filter combo boxes at the top to allow you to narrow your focus.
 
-[![Newdriverprefs.JPG](/images/3/3f/Newdriverprefs.JPG)](/File:Newdriverprefs.JPG)
+[![Newdriverprefs.JPG](./images/Newdriverprefs.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Newdriverprefs.JPG)
 

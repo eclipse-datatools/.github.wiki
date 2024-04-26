@@ -111,7 +111,7 @@ If you have feedback, please either add it to the "Comments" section at the end 
 Comments
 ========
 
-[High Level Design for DTP Usability - Comments](/Connectivity:Usability:High_Level_Design_Comments "Connectivity:Usability:High Level Design Comments")
+[High Level Design for DTP Usability - Comments](./Connectivity_Usability_High_Level_Design_Comments "Connectivity:Usability:High Level Design Comments")
 
 Comments should go on the above page link and we will integrate them in with the design document. Please remember to note your comments in brackets, such as <BrianF>My comments...</BrianF> so we can keep track of different threads. Any comments that are sent in to the newsgroup or mailing lists may be paraphrased and reposted on the Comments page and be integrated into the document also.
 

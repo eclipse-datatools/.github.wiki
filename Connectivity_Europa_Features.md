@@ -3,9 +3,9 @@
 Connectivity Europa Features
 ============================
 
-← [Back to Connectivity Main Page](/Connectivity "Connectivity")
+← [Back to Connectivity Main Page](./Connectivity "Connectivity")
 
-← [Back to DTP 1.5 Project Plan](/DTP_1.5_Project_Plan "DTP 1.5 Project Plan")
+← [Back to DTP 1.5 Project Plan](./DTP_1.5_Project_Plan "DTP 1.5 Project Plan")
 
 This page details the release plan for the Europa release.
 
@@ -37,7 +37,7 @@ This section details the goals and feature work to be completed for the Europa r
 
 ### Europa Specific Requirements
 
-These are derived from the [Europa release requirements](/Europa_Simultaneous_Release#Requirements_For_Participation "Europa Simultaneous Release")
+These are derived from the [Europa release requirements](https://wiki.eclipse.org/Europa_Simultaneous_Release#Requirements_For_Participation "Europa Simultaneous Release")
 
 *   Separate runtime and SDK feature sets
     
@@ -79,7 +79,7 @@ Note: API changes must be completed by **M6**
 *   Integrate with ConnectionInfo connection factories
 *   Investigate whether or not driver definition templates may be simplified (i.e. remove vendor specific driver definitions)
 
-The [proposed solution](/Proposed_solution "Proposed solution").
+The [proposed solution](./Proposed_solution "Proposed solution").
 
 Slightly related:
 
