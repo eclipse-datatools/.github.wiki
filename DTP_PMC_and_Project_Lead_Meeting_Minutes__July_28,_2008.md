@@ -1,0 +1,49 @@
+
+
+DTP PMC and Project Lead Meeting Minutes: July 28, 2008
+=======================================================
+
+← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+
+Contents
+--------
+
+*   [1 Attendees](#Attendees)
+*   [2 Regrets](#Regrets)
+*   [3 Agenda](#Agenda)
+*   [4 Minutes](#Minutes)
+*   [5 Action Items](#Action-Items)
+
+Attendees
+---------
+
+*   Brian Fitzpatrick
+*   Larry Dunnell
+*   Brian Payton
+*   Emily Kapner
+*   Sheila Sholars
+*   John Graham
+*   Linda Chan
+
+Regrets
+-------
+
+*   Hung Hsi
+*   Der Ping Chou
+
+Agenda
+------
+
+*   1.6.1 M1 rampdown in DTP\_1\_6\_1\_M1_Branch, but M2 development continues in HEAD
+    *   Remember that any fixes approved for M1 should also go into HEAD (unless there's good reasons not to do so)
+*   Reminder to please work on a scrubbing pass through Bugzilla
+*   \[Weekly Nag\] We are at 30+ bugs with no target milestone set that need to be dispositioned. Please keep at this list daily if at all possible. [\[Here's the query.](http://tinyurl.com/6robrj)\]
+*   Sub-project status (from team leads)
+*   Open discussion
+
+Minutes
+-------
+
+Action Items
+------------
+

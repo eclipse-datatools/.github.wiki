@@ -1,0 +1,48 @@
+
+
+DTP PMC and Project Lead Meeting Minutes: February 25, 2008
+===========================================================
+
+← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+
+Contents
+--------
+
+*   [1 Attendees](#Attendees)
+*   [2 Regrets](#Regrets)
+*   [3 Agenda](#Agenda)
+*   [4 Minutes](#Minutes)
+*   [5 Action Items](#Action-Items)
+
+Attendees
+---------
+
+*   John Graham
+*   Hung Hsi
+*   Larry Dunnell
+*   Linda Chan
+*   Brian Fitzpatrick
+*   Brian Payton
+
+Regrets
+-------
+
+*   Sheila Sholars
+*   Der-Ping Chou
+
+Agenda
+------
+
+*   DTP 1.5.2 status
+*   DTP build transition update
+*   Review of [bugs with no target milestone set](https://bugs.eclipse.org/bugs/buglist.cgi?query_format=advanced&short_desc_type=allwordssubstr&short_desc=&classification=DataTools&product=Data+Tools&target_milestone=---&long_desc_type=allwordssubstr&long_desc=&bug_file_loc_type=allwordssubstr&bug_file_loc=&status_whiteboard_type=allwordssubstr&status_whiteboard=&keywords_type=allwords&keywords=&bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&emailtype1=substring&email1=&emailtype2=substring&email2=&bugidtype=include&bug_id=&votes=&chfieldfrom=&chfieldto=Now&chfieldvalue=&cmdtype=doit&order=Reuse+same+sort+as+last+time&field0-0-0=noop&type0-0-0=noop&value0-0-0=).
+*   Open discussion
+
+Minutes
+-------
+
+*   Announcements from agenda
+
+Action Items
+------------
+
