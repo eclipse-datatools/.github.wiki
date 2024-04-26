@@ -1,0 +1,49 @@
+
+
+DTP PMC and Project Lead Meeting Minutes: November 24, 2008
+===========================================================
+
+← [Back to DTP PMC and Project Lead Meeting page](./DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+
+Contents
+--------
+
+*   [1 Attendees](#Attendees)
+*   [2 Regrets](#Regrets)
+*   [3 Agenda](#Agenda)
+*   [4 Minutes](#Minutes)
+*   [5 Action Items](#Action-Items)
+
+Attendees
+---------
+
+*   Brian Fitzpatrick
+*   John Graham
+*   Hemant Kolwalkar
+*   Brian Payton
+*   Linda Chan
+
+Regrets
+-------
+
+*   Emily Kapner
+*   Larry Dunnell
+*   Hung Hsi
+*   Sheila Sholars
+*   Der Ping Chou
+
+Agenda
+------
+
+*   Deadline for EclipseCon 2009 presentations is Friday!! (Was moved from Today - Friday 11/28 at 5pm PST)
+*   ESE Update
+*   \[Weekly Nag\] We are at ~25 bugs with no target milestone set that need to be dispositioned. Please keep at this list daily if at all possible. [\[Here's the query.](http://tinyurl.com/6robrj)\]
+*   Sub-project status (from team leads)
+*   Open discussion
+
+Minutes
+-------
+
+Action Items
+------------
+
