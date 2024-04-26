@@ -1,0 +1,214 @@
+
+
+DTP Ganymede Map File Index
+===========================
+
+← [Back to DTP Release Engineering](./DTP_Releng "DTP Releng")
+
+Introduction
+------------
+
+This document lists the map files in which specific plug-ins appear. The intention is guide DTP committers when updating map files for new plug-in tags.
+
+Index
+-----
+
+*   javax.wsdl
+    *   enablement-plugins.map
+*   javax.xml
+    *   enablement-plugins.map
+*   net.sourceforge.lpg.lpgjavaruntime
+    *   sqldevtools-plugins.map
+*   org.apache.xerces
+    *   enablement-plugins.map
+*   org.apache.xml.resolver
+    *   enablement-plugins.map
+*   org.apache.xml.serializer
+    *   enablement-plugins.map
+*   org.eclipse.datatools.connectivity
+    *   connectivity-plugins.map
+*   org.eclipse.datatools.connectivity.apache.derby
+    *   enablement-plugins.map
+*   org.eclipse.datatools.connectivity.apache.derby.dbdefinition
+    *   enablement-plugins.map
+*   org.eclipse.datatools.connectivity.apache.derby.ui
+    *   enablement-plugins.map
+*   org.eclipse.datatools.connectivity.db.generic
+    *   enablement-plugins.map
+*   org.eclipse.datatools.connectivity.db.generic.ui
+    *   enablement-plugins.map
+*   org.eclipse.datatools.connectivity.dbdefinition.genericJDBC
+    *   enablement-plugins.map
+*   org.eclipse.datatools.connectivity.oda
+    *   connectivity-plugins.map
+*   org.eclipse.datatools.connectivity.oda.consumer
+    *   connectivity-plugins.map
+*   org.eclipse.datatools.connectivity.oda.design
+    *   connectivity-plugins.map
+*   org.eclipse.datatools.connectivity.oda.design.ui
+    *   connectivity-plugins.map
+*   org.eclipse.datatools.connectivity.oda.flatfile
+    *   connectivity-plugins.map
+*   org.eclipse.datatools.connectivity.oda.flatfile.ui
+    *   connectivity-plugins.map
+*   org.eclipse.datatools.connectivity.oda.profile
+    *   connectivity-plugins.map
+*   org.eclipse.datatools.connectivity.oda.template.ui
+    *   connectivity-plugins.map
+*   org.eclipse.datatools.connectivity.sqm.core
+    *   connectivity-plugins.map
+*   org.eclipse.datatools.connectivity.sqm.core.ui
+    *   connectivity-plugins.map
+*   org.eclipse.datatools.connectivity.sqm.server.ui
+    *   connectivity-plugins.map
+*   org.eclipse.datatools.connectivity.ui
+    *   connectivity-plugins.map
+*   org.eclipse.datatools.connectivity.ui.dse
+    *   connectivity-plugins.map
+*   org.eclipse.datatools.connectivity.ui.templates
+    *   connectivity-plugins.map
+*   org.eclipse.datatools.enablement.finfo
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.hsqldb
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.hsqldb.dbdefinition
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.hsqldb.ui
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.ibm.db2.iseries
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.ibm.db2.iseries.dbdefinition
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.ibm.db2.iseries.ui
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.ibm.db2.luw
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.ibm.db2.luw.dbdefinition
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.ibm.db2.luw.ui
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.ibm.db2.zseries
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.ibm.db2.zseries.dbdefinition
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.ibm.db2.zseries.ui
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.ibm.informix
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.ibm.informix.dbdefinition
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.ibm.informix.ui
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.ibm.ui
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.jdt.classpath
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.msft.sqlserver
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.msft.sqlserver.dbdefinition
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.msft.sqlserver.ui
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.mysql
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.mysql.dbdefinition
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.mysql.ui
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.oda.ws
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.oda.ws.ui
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.oda.xml
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.oda.xml.ui
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.oracle
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.oracle.dbdefinition
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.oracle.ui
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.postgresql
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.postgresql.dbdefinition
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.postgresql.ui
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.sap.maxdb
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.sap.maxdb.dbdefinition
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.sap.maxdb.ui
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.sybase
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.sybase.asa
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.sybase.asa.models
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.sybase.ase.dbdefinition
+    *   enablement-plugins.map
+*   org.eclipse.datatools.enablement.sybase.ase.profile
+    *   enablement-plugins.map
+*   org.eclipse.datatools.help
+    *   connectivity-plugins.map
+*   org.eclipse.datatools.modelbase.dbdefinition
+    *   modelbase-plugins.map
+*   org.eclipse.datatools.modelbase.derby
+    *   enablement-plugins.map
+*   org.eclipse.datatools.modelbase.sql
+    *   modelbase-plugins.map
+*   org.eclipse.datatools.modelbase.sql.edit
+    *   modelbase-plugins.map
+*   org.eclipse.datatools.modelbase.sql.query
+    *   modelbase-plugins.map
+*   org.eclipse.datatools.modelbase.sql.query.edit
+    *   modelbase-plugins.map
+*   org.eclipse.datatools.modelbase.sql.xml.query
+    *   modelbase-plugins.map
+*   org.eclipse.datatools.oda.cshelp
+    *   connectivity-plugins.map
+*   org.eclipse.datatools.sqltools.common.ui
+    *   sqldevtools-plugins.map
+*   org.eclipse.datatools.sqltools.data.core
+    *   sqldevtools-plugins.map
+*   org.eclipse.datatools.sqltools.data.ui
+    *   sqldevtools-plugins.map
+*   org.eclipse.datatools.sqltools.db.derby
+    *   enablement-plugins.map
+*   org.eclipse.datatools.sqltools.db.generic
+    *   enablement-plugins.map
+*   org.eclipse.datatools.sqltools.ddlgen.ui
+    *   sqldevtools-plugins.map
+*   org.eclipse.datatools.sqltools.debugger.core
+    *   sqldevtools-plugins.map
+*   org.eclipse.datatools.sqltools.editor.core
+    *   sqldevtools-plugins.map
+*   org.eclipse.datatools.sqltools.parsers.sql
+    *   sqldevtools-plugins.map
+*   org.eclipse.datatools.sqltools.parsers.sql.lexer
+    *   sqldevtools-plugins.map
+*   org.eclipse.datatools.sqltools.parsers.sql.query
+    *   sqldevtools-plugins.map
+*   org.eclipse.datatools.sqltools.parsers.sql.xml.query
+    *   sqldevtools-plugins.map
+*   org.eclipse.datatools.sqltools.plan
+    *   sqldevtools-plugins.map
+*   org.eclipse.datatools.sqltools.result
+    *   sqldevtools-plugins.map
+*   org.eclipse.datatools.sqltools.routineeditor
+    *   sqldevtools-plugins.map
+*   org.eclipse.datatools.sqltools.sql
+    *   sqldevtools-plugins.map
+*   org.eclipse.datatools.sqltools.sqlbuilder
+    *   sqldevtools-plugins.map
+*   org.eclipse.datatools.sqltools.sqleditor
+    *   sqldevtools-plugins.map
+*   org.eclipse.datatools.sqltools.sqlscrapbook
+    *   sqldevtools-plugins.map
+*   org.eclipse.datatools.sqltools.tabledataeditor
+    *   sqldevtools-plugins.map
+*   org.eclipse.datatools.sqltools.tablewizard
+    *   sqldevtools-plugins.map
+

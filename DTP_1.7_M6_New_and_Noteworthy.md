@@ -3,7 +3,7 @@
 DTP 1.7 M6 New and Noteworthy
 =============================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
 This page documents a few of the things we think are New & Noteworthy for the DTP 1.7 (Galileo) M6 milestone release.
 
@@ -44,7 +44,7 @@ To all who have implemented an Open Data Access (ODA) data source extension, ple
 
 A number of enhancements have been identified in the ODA framework to support additional features requested by the community.
 
-Please see [this link](http://wiki.eclipse.org/Galileo_DTP_ODA_API_Changes_Spec) that describes these enhancements and proposed API changes in the org.eclipse.datatools.connectivity.oda bundle version 3.2, for release in DTP 1.7 (Galileo).
+Please see [this link](./Galileo_DTP_ODA_API_Changes_Spec) that describes these enhancements and proposed API changes in the org.eclipse.datatools.connectivity.oda bundle version 3.2, for release in DTP 1.7 (Galileo).
 
 New methods have been added to the ODA Java interfaces. This means that compiling your existing ODA runtime driver implementation with these latest ODA interfaces would require an upgrade to implement the additional methods.
 

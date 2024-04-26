@@ -3,7 +3,7 @@
 DTP Ganymede Build Instructions
 ===============================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
 Contents
 --------
@@ -19,7 +19,7 @@ Status
 
 **OBSOLETE**
 
-**\[3/5/08\]:** The build process described in this document is now obsolete. Refer to the [DTP Releng page](/DTP_Releng "DTP Releng") for updated information.
+**\[3/5/08\]:** The build process described in this document is now obsolete. Refer to the [DTP Releng page](./DTP_Releng "DTP Releng") for updated information.
 
 This document, and its associated build tools archive download, was updated last on **2/21/08**.
 
