@@ -3,7 +3,7 @@
 DTP PMC and Project Lead Meeting Minutes: March 3, 2008
 =======================================================
 
-← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+← [Back to DTP PMC and Project Lead Meeting page](./DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
 
 Contents
 --------
@@ -32,7 +32,7 @@ Regrets
 Agenda
 ------
 
-*   Overview of [build transition changes](/DTP_Build_Transition "DTP Build Transition")
+*   Overview of [build transition changes](./DTP_Build_Transition "DTP Build Transition")
 *   (Brian Payton): Can we add "singleton" to these plug-in:
     *   o.e.d.modelbase.sql.edit
     *   o.e.d.sqltools.parsers.sql

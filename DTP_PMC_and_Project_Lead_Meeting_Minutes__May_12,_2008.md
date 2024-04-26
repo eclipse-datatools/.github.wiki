@@ -3,7 +3,7 @@
 DTP PMC and Project Lead Meeting Minutes: May 12, 2008
 ======================================================
 
-← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+← [Back to DTP PMC and Project Lead Meeting page](DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
 
 Contents
 --------
@@ -37,7 +37,7 @@ Agenda
 *   Has anyone looked at the SQL tooling documentation from Emily? (BZ229675)
 *   Doshiro status - committer election finished for enablement (and access granted), modelbase election finished (and was successful, so just need to get his access granted), but sqldevtools failed due to a lack of votes - need to kick off the election again and need at least three people to vote for Doshiro to ensure election success
 *   Hemant status - committer election for enablement finished (and access granted)
-*   Milestone schedule ([http://wiki.eclipse.org/DTP\_Ganymede\_Rampdown_Policy](http://wiki.eclipse.org/DTP_Ganymede_Rampdown_Policy)). Cycles getting much shorter, so we need to keep a close watch to make sure we keep things under control. RC1 and RC2 are really the last chance
+*   Milestone schedule ([DTP\_Ganymede\_Rampdown_Policy](./DTP_Ganymede_Rampdown_Policy)). Cycles getting much shorter, so we need to keep a close watch to make sure we keep things under control. RC1 and RC2 are really the last chance
 *   Have basically until the end of the week (Sunday mid-day technically) before we have the 5/19 SH build to start testing against for RC1
 *   We were down to only five bugs still set for Ganymede target milestone, but now that's jumped up to 15 again. We really need to get these down and dispositioned for RC1 or RC2 or future by the end of this week.
 

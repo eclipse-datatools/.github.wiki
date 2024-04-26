@@ -3,7 +3,7 @@
 DTP PMC and Project Lead Meeting Minutes: April 7, 2008
 =======================================================
 
-← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+← [Back to DTP PMC and Project Lead Meeting page](./DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
 
 Contents
 --------
@@ -35,8 +35,8 @@ Agenda
 
 *   DTP PMC Chair transition
 *   DTP 1.6M6 status
-*   To avoid last-minute regressions as we've seen at the end of M6, the PMC has decided to implement a new test period before declaring milestones. Since release candidates are subject to the [Rampdown Policy](/DTP_Ganymede_Rampdown_Policy "DTP Ganymede Rampdown Policy"), we're only concerned about DTP 1.6M7 here. The new policy is:
-    *   Commits for M7 will be allowed through the [build start time](/DTP_Build_Transition "DTP Build Transition") on Tuesday, April 29th by 1:30pm PST
+*   To avoid last-minute regressions as we've seen at the end of M6, the PMC has decided to implement a new test period before declaring milestones. Since release candidates are subject to the [Rampdown Policy](./DTP_Ganymede_Rampdown_Policy "DTP Ganymede Rampdown Policy"), we're only concerned about DTP 1.6M7 here. The new policy is:
+    *   Commits for M7 will be allowed through the [build start time](./DTP_Build_Transition "DTP Build Transition") on Tuesday, April 29th by 1:30pm PST
     *   The testing period will start on April 30 and last through May 2 to be ready to push up to the site on May 5.
     *   Committers wishing to include additional bug fixes in M7 between April 30 and May 2 must provide the following in an associated Bugzilla entry:
         *   Document the severity and impact of the bug: why should this be included in the milestone at such a late date?

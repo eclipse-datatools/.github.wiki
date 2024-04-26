@@ -3,7 +3,7 @@
 DTP PMC and Project Lead Meeting Minutes: March 10, 2008
 ========================================================
 
-← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+← [Back to DTP PMC and Project Lead Meeting page](./DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
 
 Contents
 --------
@@ -40,7 +40,7 @@ Agenda
     *   Therefore, all project leads need to start scrubbing 1.6M6 bugs as soon as possible!
 *   Proposing Emily Kapner (Sybase) as end-user documentation committer for DTP
 *   EclipseCon next week!
-    *   [DTP related talks /DTP Bof](/EclipseCon_2008_DTP_Sessions "EclipseCon 2008 DTP Sessions")
+    *   [DTP related talks /DTP Bof](./EclipseCon_2008_DTP_Sessions "EclipseCon 2008 DTP Sessions")
     *   DTP committer meeting?
 *   Review of [bugs with no target milestone set](https://bugs.eclipse.org/bugs/buglist.cgi?query_format=advanced&short_desc_type=allwordssubstr&short_desc=&classification=DataTools&product=Data+Tools&target_milestone=---&long_desc_type=allwordssubstr&long_desc=&bug_file_loc_type=allwordssubstr&bug_file_loc=&status_whiteboard_type=allwordssubstr&status_whiteboard=&keywords_type=allwords&keywords=&bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&emailtype1=substring&email1=&emailtype2=substring&email2=&bugidtype=include&bug_id=&votes=&chfieldfrom=&chfieldto=Now&chfieldvalue=&cmdtype=doit&order=Reuse+same+sort+as+last+time&field0-0-0=noop&type0-0-0=noop&value0-0-0=).
 *   Open discussion
