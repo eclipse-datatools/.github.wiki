@@ -198,8 +198,9 @@ Models](http://www.eclipse.org/datatools/project_modelbase/)
 
 ### DTP Callisto Model Base Features
 
-[ Discussion page for Callisto Model Base
-features](Model_Base_Callisto_Features "wikilink")
+[Discussion page for Callisto Model Base
+features](./Model_Base_Callisto_Features "Model Base
+features")
 
 ### Proposal for improvements to the Authorization & Access Control package of SQLModel
 
