@@ -23,7 +23,7 @@ DTP Development Environment
 
 You can develop DTP using Eclipse 3.6.2 or later, but be sure to set your _target platform_ to match the minimum platform. The target platform configuration is located in Window->Preferences...->Plug-in Development->Target Platform and looks like:
 
-![TargetplatformGanymede1.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/File:TargetplatformGanymede1.JPG)
+![TargetplatformGanymede1.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/TargetplatformGanymede1.JPG)
 
 For example, to use this for developing DTP Ganymede, you should have:
 
@@ -35,11 +35,11 @@ You must make sure that the target platform is set correctly. In the configurati
 
 Next, you need to make sure that the correct VM version is being used. Check the second tab on the Target Platform dialog:
 
-[![TargetplatformGanymede2.JPG](/images/2/24/TargetplatformGanymede2.JPG)](/File:TargetplatformGanymede2.JPG)
+![TargetplatformGanymede2.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/TargetplatformGanymede2.JPG)
 
 If the correct VM version does not appear, selected it from the drop-down list. If the required version does not appear in the drop-down list, then you should add the install location using the Window->Preferences...->Java->Installed JREs page. Once the configuration is set correctly, click "OK" to accept any changes. Regardless of the version of Eclipse that you are running, plug-ins developed within it will be built as described above. The advantage that the target platform mechanism gives over, for example, restricting yourself to developing only in the required environment is that you can easily switch target platforms to build/test against different Eclipse/VM combinations.
 
 Also, you'll want to be sure that the default compiler level is set to a 1.5 VM:
 
-[![Java compiler setting.JPG](/images/7/7f/Java_compiler_setting.JPG)](/File:Java_compiler_setting.JPG)
+![Java compiler setting.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Java_compiler_setting.JPG)
 
