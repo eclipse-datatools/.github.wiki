@@ -3,7 +3,7 @@
 DTP Galileo Planning
 ====================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
 Contents
 --------
@@ -46,7 +46,7 @@ General Themes and Priorities
 *   Define filtering spec for support by any ODA data source queries
 *   Enhance ODA Framework and API to support advanced features requested by the community. For example, dynamic creation of connection profile instance, support ODA data source-defined object type.
 
-[ODA 3.2 API Change Specification](/Galileo_DTP_ODA_API_Changes_Spec "Galileo DTP ODA API Changes Spec")
+[ODA 3.2 API Change Specification](./Galileo_DTP_ODA_API_Changes_Spec "Galileo DTP ODA API Changes Spec")
 
 *   ~~Support for Multi-dimensional Result Sets~~
 
@@ -70,9 +70,9 @@ Release Deliverables
 Release Milestones
 ------------------
 
-DTP Ganymede is part of the [Galileo simultaneous release](/Galileo_Simultaneous_Release "Galileo Simultaneous Release"). As such, our milestones, release candidates, and final release date are determined by Ganymede. DTP is a "+1 dependency" on the Eclipse platform, and the dates of specific milestones can be found [here, _Milestones and Release Candidates_ section](/Ganymede_Simultaneous_Release "Ganymede Simultaneous Release").
+DTP Ganymede is part of the [Galileo simultaneous release](https://wiki.eclipse.org/Galileo_Simultaneous_Release "Galileo Simultaneous Release"). As such, our milestones, release candidates, and final release date are determined by Ganymede. DTP is a "+1 dependency" on the Eclipse platform, and the dates of specific milestones can be found [here, _Milestones and Release Candidates_ section](https://wiki.eclipse.org/Galileo_Simultaneous_Release "Ganymede Simultaneous Release").
 
-Galileo, like Ganymede, is designed to shrink the lag time between platform milestones and downstream projects as the release approaches. Thus, while DTP is a "+1" dependency at the current time, DTP builds for later platform releases (typically in the _release candidate_ periods) will appear in less than one week from the platform milestone. The DTP PMC interprets the downstream lag as an idealized upper limit, and will seek to make matching DTP builds available as soon as possible after platform milestones, typically with a 24 hour (business day) delay for testing. Hence, if a platform milestone appears on a Friday, DTP will seek to have its corresponding build by the end of the following Monday. Such builds will be designated as _Integration_ builds and subject to further testing past that date. The general disclaimer is that DTP can not guarantee hitting these dates due to bugs that might appear in integration tests and availability of additional dependencies other than the platform (for example, EMF and GEF). Timing of DTP integration and milestones builds are detailed \[[| here](http://wiki.eclipse.org/Galileo_Simultaneous_Release#Milestones_and_Release_Candidates)\].
+Galileo, like Ganymede, is designed to shrink the lag time between platform milestones and downstream projects as the release approaches. Thus, while DTP is a "+1" dependency at the current time, DTP builds for later platform releases (typically in the _release candidate_ periods) will appear in less than one week from the platform milestone. The DTP PMC interprets the downstream lag as an idealized upper limit, and will seek to make matching DTP builds available as soon as possible after platform milestones, typically with a 24 hour (business day) delay for testing. Hence, if a platform milestone appears on a Friday, DTP will seek to have its corresponding build by the end of the following Monday. Such builds will be designated as _Integration_ builds and subject to further testing past that date. The general disclaimer is that DTP can not guarantee hitting these dates due to bugs that might appear in integration tests and availability of additional dependencies other than the platform (for example, EMF and GEF). Timing of DTP integration and milestones builds are detailed \[[here](http://wiki.eclipse.org/Galileo_Simultaneous_Release#Milestones_and_Release_Candidates)\].
 
 Important milestones to note: M6 is the API freeze and M7 is the feature freeze (note them here: [https://www.eclipse.org/projects/project-plan.php?projectid=galileo](https://www.eclipse.org/projects/project-plan.php?projectid=galileo))
 
@@ -82,7 +82,7 @@ Summary Timeline
 Target Operating Environments
 -----------------------------
 
-The build, test, and deployment environments for DTP Ganymede are described [here](/DTP_Ganymede_Build_Environment "DTP Ganymede Build Environment").
+The build, test, and deployment environments for DTP Ganymede are described [here](./DTP_Ganymede_Build_Environment "DTP Ganymede Build Environment").
 
 New and Noteworthy Policy
 -------------------------
@@ -104,7 +104,7 @@ To avoid last-minute regressions as we saw at the end of the Ganymede M6 milesto
 
 The new policy is: (Update dates)
 
-*   Commits for M5/M6/M7 will be allowed through the [build start time](/DTP_Build_Transition "DTP Build Transition") on (date) by 1:30pm PST
+*   Commits for M5/M6/M7 will be allowed through the [build start time](./DTP_Build_Transition "DTP Build Transition") on (date) by 1:30pm PST
 *   The testing period will start on (Date) and last through (Date) to be ready to push up to the site on (Date).
 *   Committers wishing to include additional bug fixes in M7 between (Dates) must provide the following in an associated Bugzilla entry:
     *   Document the severity and impact of the bug: why should this be included in the milestone at such a late date?
@@ -114,10 +114,10 @@ The new policy is: (Update dates)
 Individual Project Plans
 ------------------------
 
-*   [DTP Connectivity Galileo Plan](/DTP_Connectivity_Galileo_Plan "DTP Connectivity Galileo Plan")
-*   [DTP Enablement Galileo Plan](/DTP_Enablement_Galileo_Plan "DTP Enablement Galileo Plan")
-*   [DTP Model Base Galileo Plan](/DTP_Model_Base_Galileo_Plan "DTP Model Base Galileo Plan")
-*   [DTP SQL Dev Tools Galileo Plan](/DTP_SQL_Dev_Tools_Galileo_Plan "DTP SQL Dev Tools Galileo Plan")
+*   [DTP Connectivity Galileo Plan](./DTP_Connectivity_Galileo_Plan "DTP Connectivity Galileo Plan")
+*   [DTP Enablement Galileo Plan](./DTP_Enablement_Galileo_Plan "DTP Enablement Galileo Plan")
+*   [DTP Model Base Galileo Plan](./DTP_Model_Base_Galileo_Plan "DTP Model Base Galileo Plan")
+*   [DTP SQL Dev Tools Galileo Plan](./DTP_SQL_Dev_Tools_Galileo_Plan "DTP SQL Dev Tools Galileo Plan")
 *   Incubator?
 
 Work Items

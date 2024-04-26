@@ -3,7 +3,7 @@
 DTP Connectivity Galileo Plan
 =============================
 
-← [Back to DTP Galileo Planning](/DTP_Galileo_Planning "DTP Galileo Planning")
+← [Back to DTP Galileo Planning](./DTP_Galileo_Planning "DTP Galileo Planning")
 
 Status
 ------

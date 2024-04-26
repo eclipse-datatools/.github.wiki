@@ -3,7 +3,7 @@
 DTP Ganymede Build Environment
 ==============================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
   
 
@@ -21,12 +21,12 @@ Contents
 Introduction
 ------------
 
-DTP Ganymede is part of the [Ganymede simultaneous release](/Ganymede_Simultaneous_Release "Ganymede Simultaneous Release") around Eclipse 3.4, and hence targets Eclipse 3.4 with associated dependencies as the primary execution environment. The DTP PMC believes, however, that our adopter community will better be served if DTP Ganymede is able to run in Eclipse 3.3.x as well. Therefore, we will _attempt_ to make DTP Ganymede available for both the Eclipse 3.3 and 3.4 platforms. Be advised that if supporting both platform versions becomes too difficult, DTP Ganymede will have to favor Eclipse 3.4, since that is the Ganymede target. The DTP PMC is very interested in feedback from the community about requests for platform version support: please send all messages to the [dtp-pmc](mailto:dtp-pmc@eclipse.org) mailing list.
+DTP Ganymede is part of the [Ganymede simultaneous release](https://wiki.eclipse.org/Galileo_Simultaneous_Release "Ganymede Simultaneous Release") around Eclipse 3.4, and hence targets Eclipse 3.4 with associated dependencies as the primary execution environment. The DTP PMC believes, however, that our adopter community will better be served if DTP Ganymede is able to run in Eclipse 3.3.x as well. Therefore, we will _attempt_ to make DTP Ganymede available for both the Eclipse 3.3 and 3.4 platforms. Be advised that if supporting both platform versions becomes too difficult, DTP Ganymede will have to favor Eclipse 3.4, since that is the Ganymede target. The DTP PMC is very interested in feedback from the community about requests for platform version support: please send all messages to the [dtp-pmc](mailto:dtp-pmc@eclipse.org) mailing list.
 
 How Do I Get This Right?
 ------------------------
 
-All development for DTP Ganymede should follow the instructions [here](/DTP_Ganymede_Development_Environment "DTP Ganymede Development Environment").
+All development for DTP Ganymede should follow the instructions [here](./DTP_Ganymede_Development_Environment "DTP Ganymede Development Environment").
 
 DTP Ganymede Build Environment
 ------------------------------
