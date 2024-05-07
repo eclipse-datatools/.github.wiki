@@ -3,7 +3,7 @@
 DTP 1.5 Project Plan
 ====================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
 Contents
 --------
@@ -64,25 +64,25 @@ Additional features, or changes to the features above might occur based on evolv
 Release Milestones
 ------------------
 
-DTP 1.5 is part of the [Europa release](/Europa_Simultaneous_Release "Europa Simultaneous Release"). As such, our milestones, release candidates, and final release date are determined by Europa. DTP is a "+1 dependency" on the Eclipse platform, and the dates of specific milestones can be found [here, _Milestones and Release Candidates_ section](/Europa_Simultaneous_Release "Europa Simultaneous Release").
+DTP 1.5 is part of the [Europa release](https://wiki.eclipse.org/Europa_Simultaneous_Release "Europa Simultaneous Release"). As such, our milestones, release candidates, and final release date are determined by Europa. DTP is a "+1 dependency" on the Eclipse platform, and the dates of specific milestones can be found [here, _Milestones and Release Candidates_ section](https://wiki.eclipse.org/Europa_Simultaneous_Release "Europa Simultaneous Release").
 
-Europa, like Callisto, is designed to shrink the lag time between platform milestones and downstream projects as the release approaches. Thus, while DTP is a "+1" dependency at the current time, DTP builds for later platform releases (typically in the _release candidate_ periods) will appear in less than one week from the platform milestone. The DTP PMC interprets the downstream lag as an idealized upper limit, and will seek to make matching DTP builds available as soon as possible after platform milestones, typically with a 24 hour (business day) delay for testing. Hence, if a platform milestone appears on a Friday, DTP will seek to have its corresponding build by the end of the following Monday. Such builds will be designated as _Integration_ builds and subject to further testing past that date. The general disclaimer is that DTP can not guarantee hitting these dates due to bugs that might appear in integration tests and availability of additional dependencies other than the platform (for example, EMF and GEF). Timing of DTP integration and milestones builds are detailed [here](/DTP_Europa_Build_Schedule "DTP Europa Build Schedule").
+Europa, like Callisto, is designed to shrink the lag time between platform milestones and downstream projects as the release approaches. Thus, while DTP is a "+1" dependency at the current time, DTP builds for later platform releases (typically in the _release candidate_ periods) will appear in less than one week from the platform milestone. The DTP PMC interprets the downstream lag as an idealized upper limit, and will seek to make matching DTP builds available as soon as possible after platform milestones, typically with a 24 hour (business day) delay for testing. Hence, if a platform milestone appears on a Friday, DTP will seek to have its corresponding build by the end of the following Monday. Such builds will be designated as _Integration_ builds and subject to further testing past that date. The general disclaimer is that DTP can not guarantee hitting these dates due to bugs that might appear in integration tests and availability of additional dependencies other than the platform (for example, EMF and GEF). Timing of DTP integration and milestones builds are detailed [here](./DTP_Europa_Build_Schedule "DTP Europa Build Schedule").
 
 Target Operating Environments
 -----------------------------
 
-The build, test, and deployment environments for DTP 1.5 are described [here](/DTP_1.5_Build_Environment "DTP 1.5 Build Environment").
+The build, test, and deployment environments for DTP 1.5 are described [here](./DTP_1.5_Build_Environment "DTP 1.5 Build Environment").
 
 Individual Project Plans
 ------------------------
 
-*   Model Base: [ModelBase Europa Features enhancement](/ModelBase_Europa_Features "ModelBase Europa Features")
-*   Connectivity: [Connectivity Plan for Europa](/Connectivity_Europa_Features "Connectivity Europa Features")
-*   SQL Development Tools: [SQL Dev Tools Plan for Europa](/SQL_Dev_Tools_Europa_Features "SQL Dev Tools Europa Features")
+*   Model Base: [ModelBase Europa Features enhancement](./ModelBase_Europa_Features "ModelBase Europa Features")
+*   Connectivity: [Connectivity Plan for Europa](./Connectivity_Europa_Features "Connectivity Europa Features")
+*   SQL Development Tools: [SQL Dev Tools Plan for Europa](./SQL_Dev_Tools_Europa_Features "SQL Dev Tools Europa Features")
 *   Enablement: In DTP 1.5, we are planning a number of additions to Enablement. These include:
     *   Support for Sybase ASE and ASA
     *   Enhanced catalog loading for IBM DB2 and Informix
-    *   ODA driver for [Web Services Data Source](/BPS50 "BPS50")
+    *   ODA driver for [Web Services Data Source](./BPS50 "BPS50")
 
 Work Items
 ----------
