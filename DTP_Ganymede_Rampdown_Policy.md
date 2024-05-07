@@ -3,7 +3,7 @@
 DTP Ganymede Rampdown Policy
 ============================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
   
 
@@ -54,7 +54,7 @@ Rampdown Cycles
 *   DTP builds will take place at [5am (Shanghai time)](http://www.timeanddate.com/worldclock/fixedtime.html?month=2&day=29&year=2008&hour=5&min=0&sec=0&p1=237).
 *   In general, builds occur Mon - Fri at 2pm Shanghai time, which is equivalent to Sun - Thu 2pm PST.
 *   **DTP committers should refrain from updating map files for +/- 30 minutes around the start of the build, to avoid version inconsistencies in the map file set.**
-*   See the Build Transition page for additional details about regular [DTP builds](http://wiki.eclipse.org/DTP_Build_Transition)
+*   See the Build Transition page for additional details about regular [DTP builds](./DTP_Build_Transition)
 
 ### Summary
 
@@ -65,7 +65,7 @@ Rampdown Cycles
 *   Revision (April 7, 2008)
     *   In an attempt to to avoid last-minute regressions, we are implementing a slightly longer testing cycle for the M7/RC0 milestone.
     *   The new policy is as follows:
-    *   1\. Commits for DTP 1.6 M7 will be allowed through the build start time (5am Shanghai time as noted at [http://wiki.eclipse.org/DTP\_Build\_Transition](http://wiki.eclipse.org/DTP_Build_Transition)) on Tuesday, April 29th by 1:30pm PST.
+    *   1\. Commits for DTP 1.6 M7 will be allowed through the build start time (5am Shanghai time as noted at [DTP\_Build\_Transition](./DTP_Build_Transition)) on Tuesday, April 29th by 1:30pm PST.
     *   2\. The testing period will start April 30 and last through May 2 so we are ready to push a build to the Ganymede site on May 5.
     *   3\. Committers wishing to include additional bug fixes in M7 between April 30 and May 2 must provide the following in an associated Bugzilla entry:
         *   Document the severity and impact of the bug, i.e. why should this be included in the milestone at such a late date?

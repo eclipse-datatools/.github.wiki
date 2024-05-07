@@ -1,0 +1,49 @@
+
+
+DTP PMC and Project Lead Meeting: October 15, 2007
+==================================================
+
+← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+
+Contents
+--------
+
+*   [1 Attendees](#Attendees)
+*   [2 Regrets](#Regrets)
+*   [3 Agenda](#Agenda)
+*   [4 Minutes](#Minutes)
+*   [5 Action Items](#Action-Items)
+
+Attendees
+---------
+
+*   John Graham
+*   Hung Hsi
+*   Sheila Sholars
+*   Linda Chan
+*   Brian Payton
+*   Brian Fitzpatrick
+
+Regrets
+-------
+
+Agenda
+------
+
+*   (John): Update from Eclipse Summit Europe
+    *   Overall impressions
+    *   DTP presentation
+    *   DTP discussions
+*   (John): DTP 1.6 update
+*   (John): Call for EclipseCon 2008 submissions
+*   Open discussion
+
+Minutes
+-------
+
+*   Updates from John (agenda)
+*   No items from rest of team
+
+Action Items
+------------
+

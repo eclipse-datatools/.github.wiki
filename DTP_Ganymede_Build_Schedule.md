@@ -3,7 +3,7 @@
 DTP Ganymede Build Schedule
 ===========================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
 Contents
 --------
@@ -19,12 +19,12 @@ Status
 
 **OBSOLETE**
 
-**\[3/5/08\]:** This document is obsolete. Refer to the [DTP Releng page](/DTP_Releng "DTP Releng") for more information.
+**\[3/5/08\]:** This document is obsolete. Refer to the [DTP Releng page](./DTP_Releng "DTP Releng") for more information.
 
 Introduction
 ------------
 
-DTP Ganymede is part of the Ganymede simultaneous release. As such, our milestones, release candidates, and final release date are determined by Ganymede. DTP is a "+1 dependency" on the Eclipse platform, and the dates of specific milestones can be found [here](/Ganymede_Simultaneous_Release "Ganymede Simultaneous Release"), Milestones and Release Candidates section. Within these milestones and release candidates, DTP will have regular "integration builds" (or "I-builds") so that adopters can check progress toward eventual milestones. As discussed in the [DTP Ganymede Project Plan](/DTP_Ganymede_Project_Plan "DTP Ganymede Project Plan"), DTP will strive to have an I-build as soon as possible after platform milestone and release candidate builds. The purpose of this page is to supplement the project plan with further definition of terms and dates.
+DTP Ganymede is part of the Ganymede simultaneous release. As such, our milestones, release candidates, and final release date are determined by Ganymede. DTP is a "+1 dependency" on the Eclipse platform, and the dates of specific milestones can be found [here](https://wiki.eclipse.org/Ganymede_Simultaneous_Release "Ganymede Simultaneous Release"), Milestones and Release Candidates section. Within these milestones and release candidates, DTP will have regular "integration builds" (or "I-builds") so that adopters can check progress toward eventual milestones. As discussed in the [DTP Ganymede Project Plan](./DTP_Ganymede_Project_Plan "DTP Ganymede Project Plan"), DTP will strive to have an I-build as soon as possible after platform milestone and release candidate builds. The purpose of this page is to supplement the project plan with further definition of terms and dates.
 
 Definition of Terms
 -------------------
@@ -46,5 +46,5 @@ The following is the projected I-build dates for DTP Ganymede. Note that these d
 DTP Ganymede M-build and RC Dates
 ---------------------------------
 
-These are determined by the Ganymede schedule and can be found [here](/Ganymede_Simultaneous_Release "Ganymede Simultaneous Release"), Milestones and Release Candidates section.
+These are determined by the Ganymede schedule and can be found [here](https://wiki.eclipse.org/Ganymede_Simultaneous_Release "Ganymede Simultaneous Release"), Milestones and Release Candidates section.
 

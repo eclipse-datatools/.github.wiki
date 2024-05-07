@@ -3,7 +3,7 @@
 DTP Ganymede Project Plan
 =========================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
   
 
@@ -72,9 +72,9 @@ Additional features, or changes to the features above might occur based on evolv
 Release Milestones
 ------------------
 
-DTP Ganymede is part of the [Ganymede simultaneous release](/Ganymede_Simultaneous_Release "Ganymede Simultaneous Release"). As such, our milestones, release candidates, and final release date are determined by Ganymede. DTP is a "+1 dependency" on the Eclipse platform, and the dates of specific milestones can be found [here, _Milestones and Release Candidates_ section](/Ganymede_Simultaneous_Release "Ganymede Simultaneous Release").
+DTP Ganymede is part of the [Ganymede simultaneous release](https://wiki.eclipse.org/Ganymede_Simultaneous_Release "Ganymede Simultaneous Release"). As such, our milestones, release candidates, and final release date are determined by Ganymede. DTP is a "+1 dependency" on the Eclipse platform, and the dates of specific milestones can be found [here, _Milestones and Release Candidates_ section](https://wiki.eclipse.org/Ganymede_Simultaneous_Release "Ganymede Simultaneous Release").
 
-Ganymede, like Europa, is designed to shrink the lag time between platform milestones and downstream projects as the release approaches. Thus, while DTP is a "+1" dependency at the current time, DTP builds for later platform releases (typically in the _release candidate_ periods) will appear in less than one week from the platform milestone. The DTP PMC interprets the downstream lag as an idealized upper limit, and will seek to make matching DTP builds available as soon as possible after platform milestones, typically with a 24 hour (business day) delay for testing. Hence, if a platform milestone appears on a Friday, DTP will seek to have its corresponding build by the end of the following Monday. Such builds will be designated as _Integration_ builds and subject to further testing past that date. The general disclaimer is that DTP can not guarantee hitting these dates due to bugs that might appear in integration tests and availability of additional dependencies other than the platform (for example, EMF and GEF). Timing of DTP integration and milestones builds are detailed [here](/DTP_Ganymede_Build_Schedule "DTP Ganymede Build Schedule").
+Ganymede, like Europa, is designed to shrink the lag time between platform milestones and downstream projects as the release approaches. Thus, while DTP is a "+1" dependency at the current time, DTP builds for later platform releases (typically in the _release candidate_ periods) will appear in less than one week from the platform milestone. The DTP PMC interprets the downstream lag as an idealized upper limit, and will seek to make matching DTP builds available as soon as possible after platform milestones, typically with a 24 hour (business day) delay for testing. Hence, if a platform milestone appears on a Friday, DTP will seek to have its corresponding build by the end of the following Monday. Such builds will be designated as _Integration_ builds and subject to further testing past that date. The general disclaimer is that DTP can not guarantee hitting these dates due to bugs that might appear in integration tests and availability of additional dependencies other than the platform (for example, EMF and GEF). Timing of DTP integration and milestones builds are detailed [here](./DTP_Ganymede_Build_Schedule "DTP Ganymede Build Schedule").
 
 Summary Timeline
 ----------------
@@ -84,16 +84,16 @@ Summary Timeline
 Target Operating Environments
 -----------------------------
 
-The build, test, and deployment environments for DTP Ganymede are described [here](/DTP_Ganymede_Build_Environment "DTP Ganymede Build Environment").
+The build, test, and deployment environments for DTP Ganymede are described [here](./DTP_Ganymede_Build_Environment "DTP Ganymede Build Environment").
 
 1.6 M7 Rampdown Policy
 ----------------------
 
-To avoid last-minute regressions as we've seen at the end of M6, the PMC has decided to implement a new test period before declaring milestones. Since release candidates are subject to the [Rampdown Policy](/DTP_Ganymede_Rampdown_Policy "DTP Ganymede Rampdown Policy"), we're only concerned about DTP 1.6M7 here.
+To avoid last-minute regressions as we've seen at the end of M6, the PMC has decided to implement a new test period before declaring milestones. Since release candidates are subject to the [Rampdown Policy](./DTP_Ganymede_Rampdown_Policy "DTP Ganymede Rampdown Policy"), we're only concerned about DTP 1.6M7 here.
 
 The new policy is:
 
-*   Commits for M7 will be allowed through the [build start time](/DTP_Build_Transition "DTP Build Transition") on Tuesday, April 29th by 1:30pm PST
+*   Commits for M7 will be allowed through the [build start time](./DTP_Build_Transition "DTP Build Transition") on Tuesday, April 29th by 1:30pm PST
 *   The testing period will start on April 30 and last through May 2 to be ready to push up to the site on May 5.
 *   Committers wishing to include additional bug fixes in M7 between April 30 and May 2 must provide the following in an associated Bugzilla entry:
     *   Document the severity and impact of the bug: why should this be included in the milestone at such a late date?
@@ -103,10 +103,10 @@ The new policy is:
 Individual Project Plans
 ------------------------
 
-*   [ModelBase](/Model_Base#DTP_Model_Base_Ganymede "Model Base")
-*   [Connectivity](/DTP_Connectivity_Ganymede_Project_Plan:_First_Draft "DTP Connectivity Ganymede Project Plan: First Draft")
-*   [SQL Development Tools](/DTP_SQLDevTools_Ganymede_Project_Plan "DTP SQLDevTools Ganymede Project Plan")
-*   [Enablement](/DTP_Enablement_Ganymede_Project_Plan "DTP Enablement Ganymede Project Plan")
+*   [ModelBase](./Model_Base#DTP_Model_Base_Ganymede "Model Base")
+*   [Connectivity](./DTP_Connectivity_Ganymede_Project_Plan__First_Draft "DTP Connectivity Ganymede Project Plan: First Draft")
+*   [SQL Development Tools](./DTP_SQLDevTools_Ganymede_Project_Plan "DTP SQLDevTools Ganymede Project Plan")
+*   [Enablement](./DTP_Enablement_Ganymede_Project_Plan "DTP Enablement Ganymede Project Plan")
 
 Work Items
 ----------
