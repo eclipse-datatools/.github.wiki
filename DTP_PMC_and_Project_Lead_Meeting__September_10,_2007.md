@@ -3,7 +3,7 @@
 DTP PMC and Project Lead Meeting: September 10, 2007
 ====================================================
 
-← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+← [Back to DTP PMC and Project Lead Meeting page](./DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
 
 Contents
 --------
@@ -37,7 +37,7 @@ Agenda
     *   Builds between 9/12 (W) and 9/26 (W) only when _approved_ bugs are resolved
     *   Use PMC approval flags in bug to notify PMC about request
     *   Two PMC members' approval allows bug fix to proceed
-*   Review of project plans linked to [DTP 1.6 high-level plan](/DTP_Ganymede_Project_Plan "DTP Ganymede Project Plan")
+*   Review of project plans linked to [DTP 1.6 high-level plan](./DTP_Ganymede_Project_Plan "DTP Ganymede Project Plan")
 *   How to proceed toward committed plans on 10/1 (M)
     *   Add as much detail as possible to existing items
     *   Add BZ entries (at least one per item) for each point in plan

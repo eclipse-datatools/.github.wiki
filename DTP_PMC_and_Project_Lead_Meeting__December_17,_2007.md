@@ -3,7 +3,7 @@
 DTP PMC and Project Lead Meeting: December 17, 2007
 ===================================================
 
-← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+← [Back to DTP PMC and Project Lead Meeting page](./DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
 
 Contents
 --------
@@ -38,9 +38,9 @@ Agenda
 *   Proposal: Open this meeting to any DTP committers who would like to attend. The primary function remains PMC/Project lead meeting, but the information discussed might be interesting to others as well.
 *   DTP 1.6M4 is due to Ganymede today: based on 12/12 build.
 *   MaxDB contribution from SAP has been approved by Eclipse legal ([BZ197806](https://bugs.eclipse.org/bugs/show_bug.cgi?id=197806)).
-*   Process for [declaring DTP "Approved Builds"](/DTP_Ganymede_Milestone_Sign-off_Policy "DTP Ganymede Milestone Sign-off Policy") starting with DTP 1.6M5.
+*   Process for [declaring DTP "Approved Builds"](./DTP_Ganymede_Milestone_Sign-off_Policy "DTP Ganymede Milestone Sign-off Policy") starting with DTP 1.6M5.
 *   Data Modeling proposal ([BZ211987](https://bugs.eclipse.org/bugs/show_bug.cgi?id=211987)).
-*   [Page](/DTP_Ganymede_Connection_Wizards_Discussion "DTP Ganymede Connection Wizards Discussion") for Connectivity wizards usability discussion created.
+*   [Page](./DTP_Ganymede_Connection_Wizards_Discussion "DTP Ganymede Connection Wizards Discussion") for Connectivity wizards usability discussion created.
 *   Open discussion
 
 Minutes

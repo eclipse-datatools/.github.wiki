@@ -3,7 +3,7 @@
 DTP PMC and Project Lead Meeting: October 22, 2007
 ==================================================
 
-← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+← [Back to DTP PMC and Project Lead Meeting page](./DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
 
 Contents
 --------
@@ -31,7 +31,7 @@ Regrets
 Agenda
 ------
 
-*   DTP versioning policy? How about following the [Eclipse platform](/Version_Numbering "Version Numbering")?
+*   DTP versioning policy? How about following the [Eclipse platform](https://wiki.eclipse.org/Version_Numbering "Version Numbering")?
 *   DTP Quality: What does the historic high number of BZ entries today tell us? Natural, or a developing problem? Quality czar anyone?
 *   DTP 1.6M3 candidate build date on 11/5 (Monday)?
 *   Open discussion

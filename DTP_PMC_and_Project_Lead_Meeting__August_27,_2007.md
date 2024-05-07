@@ -3,7 +3,7 @@
 DTP PMC and Project Lead Meeting: August 27, 2007
 =================================================
 
-← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+← [Back to DTP PMC and Project Lead Meeting page](./DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
 
 Contents
 --------
@@ -32,7 +32,7 @@ Agenda
 ------
 
 *   Announcement: No team meeting next week, due to Labor Day (US) holiday
-*   Review of [Discouraged Access resolution procedure](/DTP_Ganymede_Resolving_Discouraged_Access_Warnings "DTP Ganymede Resolving Discouraged Access Warnings"): Questions? Comments?
+*   Review of [Discouraged Access resolution procedure](./DTP_Ganymede_Resolving_Discouraged_Access_Warnings "DTP Ganymede Resolving Discouraged Access Warnings"): Questions? Comments?
 *   Planning to nominate [Cong Chen (Sybase)](https://bugs.eclipse.org/bugs/buglist.cgi?query_format=advanced&short_desc_type=allwordssubstr&short_desc=&classification=DataTools&long_desc_type=allwordssubstr&long_desc=&bug_file_loc_type=allwordssubstr&bug_file_loc=&status_whiteboard_type=allwordssubstr&status_whiteboard=&keywords_type=allwords&keywords=&emailreporter1=1&emailtype1=substring&email1=congchen@sybase.com&emailtype2=substring&email2=&bugidtype=include&bug_id=&votes=&chfieldfrom=&chfieldto=Now&chfieldvalue=&cmdtype=doit&order=Reuse+same+sort+as+last+time&field0-0-0=noop&type0-0-0=noop&value0-0-0=) as a DTP Connectivity committer today: Questions? Comments?
 *   Version number for DTP Ganymede: Suggestion is "1.6"
     *   Eclipse platform has gone from 3.0, 3.1, 3.2, 3.3 and then 3.4

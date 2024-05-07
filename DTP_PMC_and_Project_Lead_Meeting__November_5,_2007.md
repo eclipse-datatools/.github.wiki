@@ -3,7 +3,7 @@
 DTP PMC and Project Lead Meeting: November 5, 2007
 ==================================================
 
-← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+← [Back to DTP PMC and Project Lead Meeting page](./DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
 
 Contents
 --------
@@ -35,7 +35,7 @@ Agenda
 *   DTP 1.6M3 candidate posted to DTP download and update sites
 *   Reminder: EclipseWorld this week, Tuesday -> Thursday
 *   Reminder: EclipseCon submission deadline is 11/19
-*   Final review of [DTP Versioning Policy](/DTP_Plug-in_Versioning_Policy "DTP Plug-in Versioning Policy")
+*   Final review of [DTP Versioning Policy](./DTP_Plug-in_Versioning_Policy "DTP Plug-in Versioning Policy")
 *   Open discussion
 
 Minutes
@@ -43,7 +43,7 @@ Minutes
 
 *   Status of DTP 1.5M3
 *   Reminders from Agenda
-*   Consensus to adopt the [DTP Versioning Policy](/DTP_Plug-in_Versioning_Policy "DTP Plug-in Versioning Policy") with the following changes:
+*   Consensus to adopt the [DTP Versioning Policy](./DTP_Plug-in_Versioning_Policy "DTP Plug-in Versioning Policy") with the following changes:
     *   More clearly link the Eclipse platform's policy to what we're doing in DTP
     *   Detail how the qualifier field differs between the platform and DTP
 

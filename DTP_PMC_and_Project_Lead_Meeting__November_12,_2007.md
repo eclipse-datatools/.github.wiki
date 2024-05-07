@@ -3,7 +3,7 @@
 DTP PMC and Project Lead Meeting: November 12, 2007
 ===================================================
 
-← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+← [Back to DTP PMC and Project Lead Meeting page](./DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
 
 Contents
 --------
@@ -32,7 +32,7 @@ Regrets
 Agenda
 ------
 
-*   Announcement: [DTP 1.6 build instructions](/DTP_Ganymede_Build_Instructions "DTP Ganymede Build Instructions") posted.
+*   Announcement: [DTP 1.6 build instructions](./DTP_Ganymede_Build_Instructions "DTP Ganymede Build Instructions") posted.
 *   (John): Update from Planning Council meeting last week
     *   Monitor cross project bugs in BZ for Ganymede
     *   Improve ease-of-use/out-of-box experience

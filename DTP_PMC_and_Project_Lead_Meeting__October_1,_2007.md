@@ -3,7 +3,7 @@
 DTP PMC and Project Lead Meeting: October 1, 2007
 =================================================
 
-← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+← [Back to DTP PMC and Project Lead Meeting page](./DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
 
 Contents
 --------
@@ -40,7 +40,7 @@ Agenda
 *   No meeting next week: Eclipse Summit Europe, M --> F
     *   Builds on a "best faith" effort during the week, depending on internet connection
 *   Builds for DTP 1.5.2 start today, 10/1, when bugs are resolved (as we did in 1.5.1)
-*   Review [project plans](/DTP_Ganymede_Project_Plan "DTP Ganymede Project Plan")
+*   Review [project plans](./DTP_Ganymede_Project_Plan "DTP Ganymede Project Plan")
 
 Minutes
 -------
