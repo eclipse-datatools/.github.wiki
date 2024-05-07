@@ -3,7 +3,7 @@
 DTP Requirements Council
 ========================
 
-← [Back to DTP Meetings page](/DTP_Meetings "DTP Meetings")
+← [Back to DTP Meetings page](./DTP_Meetings "DTP Meetings")
 
 Contents
 --------
@@ -36,5 +36,5 @@ Conference Call Number
 Minutes
 -------
 
-*   [November 7, 2006](/DTP_Requirements_Council_Nov_6_2006 "DTP Requirements Council Nov 6 2006"), [November 8, 2006](/DTP_Requirements_Council_Nov_8_2006 "DTP Requirements Council Nov 8 2006")
+*   [November 7, 2006](./DTP_Requirements_Council_Nov_6_2006 "DTP Requirements Council Nov 6 2006"), [November 8, 2006](./DTP_Requirements_Council_Nov_8_2006 "DTP Requirements Council Nov 8 2006")
 
