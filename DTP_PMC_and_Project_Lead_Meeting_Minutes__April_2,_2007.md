@@ -3,7 +3,7 @@
 DTP PMC and Project Lead Meeting Minutes: April 2, 2007
 =======================================================
 
-← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+← [Back to DTP PMC and Project Lead Meeting page](./DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
 
 Contents
 --------
@@ -32,7 +32,7 @@ Agenda
 ------
 
 *   Update on DTP 1.5M6
-*   Review [DTP Committers List](/DTP_Committers_List "DTP Committers List")
+*   Review [DTP Committers List](./DTP_Committers_List "DTP Committers List")
 *   DTP Components (proposed new components in **bold**)
     *   Apache Derby Conn Profile
     *   Connection Mgt Framework

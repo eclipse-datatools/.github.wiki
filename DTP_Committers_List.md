@@ -3,7 +3,7 @@
 DTP Committers List
 ===================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
   
 Like all Eclipse projects, DTP is staffed by a team of committers. Below is an alphabetical list of the committers, together with a little information about each and the components worked on.

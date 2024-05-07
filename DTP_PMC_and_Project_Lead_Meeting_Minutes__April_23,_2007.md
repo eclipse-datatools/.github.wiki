@@ -3,7 +3,7 @@
 DTP PMC and Project Lead Meeting Minutes: April 23, 2007
 ========================================================
 
-← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+← [Back to DTP PMC and Project Lead Meeting page](./DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
 
 Contents
 --------
@@ -29,7 +29,7 @@ Agenda
 
 *   (John): Addressing Build Breakage
 *   (John): DTP user doc (context sensitive help) update
-*   (John): [Europa RC dates](/Europa_Simultaneous_Release#Projects "Europa Simultaneous Release") set, DTP 1.5 RC dates therefore set too
+*   (John): [Europa RC dates](https://wiki.eclipse.org/Europa_Simultaneous_Release#Projects "Europa Simultaneous Release") set, DTP 1.5 RC dates therefore set too
 *   (John): "Supported" databases in DTP? What does "supported" mean?
 *   Individual project status
 

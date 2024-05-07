@@ -3,7 +3,7 @@
 DTP PMC and Project Lead Meeting Minutes: March 26, 2007
 ========================================================
 
-← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+← [Back to DTP PMC and Project Lead Meeting page](./DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
 
 Contents
 --------
@@ -40,7 +40,7 @@ Agenda
     *   Thursday night is the last chance to make changes for Friday's M6 promotion to Europa
     *   Obviously, any changes at this point need to be carefully tested and verified
 *   DTP version numbers going forward: Current thinking is to advance "pointwise" in a conservative manner based on the platform policy sent around last week by Sheila. Going forward, note that API changes do **not** require a "major" DTP version update, but rather the appropriate adjustment to the plug-in version. All API changes, however, should be documented by community requests/discussions before being applied.
-*   Refer to [last week's PMC meeting notes](/DTP_PMC_Meeting_March_20,_2007 "DTP PMC Meeting March 20, 2007") for the new DTP version "Ganymede." The notes describe why this version was added and how it should be used. Committers can start shuffling BZ items into this new version at any time.
+*   Refer to [last week's PMC meeting notes](./DTP_PMC_Meeting_March_20,_2007 "DTP PMC Meeting March 20, 2007") for the new DTP version "Ganymede." The notes describe why this version was added and how it should be used. Committers can start shuffling BZ items into this new version at any time.
 *   Individual project status
 
 Minutes

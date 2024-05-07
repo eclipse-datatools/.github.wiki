@@ -3,7 +3,7 @@
 DTP PMC and Project Lead Meeting Minutes: April 9, 2007
 =======================================================
 
-← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+← [Back to DTP PMC and Project Lead Meeting page](./DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
 
 Contents
 --------
@@ -29,7 +29,7 @@ Agenda
 
 *   **Announcement:** No meeting next week. John will be in other meetings all next week, and will have limited access to email.
 *   **Announcement:** Friday, 4/13, is the submission deadline for [EclipseWorld](http://www.eclipseworld.net/)
-*   Last call for [BZ components](/DTP_PMC_and_Project_Lead_Meeting_Minutes:_April_2,_2007 "DTP PMC and Project Lead Meeting Minutes: April 2, 2007")
+*   Last call for [BZ components](./DTP_PMC_and_Project_Lead_Meeting_Minutes__April_2,_2007 "DTP PMC and Project Lead Meeting Minutes: April 2, 2007")
 *   4/9 I-build pending
 *   DTP user doc (context sensitive help) update
 *   Promotion of certain connectivity API to platform status?

@@ -3,7 +3,7 @@
 DTP PMC and Project Lead Meeting Minutes: February 12, 2007
 ===========================================================
 
-← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+← [Back to DTP PMC and Project Lead Meeting page](./DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
 
 Contents
 --------
@@ -32,7 +32,7 @@ Agenda
 ------
 
 *   (John): DTP 1.5M5 I-build and M-build update
-*   (John): DTP 1.5M5 [Pack200](/Pack200 "Pack200") update site for testing:
+*   (John): DTP 1.5M5 [Pack200](https://wiki.eclipse.org/Pack200 "Pack200") update site for testing:
     *   [http://download.eclipse.org/datatools/downloads/drops/updates/site.xml](http://download.eclipse.org/datatools/downloads/drops/updates/site.xml)
     *   Initial tests look good, but further testing this week is required
 *   (Sheila): IBM Enablement test cases due by 3/5

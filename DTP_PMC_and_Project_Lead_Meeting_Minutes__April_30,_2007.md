@@ -3,7 +3,7 @@
 DTP PMC and Project Lead Meeting Minutes: April 30, 2007
 ========================================================
 
-← [Back to DTP PMC and Project Lead Meeting page](/DTP_PMC_and_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
+← [Back to DTP PMC and Project Lead Meeting page](./DTP_Project_Lead_Meeting "DTP PMC and Project Lead Meeting")
 
 Contents
 --------
@@ -29,7 +29,7 @@ Agenda
 ------
 
 *   Reminder: Platform RC0 is due this Friday, May 4. Next week we'll be testing with it for DTP 1.5RC0 promotion on 5/11.
-*   The [DTP 1.5 Rampdown Policy](/DTP_1.5_Rampdown_Policy "DTP 1.5 Rampdown Policy") has been updated for the remaining Europa RC dates. Please plan work accordingly.
+*   The [DTP 1.5 Rampdown Policy](./DTP_1.5_Rampdown_Policy "DTP 1.5 Rampdown Policy") has been updated for the remaining Europa RC dates. Please plan work accordingly.
 *   (John, Der-Ping): Update on DB support survey.
 *   Can we get rid of the "Dependencies" node?
 *   Two recent [Planet Eclipse](http://planeteclipse.org/planet/) entries to note:
