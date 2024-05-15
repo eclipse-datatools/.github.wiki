@@ -49,7 +49,7 @@ Minutes
     *   **set timestamp in M1 stream to the shanghai time and the head/M2 branch to timestamp+5 minutes**
     *   **or update the third number in the version - but only do it once in a release**
 *   abiding by version rules is important
-    *   what's the policy on updating the version #s? [http://wiki.eclipse.org/DTP\_Plug-in\_Versioning_Policy](http://wiki.eclipse.org/DTP_Plug-in_Versioning_Policy)
+    *   what's the policy on updating the version #s? [DTP\_Plug-in\_Versioning_Policy](./DTP_Plug-in_Versioning_Policy)
     *   how do you know if the plugin version has been updated once per release or not? look to see when the manifest.mf file was **updated last in the history
     *   need to establish a better discipline to update the correct segment of the version number
     *   version comparison tool around to compare current version & past version - generates a report

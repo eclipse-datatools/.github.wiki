@@ -76,7 +76,7 @@ Action Items
 
 1\. By \*September 30th, 2008\*, all projects will have public project
    plans in the standardized project plan format (see
-   [http://wiki.eclipse.org/Development\_Resources/Project\_Plan](http://wiki.eclipse.org/Development_Resources/Project_Plan)).
+   [https://wiki.eclipse.org/Development\_Resources/Project\_Plan](https://wiki.eclipse.org/Development_Resources/Project_Plan)).
 2\. The PMCs will review these plans during the month of October 2008.
 3\. The PMCs will deliver these plans to the Planning Council at the
    end of October and the Planning Council will meet during the month
