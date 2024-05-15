@@ -46,7 +46,7 @@ Agenda
 
 *   New and Noteworthy reminder - nobody has anything that's been added to Galileo so far that's noteworthy? We don't have much so far... [DTP\_1.7\_M5\_New\_and_Noteworthy](./DTP_1.7_M5_New_and_Noteworthy)
 
-*   On the cross-project-issues-dev mailing list, a recent thread on "com.ibm.icu requirement" describes that the com.ibm.icu bundle should be included using the "Import-Package" directives instead of "Require-Bundle". Most, if not all, of the DTP plugins have been using "Require-Bundle" for ICU. Should we change all our plugin manifests to use "Import-Package" instead? (You can see the thread on the cross-projects list here: [http://dev.eclipse.org/mhonarc/lists/cross-project-issues-dev/msg02947.html](http://dev.eclipse.org/mhonarc/lists/cross-project-issues-dev/msg02947.html)
+*   On the cross-project-issues-dev mailing list, a recent thread on "com.ibm.icu requirement" describes that the com.ibm.icu bundle should be included using the "Import-Package" directives instead of "Require-Bundle". Most, if not all, of the DTP plugins have been using "Require-Bundle" for ICU. Should we change all our plugin manifests to use "Import-Package" instead? (You can see the thread on the cross-projects list here: [http://dev.eclipse.org/mhonarc/lists/cross-project-issues-dev/msg02947.html](http://dev.eclipse.org/mhonarc/lists/cross-project-issues-dev/msg02947.html))
 
 *   \[Weekly Nag\] We are back up to ~22 bugs with no target milestone set that need to be dispositioned. Please keep at this list daily if at all possible. [\[Here's the query.](http://tinyurl.com/6robrj)\]
 

@@ -105,5 +105,5 @@ and its usage of the ResultsViewControl is included below:
 SQLBuilderDialog also defines a filter for the results history section of the ResultsViewControl in the class ResultsHistoryFilter. The filter is given to the ResultsViewControl by passing it to addResultHistoryFilter(ViewerFilter). ResultsHistoryFilter filters out all those results which are associated with Connection Profiles other than that for the current SQL statement, and which were created before the filter itself was created. Consequently the history section of the ResultsViewControl shows only those results which were created by running the SQL statement within the current SQLBuilderDialog instance.
 
 For more information about the example dialog, see [Example SQL Builder Dialog](./SQL_Query_Builder_Component_API#Example_SQLBuilder_Dialog "SQL Query Builder Component API"). The dialog is shown below, with its _SQL Results_ tab selected. This tab hosts the ResultsViewControl:  
-[![DTPSQLQueryBuilderDlgResults.JPG](./images/DTPSQLQueryBuilderDlgResults.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/DTPSQLQueryBuilderDlgResults.JPG)
+![DTPSQLQueryBuilderDlgResults.JPG](./images/DTPSQLQueryBuilderDlgResults.JPG)
 

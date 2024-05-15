@@ -19,7 +19,7 @@ Contents
 Introduction
 ------------
 
-DTP 1.5 is part of the [Europa coordinated release](/Europa_Simultaneous_Release "Europa Simultaneous Release") around Eclipse 3.3, and hence targets Eclipse 3.3 with associated dependencies as the primary execution environment. The DTP PMC believes, however, that our adopter community will better be served if DTP 1.5 is able to run in Eclipse 3.2.x as well. Therefore, we will _attempt_ to make DTP 1.5 available for both the Eclipse 3.3 and 3.2 platforms. Be advised that if supporting both platform versions becomes too difficult, DTP 1.5 will have to favor Eclipse 3.3, since that is the Europa target. The DTP PMC is very interested in feedback from the community about requests for platform version support: please send all messages to the [dtp-pmc](mailto:dtp-pmc@eclipse.org) mailing list.
+DTP 1.5 is part of the [Europa coordinated release](https://wiki.eclipse.org/Europa_Simultaneous_Release "Europa Simultaneous Release") around Eclipse 3.3, and hence targets Eclipse 3.3 with associated dependencies as the primary execution environment. The DTP PMC believes, however, that our adopter community will better be served if DTP 1.5 is able to run in Eclipse 3.2.x as well. Therefore, we will _attempt_ to make DTP 1.5 available for both the Eclipse 3.3 and 3.2 platforms. Be advised that if supporting both platform versions becomes too difficult, DTP 1.5 will have to favor Eclipse 3.3, since that is the Europa target. The DTP PMC is very interested in feedback from the community about requests for platform version support: please send all messages to the [dtp-pmc](mailto:dtp-pmc@eclipse.org) mailing list.
 
 How Do I Get This Right?
 ------------------------

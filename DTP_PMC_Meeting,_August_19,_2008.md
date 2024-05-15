@@ -29,9 +29,9 @@ Regrets
 Agenda
 ------
 
-*   1.6.1 Rampdown policy (this is a modification to [http://wiki.eclipse.org/DTP\_1.6.1\_Schedule\_and\_Rampdown_Policy](http://wiki.eclipse.org/DTP_1.6.1_Schedule_and_Rampdown_Policy))
+*   1.6.1 Rampdown policy (this is a modification to [DTP\_1.6.1\_Schedule\_and\_Rampdown_Policy](./DTP_1.6.1_Schedule_and_Rampdown_Policy))
     *   M2 is August 25, 2008
-    *   Ganymede SR1 release train as a +1 project. Those dates are \[[\[here](http://wiki.eclipse.org/Ganymede#Coordinated_Service_Releases_.28Proposed.29)\].
+    *   Ganymede SR1 release train as a +1 project. Those dates are [[here](https://wiki.eclipse.org/Ganymede#Coordinated_Service_Releases_.28Proposed.29)].
         *   September 2, 2008 - RC1
         *   September 9, 2008 - RC2
         *   September 16, 2008 - RC3 (Final Release, available September 24, 2008)
