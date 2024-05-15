@@ -28,12 +28,12 @@ Contents
 Introduction
 ------------
 
-The Ecore ODA Driver was created to allow an [EMF ECore](https://wiki.eclipse.org//EMF_ECore "EMF ECore") model to serve as an [ODA](/Connectivity#Open_Data_Access_.28ODA.29_Framework "Connectivity") data source. This makes it simple for [BIRT](https://wiki.eclipse.org//BIRT_Project "BIRT Project") reports to draw data from Ecore models.
+The Ecore ODA Driver was created to allow an [EMF ECore](https://wiki.eclipse.org/EMF_ECore "EMF ECore") model to serve as an [ODA](./Connectivity#Open_Data_Access_.28ODA.29_Framework "Connectivity") data source. This makes it simple for [BIRT](https://wiki.eclipse.org/BIRT_Project "BIRT Project") reports to draw data from Ecore models.
 
 The Ecore ODA Driver has been implemented in two projects:
 
 1.  An interim driver was created as a [DTP Incubator](./DTP_Incubator "DTP Incubator") project. Its latest status can be found in [Bugzilla 132958](https://bugs.eclipse.org/bugs/show_bug.cgi?id=132958).
-2.  A second _official_ and more functional ODA driver has been added to [EMF ECore](https://wiki.eclipse.org//EMF_ECore "EMF ECore") for [Indigo](https://wiki.eclipse.org//Indigo "Indigo") M4. See [bug 330988](https://bugs.eclipse.org/bugs/show_bug.cgi?id=330988) for details. This official [EMF](https://wiki.eclipse.org//EMF "EMF") implementation effectively obsoletes the interim [DTP Incubator](./DTP_Incubator "DTP Incubator") implementation.
+2.  A second _official_ and more functional ODA driver has been added to [EMF ECore](https://wiki.eclipse.org/EMF_ECore "EMF ECore") for [Indigo](https://wiki.eclipse.org/Indigo "Indigo") M4. See [bug 330988](https://bugs.eclipse.org/bugs/show_bug.cgi?id=330988) for details. This official [EMF](https://wiki.eclipse.org/EMF "EMF") implementation effectively obsoletes the interim [DTP Incubator](./DTP_Incubator "DTP Incubator") implementation.
 
 Data Tools Platform Incubating Ecore ODA Driver
 -----------------------------------------------
@@ -112,13 +112,13 @@ Depending on your model you may or may not encounter the need to configure Repor
 
 ### EclipseCon Talk
 
-2011 [EclipseCon](/EclipseCon "EclipseCon") Session: [Reports and Charts right from your EMF models](http://eclipsecon.org/2011/sessions/?page=sessions&id=2028)
+2011 [EclipseCon](https://wiki.eclipse.org/EclipseCon "EclipseCon") Session: [Reports and Charts right from your EMF models](http://eclipsecon.org/2011/sessions/?page=sessions&id=2028)
 
   
 
 ### Installation
 
-EMF ODA Driver SDK can be obtained through the [p2](/P2 "P2") Eclipse Modeling Project Update Site - [https://www.eclipse.org/modeling/updates/](https://www.eclipse.org/modeling/updates/)
+EMF ODA Driver SDK can be obtained through the [p2](https://wiki.eclipse.org/P2 "P2") Eclipse Modeling Project Update Site - [https://www.eclipse.org/modeling/updates/](https://www.eclipse.org/modeling/updates/)
 
 *   _The EMF ODA Driver builds are not yet available for download as a zips._
 
@@ -142,7 +142,7 @@ After obtaining the code, you may notice the drivers have a number of dependenci
 | Dependency | Download Site |
 | --- | --- |
 | [BIRT Report Designer](https://www.eclipse.org/birt/phoenix/) | [http://download.eclipse.org/birt/downloads/](http://download.eclipse.org/birt/downloads/) |
-| [Datatools Connectivity](/Connectivity "Connectivity") | [https://www.eclipse.org/datatools/downloads.php](https://www.eclipse.org/datatools/downloads.php) |
+| [Datatools Connectivity](./Connectivity "Connectivity") | [https://www.eclipse.org/datatools/downloads.php](https://www.eclipse.org/datatools/downloads.php) |
 | [EMF Query](https://www.eclipse.org/modeling/emf/?project=query#query) | [https://www.eclipse.org/modeling/emf/downloads/?project=query](https://www.eclipse.org/modeling/emf/downloads/?project=query) |
 | [Object Constraint Language (OCL) Integration](https://www.eclipse.org/modeling/mdt/?project=ocl) | [https://www.eclipse.org/modeling/mdt/downloads/?project=ocl](https://www.eclipse.org/modeling/mdt/downloads/?project=ocl) |
 
@@ -155,11 +155,11 @@ Of course, any serialized EMF model will do, as long as the package has been reg
 
 ### Create a Report
 
-The primary consumer of ODA data sources is [BIRT](https://wiki.eclipse.org//BIRT_Project "BIRT Project"). Typically, creating a [BIRT](https://wiki.eclipse.org//BIRT_Project "BIRT Project") report is the first step to using the Ecore ODA Driver.
+The primary consumer of ODA data sources is [BIRT](https://wiki.eclipse.org/BIRT_Project "BIRT Project"). Typically, creating a [BIRT](https://wiki.eclipse.org/BIRT_Project "BIRT Project") report is the first step to using the Ecore ODA Driver.
 
 ### Create an Ecore ODA Data Source
 
-Any ODA driver registered with the platform show up within BIRT as data source types, each with a wizard to allow for the entry of connection information. In the case of the Ecore ODA Driver, the only information required by the connection is the path to a serialized Ecore model of a registered model type. (If you aren't familiar with registering EMF models, see [this question](https://wiki.eclipse.org//EMF./FAQ#I_get_a_PackageNotFoundException:_e.g..2C_.22Package_with_uri_.27http:.2F.2Fcom.example.company.ecore.27_not_found..22_What_do_I_need_to_do..md "EMF./FAQ").md in the [EMF./FAQ](https://wiki.eclipse.org//EMF/FAQ.md "EMF./FAQ").).md Attempting to load a serialized model for an unregistered package will result in an error.
+Any ODA driver registered with the platform show up within BIRT as data source types, each with a wizard to allow for the entry of connection information. In the case of the Ecore ODA Driver, the only information required by the connection is the path to a serialized Ecore model of a registered model type. (If you aren't familiar with registering EMF models, see [this question](https://wiki.eclipse.org/EMF./FAQ#I_get_a_PackageNotFoundException:_e.g..2C_.22Package_with_uri_.27http:.2F.2Fcom.example.company.ecore.27_not_found..22_What_do_I_need_to_do..md "EMF./FAQ").md in the [EMF./FAQ](https://wiki.eclipse.org/EMF/FAQ.md "EMF./FAQ").).md Attempting to load a serialized model for an unregistered package will result in an error.
 
 ### Create an Ecore ODA Data Set
 

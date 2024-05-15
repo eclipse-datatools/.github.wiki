@@ -3,7 +3,7 @@
 Results View Control
 ====================
 
-← [Back to SQL Development Tools page](/SQL_Development_Tools "SQL Development Tools")
+← [Back to SQL Development Tools page](./SQL_Development_Tools "SQL Development Tools")
 
 Contents
 --------
