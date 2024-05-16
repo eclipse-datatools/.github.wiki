@@ -24,6 +24,6 @@ DTP Project Lead Meeting Minutes: 2009, October through December
 
 *   December 7, 2009 -- No Project DTP Project Lead meeting this week. (Wee DTP PMC meeting, December 8, 2009)
 *   [December 14, 2009](./DTP_Project_Lead_Meeting_Minutes__December_14,_2009 "DTP Project Lead Meeting Minutes: December 14, 2009")
-*   [December 21, 2009](./DTP_Project_Lead_Meeting_Minutes__December_21,_2009 "DTP Project Lead Meeting Minutes: December 21, 2009 (page does not exist)")
-*   [December 28, 2009](./DTP_Project_Lead_Meeting_Minutes__December_28,_2009 "DTP Project Lead Meeting Minutes: December 28, 2009 (page does not exist)")
+*   December 21, 2009 (page does not exist)
+*   December 28, 2009 (page does not exist)
 

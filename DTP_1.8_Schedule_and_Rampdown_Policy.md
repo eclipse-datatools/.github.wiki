@@ -56,7 +56,7 @@ Schedule
 *   1.8RC4 - June 4, 2010 (publicly available 6/11/10)
 *   1.8RC5 - June 14, 2010 (publicly available 6/18/10)
 *   1.8 Release - June 23, 2010
-    *   Helios release train as a +1 project. Those dates are [\[here](http://wiki.eclipse.org/Helios/Simultaneous_Release_Plan)\].
+    *   Helios release train as a +1 project. Those dates are [ [here](https://wiki.eclipse.org/Helios/Simultaneous_Release_Plan) ].
 
 ### Builds Reminder
 

@@ -35,7 +35,7 @@ Schedule
 *   1.8.1RC3 - 9/7/10
 *   1.8.1RC4 - 9/14/10
 *   1.8.1 Release - 9/24/10 (last Friday of September)
-    *   Helios SR1 release train as a +1 project. Those dates are [\[here](http://wiki.eclipse.org/Helios/Simultaneous_Release_Plan)\].
+    *   Helios SR1 release train as a +1 project. Those dates are [ [here](http://wiki.eclipse.org/Helios/Simultaneous_Release_Plan) ].
 
 Things to Keep in Mind
 ----------------------

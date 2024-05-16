@@ -25,7 +25,7 @@ This document defines a schedule and set of ramp-down policies for DTP 1.9.2. Th
 Schedule
 --------
 
-DTP is on the Indigo SR2 release train as a +1 project. Those dates are [\[here](http://wiki.eclipse.org/Indigo/Simultaneous_Release_Plan)\].
+DTP is on the Indigo SR2 release train as a +1 project. Those dates are [ [here](http://wiki.eclipse.org/Indigo/Simultaneous_Release_Plan) ].
 
 *   1.9.2RC1 - 1/17/12
 *   1.9.2RC2 - 1/31/12

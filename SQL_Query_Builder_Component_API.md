@@ -200,7 +200,7 @@ org.eclipse.datatools.sqltools/prototype/devnotes/sqlbuilder_notes.txt
 
 ### The Editor
 
-[![DTPSQLQueryBuilderEditor.JPG](./images/DTPSQLQueryBuilderEditor.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/DTPSQLQueryBuilderEditor.JPG)
+![DTPSQLQueryBuilderEditor.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/DTPSQLQueryBuilderEditor.JPG)
 
 Example SQLBuilder Dialog
 -------------------------
@@ -241,16 +241,16 @@ The example dialog has two tabs.
 
 ### Edit tab
 
-The first tab is the edit tab, hosting the SQLQueryBuilder component. [![DTPSQLQueryBuilderDlgEdit.JPG](./images/DTPSQLQueryBuilderDlgEdit.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/DTPSQLQueryBuilderDlgEdit.JPG)
+The first tab is the edit tab, hosting the SQLQueryBuilder component. ![DTPSQLQueryBuilderDlgEdit.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/DTPSQLQueryBuilderDlgEdit.JPG)
 
 ### SQL Results tab
 
-The second tab is the SQL Results tab, hosting the ResultsViewControl: [![DTPSQLQueryBuilderDlgResults.JPG](./images/DTPSQLQueryBuilderDlgResults.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/DTPSQLQueryBuilderDlgResults.JPG)
+The second tab is the SQL Results tab, hosting the ResultsViewControl: ![DTPSQLQueryBuilderDlgResults.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/DTPSQLQueryBuilderDlgResults.JPG)
 
 Comments / Suggestions
 ======================
 
-**[Lchan.actuate.com](/index.php?title=User:Lchan.actuate.com&action=edit&redlink=1 "User:Lchan.actuate.com (page does not exist)") 22:57, 23 October 2007 (EDT)**
+**User:Lchan.actuate.com 22:57, 23 October 2007 (EDT)**
 
 RE: the API for the Input Types, additional API may be needed to support the following use cases:
 
@@ -287,7 +287,7 @@ This should also be supported by the existing implementation SQLBuilderFileEdito
   public SQLBuilderEditorInput( IConnectionProfile profileInstance, ISQLStatementTextInfo stmtInfo );
   public SQLBuilderEditorInput( IConnectionProfile profileInstance, ISQLStatementTextInfo stmtInfo, IOmitSchemaInfo );
 
-**[jeremyl.sybase.com](/index.php?title=User:Jeremyl.sybase.com&action=edit&redlink=1 "User:Jeremyl.sybase.com (page does not exist)") 15:30, 24 October 2007 (EDT)**
+**User:Jeremyl.sybase.com 15:30, 24 October 2007 (EDT)**
 
 I like these suggestions. I've been looking into the type to use to represent the dialect and unless someone can tell me of an existing class that should be used, I suggest we make a new one SQLBuilderDialectInfo which has 2 string fields for the Product and the Version. These should be populated from the org.eclipse.datatools.modelbase.sql.schema.Database object which has Product and Version fields. I believe these are the fields used by the ParserManager to find the right parser.
 
@@ -295,11 +295,11 @@ For the first use case, (opening the SQLBuilder for a new statement) I think we 
 
   public SQLBuilderEditorInput( IConnectionProfile profileInstance, int stmtType );
 
-**[jeremyl.sybase.com](/index.php?title=User:Jeremyl.sybase.com&action=edit&redlink=1 "User:Jeremyl.sybase.com (page does not exist)") 14:26, 31 October 2007 (GMT)**
+**User:Jeremyl.sybase.com 14:26, 31 October 2007 (GMT)**
 
 The API has been updated to implement the suggestions above. This wiki page has also been updated accordingly.
 
-**[jeremyl.sybase.com](/index.php?title=User:Jeremyl.sybase.com&action=edit&redlink=1 "User:Jeremyl.sybase.com (page does not exist)") 10:00, 17 December 2007 (GMT)** This page has been updated with the following information:
+**User:Jeremyl.sybase.com 10:00, 17 December 2007 (GMT)** This page has been updated with the following information:
 
 *   _setInput_ exceptions.
 *   addition of _IExecuteSQLListener_ interface

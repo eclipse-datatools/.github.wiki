@@ -15,7 +15,7 @@ DTP 1.5 Development Environment
 
 You can develop DTP 1.5 using Eclipse 3.2.x or 3.3 (perhaps other versions too, if you wish), but you must be sure to set the proper _target platform_. The target platform configuration is located in Window->Preferences...->Plug-in Development->Target Platform and looks like:
 
-[![Targetplatform1.JPG](/images/e/ee/Targetplatform1.JPG)](/File:Targetplatform1.JPG)
+![Targetplatform1.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Targetplatform1.JPG)
 
 To use this for developing DTP 1.5, you should have:
 
@@ -28,7 +28,7 @@ You must make sure that the target platform is set correctly. In the configurati
 
 Next, you need to make sure that the correct VM version is being used. Check the second tab on the Target Platform dialog:
 
-[![Targetplatform2.JPG](/images/d/dd/Targetplatform2.JPG)](/File:Targetplatform2.JPG)
+![Targetplatform2.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Targetplatform2.JPG)
 
 If the correct VM version does not appear, selected it from the drop-down list. If the required version does not appear in the drop-down list, then you should add the install location using the Window->Preferences...->Java->Installed JREs page. Once the configuration is set correctly, click "OK" to accept any changes. Regardless of the version of Eclipse that you are running, plug-ins developed within it will be built and tested using a 1.4 VM with Eclipse 3.2.2.
 
@@ -40,7 +40,7 @@ The advantage that the target platform mechanism gives over, for example, restri
 
 Also, you'll want to be sure that the default compiler level is set to a 1.4 VM:
 
-[![Java compiler setting.JPG](/images/7/7f/Java_compiler_setting.JPG)](/File:Java_compiler_setting.JPG)
+![Java compiler setting.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Java_compiler_setting.JPG)
 
 The main point is, however, that DTP 1.5 code **must** be developed using a Eclipse 3.2.2 and 1.4 VM target platform.
 

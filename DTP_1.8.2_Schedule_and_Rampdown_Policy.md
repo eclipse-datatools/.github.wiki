@@ -34,7 +34,7 @@ Schedule
 *   1.8.2RC3 - 2/8/11
 *   1.8.2RC4 - 2/15/11
 *   1.8.2 Release - 2/25/11 (last Friday of February 2011)
-    *   Helios SR2 release train as a +1 project. Those dates are [\[here](http://wiki.eclipse.org/Helios/Simultaneous_Release_Plan)\].
+    *   Helios SR2 release train as a +1 project. Those dates are [ [here](http://wiki.eclipse.org/Helios/Simultaneous_Release_Plan) ].
 
 Things to Keep in Mind
 ----------------------

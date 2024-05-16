@@ -69,7 +69,7 @@ Driver Definitions
 
 ### Too Many Drivers
 
-This list of available drivers can be a bit long and hard to navigate. [![Screenshot](./images/Driver_definition_preference_page.jpg)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Driver_definition_preference_page.jpg "Screenshot").
+This list of available drivers can be a bit long and hard to navigate. ![Screenshot](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Driver_definition_preference_page.jpg "Screenshot").
 
 #### Suggestions
 
