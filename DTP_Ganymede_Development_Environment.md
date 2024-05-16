@@ -17,7 +17,7 @@ DTP Ganymede Development Environment
 
 You can develop DTP Ganymede using Eclipse 3.3.x or 3.4 (perhaps other versions too, if you wish), but you must be sure to set the proper _target platform_. The target platform configuration is located in Window->Preferences...->Plug-in Development->Target Platform and looks like:
 
-[![TargetplatformGanymede1.JPG](./images/TargetplatformGanymede1.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/TargetplatformGanymede1.JPG)
+![TargetplatformGanymede1.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/TargetplatformGanymede1.JPG)
 
 To use this for developing DTP Ganymede, you should have:
 
@@ -29,7 +29,7 @@ You must make sure that the target platform is set correctly. In the configurati
 
 Next, you need to make sure that the correct VM version is being used. Check the second tab on the Target Platform dialog:
 
-[![TargetplatformGanymede2.JPG](./images/TargetplatformGanymede2.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/TargetplatformGanymede2.JPG)
+![TargetplatformGanymede2.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/TargetplatformGanymede2.JPG)
 
 If the correct VM version does not appear, selected it from the drop-down list. If the required version does not appear in the drop-down list, then you should add the install location using the Window->Preferences...->Java->Installed JREs page. Once the configuration is set correctly, click "OK" to accept any changes. Regardless of the version of Eclipse that you are running, plug-ins developed within it will be built as described above. The advantage that the target platform mechanism gives over, for example, restricting yourself to developing only in the required environment is that you can easily switch target platforms to build/test against different Eclipse/VM combinations. For example, if you have the two Eclipse locations mentioned in the above list, then you can change the target platform for a variety of interesting configurations:
 
@@ -38,7 +38,7 @@ If the correct VM version does not appear, selected it from the drop-down list. 
 
 Also, you'll want to be sure that the default compiler level is set to a 1.4 VM:
 
-[![Java compiler setting.JPG](./images/Java_compiler_setting.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Java_compiler_setting.JPG)
+![Java compiler setting.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Java_compiler_setting.JPG)
 
 The main point is, however, that DTP Ganymede code **must** be developed using a Eclipse 3.3.x and 1.4.2 VM target platform.
 

@@ -58,7 +58,7 @@ object
 
 `  <s>strike Proposal 1:</s>`  
 `      `  
-`     `![`Pic27606.jpg`](./images/Pic27606.jpg "Pic27606.jpg")  
+`     `![`Pic27606.jpg`](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Pic27606.jpg)  
 `       `  
 `     <s>strike (WTP existing adopter has to incorporate following changes `  
 `     in their code):`  
@@ -71,7 +71,7 @@ object
 `     ((NonCatalogSchema)schema).setDatabase(database)</s>`  
 
 `  Proposal 2: `***`(Proposal accepted/implemented)`***  
-`     `![`migration2.jpg`](./images/Migration2.jpg "migration2.jpg")  
+`     `![`migration2.jpg`](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Migration2.jpg)  
 `      `  
 `  a. eliminates the need for migration, both at code and persisted resource`  
 `     level, for   existing consumers of WTP as well as DTP by maintaining model`  
@@ -207,7 +207,7 @@ features")
 The attached zip contains a document describing a proposal for
 improvements to the Authorization & Access Control package of SQLModel.
 
-[Media:Proposed_improvements_for_Authorization\_&amp;\_Access_Control_package.zip](./images/Proposed_improvements_for_Authorization_%26_Access_Control_package.zip "wikilink")
+[Media:Proposed_improvements_for_Authorization\_&amp;\_Access_Control_package.zip](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Proposed_improvements_for_Authorization_%26_Access_Control_package.zip)
 
 ### DTP Model Base Ganymede
 
