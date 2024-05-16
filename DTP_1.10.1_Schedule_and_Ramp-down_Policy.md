@@ -23,7 +23,7 @@ This document defines a schedule and set of ramp-down policies for the DTP 1.10.
 Schedule
 --------
 
-DTP is on the Juno SR1 release train as a +1 project. Those dates are [[here](https://wiki.eclipse.org/Juno/Simultaneous_Release_Plan)].
+DTP is on the Juno SR1 release train as a +1 project. Those dates are [ [here](https://wiki.eclipse.org/Juno/Simultaneous_Release_Plan) ].
 
 *   1.10.1 RC1 - 8/20/12
 *   1.10.1 RC2 - 9/3/12
