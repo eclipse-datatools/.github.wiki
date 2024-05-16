@@ -41,7 +41,7 @@ ODA Design-time API for collecting a data source and data set design by an ODA d
 Exemplary Clients
 -----------------
 
-The Eclipse [BIRT](https://www.eclipse.org/birt) project actively consumes the Open Data Access (ODA) framework. It allows any custom data source to plug-in and provide reporting data. See [BIRT FAQ](http://wiki.eclipse.org/index.php/BIRT./FAQ/Data_Access).md for its Data Access support.
+The Eclipse [BIRT](https://www.eclipse.org/birt) project actively consumes the Open Data Access (ODA) framework. It allows any custom data source to plug-in and provide reporting data. See [BIRT FAQ](http://wiki.eclipse.org/index.php/BIRT./FAQ/Data_Access) for its Data Access support.
 
 BIRT's oda consumer component can be found in its CVS source repository in the org.eclipse.birt.data/org.eclipse.birt.data.engine.odaconsumer package.
 

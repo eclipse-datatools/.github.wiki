@@ -24,6 +24,6 @@ DTP PMC Meeting from 2009, October through December
 *   [December 1, 2009](./DTP_PMC_Meeting_Minutes__December_1,_2009 "DTP PMC Meeting Minutes: December 1, 2009")
 *   [December 8, 2009](./DTP_PMC_Meeting_Minutes__December_8,_2009 "DTP PMC Meeting Minutes: December 8, 2009")
 *   December 15, 2009 -- No DTP PMC meeting this week. (See the DTP Project Lead meeting notes for December 14)
-*   [December 22, 2009](./DTP_PMC_Meeting_Minutes__December_22,_2009 "DTP PMC Meeting Minutes: December 22, 2009 (page does not exist)")
-*   [December 29, 2009](./DTP_PMC_Meeting_Minutes__December_29,_2009 "DTP PMC Meeting Minutes: December 29, 2009 (page does not exist)")
+*   December 22, 2009 (page does not exist)
+*   December 29, 2009 (page does not exist)
 
