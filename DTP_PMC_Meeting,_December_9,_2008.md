@@ -32,7 +32,7 @@ Agenda
 ------
 
 *   Talk about ESE (Ingres) suggestions - how best to handle?
-*   Talk about rampdown policy ( [http://wiki.eclipse.org/DTP\_Galileo\_Rampdown_Policy](http://wiki.eclipse.org/DTP_Galileo_Rampdown_Policy) ) \- questions/comments?
+*   Talk about rampdown policy ( [DTP_Galileo_Rampdown_Policy](./DTP_Galileo_Rampdown_Policy) ) \- questions/comments?
 *   Open discussion
 
 Minutes

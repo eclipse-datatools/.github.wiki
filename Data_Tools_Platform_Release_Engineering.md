@@ -212,7 +212,7 @@ Contains common scripts available for use from distribution and component build 
     The [PDE builder](https://help.eclipse.org/help32/index.jsp?topic=/org.eclipse.pde.doc.user/guide/tasks/pde_feature_build.htm) is invoked through a Java task, meaning properties are not inherited. Need to make sure any [PDE builder](https://help.eclipse.org/help32/index.jsp?topic=/org.eclipse.pde.doc.user/guide/tasks/pde_feature_build.htm) specific properties are passed through as vmargs.
     
 7.  Notify tasks in _scripts/monitoring_ need to be updated
-8.  Update html templates so they are compatible with [Phoenix](/Phoenix "Phoenix").
+8.  Update html templates so they are compatible with [Phoenix](https://wiki.eclipse.org/Phoenix).
 
 DTP Component Breakdown
 -----------------------

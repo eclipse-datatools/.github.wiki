@@ -42,7 +42,7 @@ Minutes
 -------
 
 *   Discussed possibly doing the Webinar on the SQL Query Builder and having Duncan lead it, with some help from Linda. Showing SQB functionality and how it integrates with BIRT. Will discuss further in January.
-*   Ask Brian Payton & Duncan to make their SQB plan more public (the spreadsheet) (done here [http://wiki.eclipse.org/SQB\_Galileo\_Work\_in\_Progress](http://wiki.eclipse.org/SQB_Galileo_Work_in_Progress))
+*   Ask Brian Payton & Duncan to make their SQB plan more public (the spreadsheet) ( done here [SQB_Galileo_Work_in_Progress](http://wiki.eclipse.org/SQB_Galileo_Work_in_Progress) )
 *   For the New Table wizard... Do the following in January
     *   1) Send a final e-mail to NEC explaining the situation and saying we would remove committer rights if we don't hear anything (give a deadline).
     *   2) Send a message to the newsgroup/mailing lists explaining the situation, that we are going to archive the wizard unless someone steps up to maintain the code (do bug fixes/enhancements).
