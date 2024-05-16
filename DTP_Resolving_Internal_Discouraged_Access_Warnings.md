@@ -17,15 +17,15 @@ An access rule exception needs to be set for the plug-in project's build configu
 
 *   For the plug-in project, open the build configuration page (either <alt-enter> or "Properties" from the context menu for the plug-in project), and select the "Libraries" tab for "Java Build Path":
 
-[![Build path page.JPG](./images/Build_path_page.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Build_path_page.JPG)
+![Build path page.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Build_path_page.JPG)
 
 *   Expand the "Plug-in Dependencies" node (**note:** watch out, since the "JRE System Library" node has an "Access rules" child too, and setting the filter there will not work as expected) and select "Access rules":
 
-[![Build path page access rule.JPG](./images/Build_path_page_access_rule.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Build_path_page_access_rule.JPG)
+![Build path page access rule.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Build_path_page_access_rule.JPG)
 
 *   "Edit" then "Add" to define the following rule:
 
-[![Build path page add access rule.JPG](./images/Build_path_page_add_access_rule.JPG)](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Build_path_page_add_access_rule.JPG)
+![Build path page add access rule.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Build_path_page_add_access_rule.JPG)
 
 *   Accept the changes to the Access Rules, and rebuild the plug-in
 

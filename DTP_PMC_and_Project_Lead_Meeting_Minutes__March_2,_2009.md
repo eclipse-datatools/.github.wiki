@@ -34,7 +34,7 @@ Agenda
 ------
 
 *   DTP 1.6.2 is out the door! Congrats to everybody! According to my count, 72 bugs were closed for the milestone (only 1/2 of the 142 we did for 1.6.2, but we were also going gangbusters on Galileo at the same time)
-*   Impending 1.7 M6 deadline (API freeze) coming up... I-Build Tuesday, March, 10 2009 (SH) (see [Galileo Rampdown Policy](http://wiki.eclipse.org/DTP_Galileo_Rampdown_Policy))
+*   Impending 1.7 M6 deadline (API freeze) coming up... I-Build Tuesday, March, 10 2009 (SH) ( see [Galileo Rampdown Policy](https://wiki.eclipse.org/DTP_Galileo_Rampdown_Policy) )
     *   What are the major bits not in yet?
     *   We have 27 bugs assigned to the 1.7 M4, M5, and M6 milestones that either need to be resolved for M6 or redistributed to M7 or future. [Here's the query.](http://tinyurl.com/b56lov) Please take a look at this list this week and see what you can do to pare it down.
 *   Status
