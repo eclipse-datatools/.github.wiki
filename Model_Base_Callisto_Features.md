@@ -5,7 +5,7 @@ Model Base Callisto Features
 
 ← [Back to Model Base Main Page](./Model_Base "Model Base")
 
-Note: This page discusses topics related to the 2006 [Callisto Simultaneous Release](https://www.eclipse.org/projects/callisto.php). Most of the Callisto pages are deprecated. You are urged to find current information on pages related to [the 2007 effort](https://www.eclipse.org/projects/europa.php), currently named the [Europa Simultaneous Release](/Europa_Simultaneous_Release "Europa Simultaneous Release").
+Note: This page discusses topics related to the 2006 [Callisto Simultaneous Release](https://www.eclipse.org/projects/callisto.php). Most of the Callisto pages are deprecated. You are urged to find current information on pages related to [the 2007 effort](https://www.eclipse.org/projects/europa.php), currently named the [Europa Simultaneous Release](https://wiki.eclipse.org/Europa_Simultaneous_Release).
 
 Contents
 --------

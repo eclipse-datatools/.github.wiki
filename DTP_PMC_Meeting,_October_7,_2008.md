@@ -74,15 +74,15 @@ Action Items
 *   Brian - Update DTP project plan for Enablement
 *   Brian - Find deadlines for DTP project plan (done, see below)
 
-1\. By \*September 30th, 2008\*, all projects will have public project
+1. By \*September 30th, 2008\*, all projects will have public project
    plans in the standardized project plan format see
    [https://wiki.eclipse.org/Development_Resources/Project_Plan](https://wiki.eclipse.org/Development_Resources/Project_Plan).
-2\. The PMCs will review these plans during the month of October 2008.
-3\. The PMCs will deliver these plans to the Planning Council at the
+2. The PMCs will review these plans during the month of October 2008.
+3. The PMCs will deliver these plans to the Planning Council at the
    end of October and the Planning Council will meet during the month
    of November (either physically or virtually) to write the planning
    section of the Roadmap.
-4\. The Planning and Requirements Councils will deliver the complete
+4. The Planning and Requirements Councils will deliver the complete
    Roadmap document to the Board of Directors at the end of November
    for the Board's consideration and approval during a plenary
    Council+Board meeting in December.

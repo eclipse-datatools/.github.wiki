@@ -31,7 +31,7 @@ Agenda
 
 *   What are we calling the initial 1.7.1 builds? (Jong/Xiaoying e-mail)
     *   Do we change the build name from XXX-1.7.1-XXX.zip to XXX-1.7.1M1-XXX.zip?
-*   End of release cleanup list: [https://wiki.eclipse.org/Galileo/Final_Daze](https://wiki.eclipse.org/Galileo/Final_Daze "Galileo Final Daze")
+*   End of release cleanup list: [https://wiki.eclipse.org/Galileo/Final_Daze](https://wiki.eclipse.org/Galileo/Final_Daze)
 *   Planning Council proposed dates for Helios (June 2010 release)
     *   M1 8/7 - 8/21
     *   M2 9/18 - 10/2
