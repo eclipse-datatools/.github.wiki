@@ -16,7 +16,7 @@ Minutes
 -------
 
 *   Discussion about [EclipseCon 2007 "unfair" debate](http://wassim-melhem.blogspot.com/2006/11/eclipsecon2007-is-unnecessarily.html)
-*   Update on [Orbit meeting from November 7](/Orbit_Minutes_061107 "Orbit Minutes 061107")
+*   Update on [Orbit meeting from November 7](https://wiki.eclipse.org/Orbit_Minutes_061107)
 *   Update on Architecture Council "Component Catalog" initiative
 *   Discussion about possible point release in 7Q1
     *   Some features might not make DTP 1.0 release date

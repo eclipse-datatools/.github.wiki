@@ -26,7 +26,7 @@ Agenda
 *   (John): DTP 1.0 RC0 status
 *   DTP API contract: Default proposal -- Follow the platform, see:
     *   [Eclipse 3.3 Project Plan:Compatibility with Previous Releases](https://www.eclipse.org/eclipse/development/eclipse_project_plan_3_3.html)
-    *   [API Rules of Engagement](https://www.eclipse.org/articles/Article-API%20use/eclipse-api-usage-rules.html) by Jim des Rivières
+    *   [API Rules of Engagement](https://www.eclipse.org/articles/article/?file=Article-API-Use/index.html) by Jim des Rivières
 *   DTP 1.0 ramp-down policy
     *   [Draft version](https://www.eclipse.org/datatools/pmc/endgame_plans/dtp_1.0/DTP%201.0%20Endgame%20Plan.htm)
 *   Re-use of [Apache Derby Eclipse](http://db.apache.org/derby/releases/release-10.1.3.1.cgi) plug-in?
