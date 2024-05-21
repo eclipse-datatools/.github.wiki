@@ -64,5 +64,5 @@ Action Items
 ------------
 
 *   Create Wiki page for Incubator Enablement Component promotion
-*   [DTP Incubator Graduation Policy](/DTP_Incubator_Graduation_Policy "DTP Incubator Graduation Policy")
+*   [DTP Incubator Graduation Policy](/DTP_Incubator_Promotion_Policy "DTP Incubator Graduation Policy")
 
