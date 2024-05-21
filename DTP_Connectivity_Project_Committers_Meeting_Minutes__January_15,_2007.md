@@ -32,14 +32,14 @@ Minutes
 *   Project schedule
     *   Project plan must be submitted to PMC by Feb. 16.
     *   DTP became part of Europa "train" as of M4 (Dec 21). Next milestone: M5, Feb. 16.
-    *   See [Europa milestones](/Europa_Simultaneous_Release#Milestones_and_Release_Candidates "Europa Simultaneous Release") for more details (note, DTP is a +1 dependency)
+    *   See [Europa milestones](https://wiki.eclipse.org/Europa_Simultaneous_Release#Milestones_and_Release_Candidates "Europa Simultaneous Release") for more details (note, DTP is a +1 dependency)
 *   Platform versions
     *   Should develop against Eclipse 3.2 "stack" using JDK 1.4
     *   Will test against Europa stack
-    *   See [PMC/Lead meeting minutes for Jan. 15](/DTP_PMC_and_Project_Lead_Meeting_Minutes:_January_15,_2007 "DTP PMC and Project Lead Meeting Minutes: January 15, 2007")
+    *   See [PMC/Lead meeting minutes for Jan. 15](/DTP_PMC_and_Project_Lead_Meeting_Minutes__January_15,_2007 "DTP PMC and Project Lead Meeting Minutes: January 15, 2007")
 *   Europa requirements
-    *   See [PMC/Lead meeting minutes for Jan. 15](/DTP_PMC_and_Project_Lead_Meeting_Minutes:_January_15,_2007 "DTP PMC and Project Lead Meeting Minutes: January 15, 2007")
-    *   See [Europa project wiki](/Europa_Simultaneous_Release "Europa Simultaneous Release") for more details
+    *   See [PMC/Lead meeting minutes for Jan. 15](/DTP_PMC_and_Project_Lead_Meeting_Minutes__January_15,_2007 "DTP PMC and Project Lead Meeting Minutes: January 15, 2007")
+    *   See [Europa project wiki](https://wiki.eclipse.org/Europa_Simultaneous_Release "Europa Simultaneous Release") for more details
 
 Action Items
 ------------
