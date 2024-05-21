@@ -35,7 +35,7 @@ Agenda
     *   setting up contacts within SQL Server/JDBC driver team to help with implementation details
 *   Follow up on making ODA templates plug-in optional (John)
 *   Discuss when we want a M7/RC0 milestone build per Xiaoying's e-mail
-    *   According to the timetable of Ganymede ( [https://wiki.eclipse.org/Ganymede_Simultaneous_Release#Milestones_and_Release_Candidates](https://wiki.eclipse.org/Ganymede_Simultaneous_Release#Milestones_and_Release_Candidates) ), dtp M7/RC0 release will be delivered on May 5th.
+    *   According to the timetable of Ganymede ([http://wiki.eclipse.org/Ganymede\_Simultaneous\_Release#Milestones\_and\_Release_Candidates](http://wiki.eclipse.org/Ganymede_Simultaneous_Release#Milestones_and_Release_Candidates) ), dtp M7/RC0 release will be delivered on May 5th.
     *   Since there are only 3 RC0 bugs remain in Bugzilla, if there’s any chance that RC0 candidate build can be posted earlier, would you please let us know? Otherwise, we will post RC0 build on May 5th (SHA time) , upload the update site and update for Ganymede, as we did for M6.
     *   Shanghai office is closed between 5.1-5.3. But the build continues to be upload on 5.1-5.2.
 *   Discuss John's earlier e-mail this week about bug counts:
