@@ -28,7 +28,7 @@ Agenda
 ------
 
 *   (John): Reminder - No PMC meeting next week (Planning Council)
-*   (John): PMC input on [Ganymede requirements](/Ganymede_Simultaneous_Release "Ganymede Simultaneous Release")?
+*   (John): PMC input on [Ganymede requirements](https://wiki.eclipse.org/Ganymede_Simultaneous_Release "Ganymede Simultaneous Release")?
 
 Minutes
 -------

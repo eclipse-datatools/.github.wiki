@@ -18,7 +18,7 @@ Tutorials
 ---------
 
 *   [Using and Extending Eclipse Data Tools (DTP)](http://www.eclipsecon.org/2009/sessions?id=686)
-    *   For pre-requisites, see [here](http://wiki.eclipse.org/EclipseCon_2009_DTP_Tutorial_Prerequisites)
+    *   For pre-requisites, see [here](https://wiki.eclipse.org/EclipseCon_2009_DTP_Tutorial_Prerequisites)
 
 Long Talks
 ----------
