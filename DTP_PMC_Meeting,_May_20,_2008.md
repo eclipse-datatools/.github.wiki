@@ -29,7 +29,7 @@ Regrets
 Agenda
 ------
 
-*   Sheila/David Williams DTP/WTP smoke test question resolution (just to let Sheila know) ([http://wiki.eclipse.org/DTP\_Smoke\_Test](./DTP_Smoke_Test))
+*   Sheila/David Williams DTP/WTP smoke test question resolution (just to let Sheila know) ([DTP_Smoke_Test](./DTP_Smoke_Test))
 *   Ecore-ODA driver - how's that going? are they splitting into an ECore 2.2.x version and a 2.3 version?
 *   Ingres wants to contribute to Enablement (yay!)
 *   Community question about Babel project involvement and internationalization - what's our level of support for internationalization in 1.6?

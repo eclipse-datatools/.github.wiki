@@ -32,7 +32,7 @@ So here's "the plan"...
 
 I'm going to deliver these changes into the main code base unless I hear big opposition from anybody with detailed reasons why this isn't a good idea. These changes will require minimal work by adopters and I will make sure that it's as minimal as possible. But I believe the risk is well worth the reward in simplified usability for users and adopters.
 
-Please leave comments in this bug: \[BZ 225651 [\[1\]](https://bugs.eclipse.org/bugs/show_bug.cgi?id=225651)\]
+Please leave comments in this bug: [BZ 225651](https://bugs.eclipse.org/bugs/show_bug.cgi?id=225651)
 
 You have until Friday, April 11 to submit comments. On Monday, April, 14, I will start delivering code into the DTP Ganymede code stream.
 

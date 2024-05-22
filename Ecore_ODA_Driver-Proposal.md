@@ -24,7 +24,7 @@ Initial code has been committed (see [CVS](/Ecore_ODA_Driver#CVS "Ecore ODA Driv
 
 Contribution tracked at [Bugzilla 132958](https://bugs.eclipse.org/bugs/show_bug.cgi?id=132958).
 
-It is hoped that a useful release will be complete in time for [Galileo](/Galileo "Galileo").
+It is hoped that a useful release will be complete in time for [Galileo](https://wiki.eclipse.org/Galileo "Galileo").
 
 Getting Started
 ---------------
@@ -39,6 +39,6 @@ The plug-ins are available from the [Eclipse Data Tools Platform (DTP) Project D
 Contributors
 ------------
 
-*   [Jeff Ramsdale](/User:Jeff.ramsdale.gmail.com "User:Jeff.ramsdale.gmail.com")
-*   [Tim Myer](/User:Timezra.gmail.com "User:Timezra.gmail.com")
+*   [Jeff Ramsdale](https://wiki.eclipse.org/User:Jeff.ramsdale.gmail.com "User:Jeff.ramsdale.gmail.com")
+*   [Tim Myer](https://wiki.eclipse.org/User:Timezra.gmail.com "User:Timezra.gmail.com")
 
