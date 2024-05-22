@@ -1,0 +1,40 @@
+
+
+DTP PMC Meeting September 4, 2007
+=================================
+
+← [Back to DTP PMC Meeting Page](/DTP_PMC_Meeting "DTP PMC Meeting")
+
+Contents
+--------
+
+*   [1 Attendees](#Attendees)
+*   [2 Regrets](#Regrets)
+*   [3 Agenda](#Agenda)
+*   [4 Minutes](#Minutes)
+*   [5 Action Items](#Action-Items)
+
+Attendees
+---------
+
+*   John Graham
+*   Sheila Sholars
+*   Linda Chan
+
+Regrets
+-------
+
+Agenda
+------
+
+Minutes
+-------
+
+*   Discussion about DTP planning progress
+    *   Draft project plans for review next Monday
+    *   VisQ moving along, more documentation posted
+*   Discussion about tomorrow's open requirements call
+
+Action Items
+------------
+

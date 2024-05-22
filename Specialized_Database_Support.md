@@ -45,7 +45,7 @@ Once you have a complete content provider for DSE, the next level of support is 
 Model Specialization
 ====================
 
-Specializing a model for DTP means taking one or both of the _SQL_ and _DBDefinition_ models and extending them. This is [EMF territory](https://www.eclipse.org/emf/): the _SQL_ and _DBDefinition_ models are built using EMF, and hence you will need to use EMF knowledge and techniques to extend them. Fortunately, the Apache Derby examples give a good place to start, and the EMF page linked above has a number of good articles and tutorials.
+Specializing a model for DTP means taking one or both of the _SQL_ and _DBDefinition_ models and extending them. This is [EMF territory](https://eclipse.dev/modeling/emf/): the _SQL_ and _DBDefinition_ models are built using EMF, and hence you will need to use EMF knowledge and techniques to extend them. Fortunately, the Apache Derby examples give a good place to start, and the EMF page linked above has a number of good articles and tutorials.
 
 (More to come in this section...)
 

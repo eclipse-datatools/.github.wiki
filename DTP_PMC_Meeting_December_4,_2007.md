@@ -1,0 +1,44 @@
+
+
+DTP PMC Meeting December 4, 2007
+================================
+
+← [Back to DTP PMC Meeting Page](/DTP_PMC_Meeting "DTP PMC Meeting")
+
+Contents
+--------
+
+*   [1 Attendees](#Attendees)
+*   [2 Regrets](#Regrets)
+*   [3 Agenda](#Agenda)
+*   [4 Minutes](#Minutes)
+*   [5 Action Items](#Action-Items)
+
+Attendees
+---------
+
+*   John Graham
+*   Sheila Sholars
+*   Linda Chan
+
+Regrets
+-------
+
+Agenda
+------
+
+*   DTP PMC meeting next week, face-to-face
+    *   Time?
+    *   Location?
+*   Xerces version in Orbit updated: what to do?
+
+Minutes
+-------
+
+*   Discussion and decision where/when to meet
+*   Linda and Lin will look into the Xerces upgrade question
+*   EclipseCon update
+
+Action Items
+------------
+
