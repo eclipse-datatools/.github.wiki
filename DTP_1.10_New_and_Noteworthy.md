@@ -3,7 +3,7 @@
 DTP 1.10 New and Noteworthy
 ===========================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
   
 The DTP 1.10 release contains various bug fixes. Here's a list of the resolved bugs:

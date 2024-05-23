@@ -3,7 +3,7 @@
 DTP 1.6.2 Update Manager Issues
 ===============================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
 Purpose
 -------

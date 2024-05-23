@@ -3,12 +3,12 @@
 DTP Connectivity Project Committers Meeting Minutes: January 22, 2007
 =====================================================================
 
-← [Back to DTP Connectivity Project Committers' Meeting Page](/DTP_Connectivity_Project_Committers_Meeting "DTP Connectivity Project Committers Meeting")
+← [Back to DTP Connectivity Project Committers' Meeting Page](./DTP_Connectivity_Project_Committers_Meeting "DTP Connectivity Project Committers Meeting")
 
 Minutes
 -------
 
-*   Review project goals/themes for Europa (See [last week's meeting minutes](/DTP_Connectivity_Project_Committers_Meeting_Minutes__January_15,_2007 "DTP Connectivity Project Committers Meeting Minutes: January 15, 2007") for the original list)
+*   Review project goals/themes for Europa (See [last week's meeting minutes](./DTP_Connectivity_Project_Committers_Meeting_Minutes__January_15,_2007 "DTP Connectivity Project Committers Meeting Minutes: January 15, 2007") for the original list)
     *   Support for multi-dimensional data sources within ODA
     *   Enable database recognizer extension
 *   IBM contribution for Enablement project (planned for Europa timeframe)

@@ -3,9 +3,9 @@
 DTP Message Bundle Conversion Tool
 ==================================
 
-(Redirected from [Message Bundle Conversion Tool](/index.php?title=Message_Bundle_Conversion_Tool&redirect=no "Message Bundle Conversion Tool"))
+(Redirected from [Message Bundle Conversion Tool](./index.php?title=Message_Bundle_Conversion_Tool&redirect=no "Message Bundle Conversion Tool"))
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
 Contents
 --------

@@ -3,7 +3,7 @@
 DTP PMC Meeting November 7, 2006
 ================================
 
-← [Back to DTP PMC Meeting Page](/DTP_PMC_Meeting "DTP PMC Meeting")
+← [Back to DTP PMC Meeting Page](./DTP_PMC_Meeting "DTP PMC Meeting")
 
 Attendees
 ---------
@@ -33,7 +33,7 @@ Minutes
     *   In a perfect world, DTP HEAD works on M4 without modification
     *   We might have to tweak DTP HEAD and, at worst, branch to accomodate 3.3 changes
     *   Plan is to monitor integration builds toward platform M4 and see what happens
-*   Reminder: [Requirements Council](/DTP_Requirements_Council "DTP Requirements Council") calls tonight and tomorrow
+*   Reminder: [Requirements Council](./DTP_Requirements_Council "DTP Requirements Council") calls tonight and tomorrow
 
 Action Items
 ------------

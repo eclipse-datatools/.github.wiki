@@ -3,7 +3,7 @@
 DTP 0.7 Rampdown Plan
 =====================
 
-← [Back](/Build_Policies_and_Procedures "Build Policies and Procedures")
+← [Back](./Build_Policies_and_Procedures "Build Policies and Procedures")
 
 Contents
 --------

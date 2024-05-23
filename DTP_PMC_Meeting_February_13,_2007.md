@@ -3,7 +3,7 @@
 DTP PMC Meeting February 13, 2007
 =================================
 
-← [Back to DTP PMC Meeting Page](/DTP_PMC_Meeting "DTP PMC Meeting")
+← [Back to DTP PMC Meeting Page](./DTP_PMC_Meeting "DTP PMC Meeting")
 
 Contents
 --------
@@ -25,7 +25,7 @@ Agenda
 
 *   Proposal: Adopt Orbit supplied version of Xerces for DTP 1.5
 *   (John): Additional Sybase help for DTP
-*   Review [I-build](/DTP_Europa_Build_Schedule "DTP Europa Build Schedule") proposal
+*   Review [I-build](./DTP_Europa_Build_Schedule "DTP Europa Build Schedule") proposal
 *   Review "extender" and "end-user" features, if necessary
 *   Review Rob's feature definition proposal
 

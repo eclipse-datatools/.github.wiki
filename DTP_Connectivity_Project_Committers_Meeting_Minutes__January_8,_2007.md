@@ -3,14 +3,14 @@
 DTP Connectivity Project Committers Meeting Minutes: January 8, 2007
 ====================================================================
 
-← [Back to DTP Connectivity Project Committers' Meeting Page](/DTP_Connectivity_Project_Committers_Meeting "DTP Connectivity Project Committers Meeting")
+← [Back to DTP Connectivity Project Committers' Meeting Page](./DTP_Connectivity_Project_Committers_Meeting "DTP Connectivity Project Committers Meeting")
 
 Minutes
 -------
 
 *   Thanks for the hard work on 1.0
 *   DTP 1.0 Retrospective
-    *   The PMC is looking for feedback regarding the 1.0 release, processes, etc. to the PMC. More details can be found [here](/DTP_PMC_and_Project_Lead_Meeting_Minutes__January_8,_2007 "DTP PMC and Project Lead Meeting Minutes: January 8, 2007").
+    *   The PMC is looking for feedback regarding the 1.0 release, processes, etc. to the PMC. More details can be found [here](./DTP_PMC_and_Project_Lead_Meeting_Minutes__January_8,_2007 "DTP PMC and Project Lead Meeting Minutes: January 8, 2007").
     *   Please provide any feedback specific to connectivity directly to Rob (he's got thick skin, so you don't need to pull any punches ;-))
 *   Maintenance Releases for 0.9 and 1.0
     *   Please let Rob or the PMC know if there are any critical defects which you feel must be fixed in either the 0.9 or 1.0 releases (anything that can't wait until the Europa release).

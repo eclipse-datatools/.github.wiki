@@ -3,7 +3,7 @@
 DTP 0.9 Rampdown Plan
 =====================
 
-← [Back](/Build_Policies_and_Procedures "Build Policies and Procedures")
+← [Back](./Build_Policies_and_Procedures "Build Policies and Procedures")
 
 The endgame ("rampdown") policy for DTP 0.9 can be found on the [DTP development site](https://www.eclipse.org/datatools/pmc/dtp_callisto_endgame/DTP%200.9%20Endgame%20Plan.htm).
 

@@ -3,7 +3,7 @@
 EclipseCon 2009 DTP Sessions
 ============================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
 Contents
 --------

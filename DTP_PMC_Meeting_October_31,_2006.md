@@ -3,7 +3,7 @@
 DTP PMC Meeting October 31, 2006
 ================================
 
-← [Back to DTP PMC Meeting Page](/DTP_PMC_Meeting "DTP PMC Meeting")
+← [Back to DTP PMC Meeting Page](./DTP_PMC_Meeting "DTP PMC Meeting")
 
 Attendees
 ---------
@@ -25,7 +25,7 @@ Minutes
 *   DTP 1.0 status: M4 builds proceeding as usual
 *   Suggestion that DTP might need a point release (like 1.2) just before EclipseCon 2007
 *   Discussion of next Requirements Council calls
-    *   [Two calls scheduled](/DTP_Requirements_Council "DTP Requirements Council") to cover as many time zones as possible
+    *   [Two calls scheduled](./DTP_Requirements_Council "DTP Requirements Council") to cover as many time zones as possible
     *   Each PMC member should make an effort to inform known DTP and WTP/rdb adopters about these calls
     *   Purpose of these meetings is to discuss process and themes, not specific requirements
 
@@ -33,7 +33,7 @@ Action Items
 ------------
 
 *   John: Create Bugzilla queries for use in status meetings
-    *   Update 11/1: [Wiki page](/DTP_1.0_Useful_Bugzilla_Queries "DTP 1.0 Useful Bugzilla Queries") with links created
+    *   Update 11/1: [Wiki page](./DTP_1.0_Useful_Bugzilla_Queries "DTP 1.0 Useful Bugzilla Queries") with links created
 *   PMC: Consider API policy statement alternatives for next week
 *   PMC: Contact potentially interested parties about Requirements Council meetings
 

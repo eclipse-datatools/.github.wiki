@@ -3,7 +3,7 @@
 DTP PMC Meeting July 10, 2007
 =============================
 
-← [Back to DTP PMC Meeting Page](/DTP_PMC_Meeting "DTP PMC Meeting")
+← [Back to DTP PMC Meeting Page](./DTP_PMC_Meeting "DTP PMC Meeting")
 
 Contents
 --------

@@ -3,7 +3,7 @@
 DTP Europa Build Schedule
 =========================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
 Contents
 --------
@@ -24,7 +24,7 @@ Document Status
 Introduction
 ------------
 
-DTP 1.5 is part of the Europa release. As such, our milestones, release candidates, and final release date are determined by Europa. DTP is a "+1 dependency" on the Eclipse platform, and the dates of specific milestones can be found [here](https://wiki.eclipse.org/Europa_Simultaneous_Release "Europa Simultaneous Release"), Milestones and Release Candidates section. Within these milestones and release candidates, DTP will have regular "integration builds" (or "I-builds") so that adopters can check progress toward eventual milestones. As discussed in the [DTP 1.5 Project Plan](/DTP_1.5_Project_Plan "DTP 1.5 Project Plan"), DTP will strive to have an I-build as soon as possible after platform milestone and release candidate builds. The purpose of this page is to supplement the project plan with further definition of terms and dates.
+DTP 1.5 is part of the Europa release. As such, our milestones, release candidates, and final release date are determined by Europa. DTP is a "+1 dependency" on the Eclipse platform, and the dates of specific milestones can be found [here](https://wiki.eclipse.org/Europa_Simultaneous_Release "Europa Simultaneous Release"), Milestones and Release Candidates section. Within these milestones and release candidates, DTP will have regular "integration builds" (or "I-builds") so that adopters can check progress toward eventual milestones. As discussed in the [DTP 1.5 Project Plan](./DTP_1.5_Project_Plan "DTP 1.5 Project Plan"), DTP will strive to have an I-build as soon as possible after platform milestone and release candidate builds. The purpose of this page is to supplement the project plan with further definition of terms and dates.
 
 Definition of Terms
 -------------------

@@ -3,7 +3,7 @@
 DTP 1.9 New and Noteworthy
 ==========================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
 This page documents a few of the things we think are New & Noteworthy for the DTP 1.9 (Indigo) release.
 

@@ -3,7 +3,7 @@
 DTP PMC Meeting, April 22, 2008
 ===============================
 
-← [Back to DTP PMC Meeting Page](/DTP_PMC_Meeting "DTP PMC Meeting")
+← [Back to DTP PMC Meeting Page](./DTP_PMC_Meeting "DTP PMC Meeting")
 
 Contents
 --------
@@ -31,7 +31,7 @@ Agenda
 *   Apologies in advance if I have to bounce out briefly (again)
 *   Talk about IP Log status
 *   Talk about incubator promotion policy
-    *   [DTP Incubator Promotion Policy](/DTP_Incubator_Promotion_Policy "DTP Incubator Promotion Policy")
+    *   [DTP Incubator Promotion Policy](./DTP_Incubator_Promotion_Policy "DTP Incubator Promotion Policy")
 *   Open discussion
 
 Minutes

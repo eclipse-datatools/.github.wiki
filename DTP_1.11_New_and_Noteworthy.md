@@ -3,7 +3,7 @@
 DTP 1.11 New and Noteworthy
 ===========================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project#DTP_1.11_.28.22Kepler.22.29_Information "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project#DTP_1.11_.28.22Kepler.22.29_Information "Data Tools Platform Project")
 
   
 The DTP 1.11 release contains various bug fixes. Here's a list of the resolved bugs:

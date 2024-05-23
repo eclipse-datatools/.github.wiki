@@ -3,7 +3,7 @@
 DTP PMC Meeting, August 19, 2008
 ================================
 
-← [Back to DTP PMC Meeting Page](/DTP_PMC_Meeting "DTP PMC Meeting")
+← [Back to DTP PMC Meeting Page](./DTP_PMC_Meeting "DTP PMC Meeting")
 
 Contents
 --------
@@ -43,7 +43,7 @@ Agenda
     *   September 5 (SH time) build will be the RC2 integration build. Test on September 5 & September 8, rebuild if issues arise
     *   Just testing after that until September 16
 *   Galileo planning
-    *   [DTP Galileo Planning Draft](/DTP_Galileo_Planning "DTP Galileo Planning")
+    *   [DTP Galileo Planning Draft](./DTP_Galileo_Planning "DTP Galileo Planning")
     *   Need input from each PMC member's company to contribute to the Galileo effort
         *   What priorities do you have? Where do you plan on contributing resources?
     *   Actuate/ODA initial list of high-level projects (thanks Linda!)

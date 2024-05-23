@@ -148,7 +148,7 @@ The ODA framework currently integrates with the Connection Profile framework to 
 
 2) Initial Integration with the SQL Query Builder and SQL Query Model (MH) [Bugzilla 204344](https://bugs.eclipse.org/bugs/show_bug.cgi?id=204344)
 
-The [SQL Query Builder](/DTP_SQL_Query_Builder_Ganymede_Project_Plan "DTP SQL Query Builder Ganymede Project Plan") planned in Ganymede is a powerful tool that allows users the freedom to create queries to access a relational data source without detail knowledge of the SQL syntax. The same tool also provides the option to edit a SQL query text directly. Any editing made in either the textual or graphical pane would be automatically reflected in the other.
+The [SQL Query Builder](./DTP_SQL_Query_Builder_Ganymede_Project_Plan "DTP SQL Query Builder Ganymede Project Plan") planned in Ganymede is a powerful tool that allows users the freedom to create queries to access a relational data source without detail knowledge of the SQL syntax. The same tool also provides the option to edit a SQL query text directly. Any editing made in either the textual or graphical pane would be automatically reflected in the other.
 
 This integration project plans to provide ODA adapters to the the SQL Query Builder and SQL Query Model. With the adapters, an ODA-compliant consumer application can consume the builder, as well as other custom ODA providers, through the same ODA API.
 

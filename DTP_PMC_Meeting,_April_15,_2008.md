@@ -3,7 +3,7 @@
 DTP PMC Meeting, April 15, 2008
 ===============================
 
-← [Back to DTP PMC Meeting Page](/DTP_PMC_Meeting "DTP PMC Meeting")
+← [Back to DTP PMC Meeting Page](./DTP_PMC_Meeting "DTP PMC Meeting")
 
 Contents
 --------
@@ -64,5 +64,5 @@ Action Items
 ------------
 
 *   Create Wiki page for Incubator Enablement Component promotion
-*   [DTP Incubator Graduation Policy](/DTP_Incubator_Promotion_Policy "DTP Incubator Graduation Policy")
+*   [DTP Incubator Graduation Policy](./DTP_Incubator_Promotion_Policy "DTP Incubator Graduation Policy")
 

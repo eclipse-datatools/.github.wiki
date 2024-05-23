@@ -3,7 +3,7 @@
 DTP 1.5 Documentation
 =====================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
 DTP User Assistance Guidelines
 ------------------------------

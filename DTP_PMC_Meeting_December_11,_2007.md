@@ -3,7 +3,7 @@
 DTP PMC Meeting December 11, 2007
 =================================
 
-← [Back to DTP PMC Meeting Page](/DTP_PMC_Meeting "DTP PMC Meeting")
+← [Back to DTP PMC Meeting Page](./DTP_PMC_Meeting "DTP PMC Meeting")
 
 Contents
 --------
@@ -32,7 +32,7 @@ Agenda
 *   DTP 1.5.2/1.6 status and plans
 *   Update on SAP MaxDB contribution ([BZ197806](https://bugs.eclipse.org/bugs/show_bug.cgi?id=197806))
 *   DTP Incubator proposal update
-*   [Milestone Sign-off policy for Ganymede](/DTP_Ganymede_Milestone_Sign-off_Policy "DTP Ganymede Milestone Sign-off Policy")
+*   [Milestone Sign-off policy for Ganymede](./DTP_Ganymede_Milestone_Sign-off_Policy "DTP Ganymede Milestone Sign-off Policy")
 *   Connectivity wizards usability
     *   Current status
     *   Planning for Ganymede
@@ -53,7 +53,7 @@ Minutes
 *   John needs to schedule DTP Incubator creation review
 *   Discussion about Modeling proposal
 *   Discussion about Connectivity wizards usability
-*   Agreement on [Milestone Sign-off policy for Ganymede](/DTP_Ganymede_Milestone_Sign-off_Policy "DTP Ganymede Milestone Sign-off Policy") with exclusion for Enablement
+*   Agreement on [Milestone Sign-off policy for Ganymede](./DTP_Ganymede_Milestone_Sign-off_Policy "DTP Ganymede Milestone Sign-off Policy") with exclusion for Enablement
 
 Action Items
 ------------

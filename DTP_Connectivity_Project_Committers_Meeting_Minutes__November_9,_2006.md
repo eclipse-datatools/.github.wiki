@@ -3,7 +3,7 @@
 DTP Connectivity Project Committers Meeting Minutes: November 9, 2006
 =====================================================================
 
-← [Back to DTP Connectivity Project Committers' Meeting Page](/DTP_Connectivity_Project_Committers_Meeting "DTP Connectivity Project Committers Meeting")
+← [Back to DTP Connectivity Project Committers' Meeting Page](./DTP_Connectivity_Project_Committers_Meeting "DTP Connectivity Project Committers Meeting")
 
 Minutes
 -------

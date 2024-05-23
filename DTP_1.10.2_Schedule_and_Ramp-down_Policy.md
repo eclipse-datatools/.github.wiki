@@ -3,7 +3,7 @@
 DTP 1.10.2 Schedule and Ramp-down Policy
 ========================================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
   
 

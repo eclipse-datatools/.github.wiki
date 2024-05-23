@@ -3,7 +3,7 @@
 Data Tools Platform:Release Engineering
 =======================================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
   
 **This information is preliminary. While this system is available within CVS, it is not currently used to generate the DTP builds.**

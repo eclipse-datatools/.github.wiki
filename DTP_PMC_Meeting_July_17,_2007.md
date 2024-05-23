@@ -3,7 +3,7 @@
 DTP PMC Meeting July 17, 2007
 =============================
 
-← [Back to DTP PMC Meeting Page](/DTP_PMC_Meeting "DTP PMC Meeting")
+← [Back to DTP PMC Meeting Page](./DTP_PMC_Meeting "DTP PMC Meeting")
 
 Contents
 --------
@@ -29,7 +29,7 @@ Agenda
 ------
 
 *   Reminder: John on vacation 7/23 -- 8/3, no DTP meetings next two weeks
-*   Review of [DTP 1.5.1 rampdown policy](/DTP_1.5.1_Rampdown_Policy "DTP 1.5.1 Rampdown Policy")
+*   Review of [DTP 1.5.1 rampdown policy](./DTP_1.5.1_Rampdown_Policy "DTP 1.5.1 Rampdown Policy")
 *   Review of DTP build process
 
 Minutes

@@ -3,7 +3,7 @@
 DTP Plug-in Versioning Policy
 =============================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
 Contents
 --------
@@ -79,7 +79,7 @@ There are 5 map projects since Galileo M5. Please choose the correct map project
 
 *   Commit the changes to the map file.
 
- **Note:** Use the Release tool, described [here](/Releng_Map_File_Tool "Releng Map File Tool"), to help with tagging the source and updating map file(s).
+ **Note:** Use the Release tool, described [here](./Releng_Map_File_Tool "Releng Map File Tool"), to help with tagging the source and updating map file(s).
 
 **Qualifier Example:**
 

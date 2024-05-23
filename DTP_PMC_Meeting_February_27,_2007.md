@@ -3,7 +3,7 @@
 DTP PMC Meeting February 27, 2007
 =================================
 
-← [Back to DTP PMC Meeting Page](/DTP_PMC_Meeting "DTP PMC Meeting")
+← [Back to DTP PMC Meeting Page](./DTP_PMC_Meeting "DTP PMC Meeting")
 
 Contents
 --------
@@ -22,7 +22,7 @@ Attendees
 Agenda
 ------
 
-*   Review [DTP 1.5 Rampdown Policy](/DTP_1.5_Rampdown_Policy "DTP 1.5 Rampdown Policy")
+*   Review [DTP 1.5 Rampdown Policy](./DTP_1.5_Rampdown_Policy "DTP 1.5 Rampdown Policy")
 
 Minutes
 -------

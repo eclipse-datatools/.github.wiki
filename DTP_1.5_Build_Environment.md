@@ -3,7 +3,7 @@
 DTP 1.5 Build Environment
 =========================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
 Contents
 --------
@@ -24,7 +24,7 @@ DTP 1.5 is part of the [Europa coordinated release](https://wiki.eclipse.org/Eur
 How Do I Get This Right?
 ------------------------
 
-All development for DTP 1.5 should follow the instructions [here](/DTP_1.5_Development_Environment "DTP 1.5 Development Environment").
+All development for DTP 1.5 should follow the instructions [here](./DTP_1.5_Development_Environment "DTP 1.5 Development Environment").
 
 DTP 1.5 Build Environment
 -------------------------

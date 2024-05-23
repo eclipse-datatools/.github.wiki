@@ -289,7 +289,7 @@ The Insert Parameter hyperlink, when clicked, will cause a [Parameter Selection 
 
 #### Parameter Selection Dialog
 
-In dialogs in Section [Generating SOAP Request Template From WSDL](./BPS50#Generating_SOAP_Request_Template_From_WSDL "BPS50") and the dialog in Section [Edit SOAP Request](/BPS50#Edit_SOAP_Request "BPS50"), choosing "Insert Parameter" will cause the wizard to show the following popup dialog. The user can select an existing data set parameter from this dialog, or create a new one. He may also edit or remove existing data set parameter. When the OK button is clicked, the selected data set parameter from the list is inserted into the SOAP request template.
+In dialogs in Section [Generating SOAP Request Template From WSDL](./BPS50#Generating_SOAP_Request_Template_From_WSDL "BPS50") and the dialog in Section [Edit SOAP Request](./BPS50#Edit_SOAP_Request "BPS50"), choosing "Insert Parameter" will cause the wizard to show the following popup dialog. The user can select an existing data set parameter from this dialog, or create a new one. He may also edit or remove existing data set parameter. When the OK button is clicked, the selected data set parameter from the list is inserted into the SOAP request template.
 
 ![Birt-BPS50-mockup7.png](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Birt-BPS50-mockup7.png)
 

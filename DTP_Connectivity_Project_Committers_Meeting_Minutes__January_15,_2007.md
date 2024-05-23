@@ -3,7 +3,7 @@
 DTP Connectivity Project Committers Meeting Minutes: January 15, 2007
 =====================================================================
 
-← [Back to DTP Connectivity Project Committers' Meeting Page](/DTP_Connectivity_Project_Committers_Meeting "DTP Connectivity Project Committers Meeting")
+← [Back to DTP Connectivity Project Committers' Meeting Page](./DTP_Connectivity_Project_Committers_Meeting "DTP Connectivity Project Committers Meeting")
 
 Minutes
 -------
@@ -36,9 +36,9 @@ Minutes
 *   Platform versions
     *   Should develop against Eclipse 3.2 "stack" using JDK 1.4
     *   Will test against Europa stack
-    *   See [PMC/Lead meeting minutes for Jan. 15](/DTP_PMC_and_Project_Lead_Meeting_Minutes__January_15,_2007 "DTP PMC and Project Lead Meeting Minutes: January 15, 2007")
+    *   See [PMC/Lead meeting minutes for Jan. 15](./DTP_PMC_and_Project_Lead_Meeting_Minutes__January_15,_2007 "DTP PMC and Project Lead Meeting Minutes: January 15, 2007")
 *   Europa requirements
-    *   See [PMC/Lead meeting minutes for Jan. 15](/DTP_PMC_and_Project_Lead_Meeting_Minutes__January_15,_2007 "DTP PMC and Project Lead Meeting Minutes: January 15, 2007")
+    *   See [PMC/Lead meeting minutes for Jan. 15](./DTP_PMC_and_Project_Lead_Meeting_Minutes__January_15,_2007 "DTP PMC and Project Lead Meeting Minutes: January 15, 2007")
     *   See [Europa project wiki](https://wiki.eclipse.org/Europa_Simultaneous_Release "Europa Simultaneous Release") for more details
 
 Action Items
