@@ -3,7 +3,7 @@
 DTP 1.5.x Build Guidelines
 ==========================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
 Contents
 --------
@@ -18,9 +18,9 @@ Introduction
 
 The purpose of this document is to outline the DTP 1.5.x build process. This document is not a replacement for existing 1.5 stream policies and procedures:
 
-*   [DTP Development Guidelines](/DTP_Development_Guidelines "DTP Development Guidelines"): General policies and procedures for DTP 1.5.x development.
-*   [DTP 1.5 Build Environment](/DTP_1.5_Build_Environment "DTP 1.5 Build Environment"): Building and testing of DTP 1.5.x.
-*   [DTP 1.5 Development Environment](/DTP_1.5_Development_Environment "DTP 1.5 Development Environment"): Suggests a development environment for DTP 1.5.x coding.
+*   [DTP Development Guidelines](./DTP_Development_Guidelines "DTP Development Guidelines"): General policies and procedures for DTP 1.5.x development.
+*   [DTP 1.5 Build Environment](./DTP_1.5_Build_Environment "DTP 1.5 Build Environment"): Building and testing of DTP 1.5.x.
+*   [DTP 1.5 Development Environment](./DTP_1.5_Development_Environment "DTP 1.5 Development Environment"): Suggests a development environment for DTP 1.5.x coding.
 
 Rather, it is intended to specify how DTP 1.5.x stream builds will differ.
 

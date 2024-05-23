@@ -3,12 +3,12 @@
 How to Build DTP 0.7 Compatibility
 ==================================
 
-← [Back to How to Build DTP 0.7 page](/How_to_Build_DTP_0.7 "How to Build DTP 0.7")
+← [Back to How to Build DTP 0.7 page](./How_to_Build_DTP_0.7 "How to Build DTP 0.7")
 
 Introduction
 ------------
 
-If you would like to build the DTP 0.7 compatibility pack, you will need the Eclipse platform, EMF, GEF, and Apache Ant as described in the [How to Build DTP 0.7](/How_to_Build_DTP_0.7 "How to Build DTP 0.7") page.
+If you would like to build the DTP 0.7 compatibility pack, you will need the Eclipse platform, EMF, GEF, and Apache Ant as described in the [How to Build DTP 0.7](./How_to_Build_DTP_0.7 "How to Build DTP 0.7") page.
 
 Building the Compatibility Layer
 --------------------------------

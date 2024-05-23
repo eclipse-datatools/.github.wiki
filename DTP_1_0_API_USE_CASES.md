@@ -3,7 +3,7 @@
 DTP 1 0 API USE CASES
 =====================
 
-← [Back to DTP Main Page](/Data_Tools_Platform_Project "Data Tools Platform Project")
+← [Back to DTP Main Page](./Data_Tools_Platform_Project "Data Tools Platform Project")
 
 Contents
 --------
@@ -32,16 +32,16 @@ In each section below, use cases are provided for each DTP project, to demonstra
 
 ### Connectivity
 
-*   [Managing Data Source Drivers with DTP](/UC_CONN_Define_Driver_Definition "UC CONN Define Driver Definition")
+*   [Managing Data Source Drivers with DTP](./UC_CONN_Define_Driver_Definition "UC CONN Define Driver Definition")
 *   Connecting to a Data Source with DTP
 
 #### Open Data Access (ODA)
 
-*   [Creating a Custom ODA Data Source](/UC_CONN_ODA_Create_Custom_ODA_Provider "UC CONN ODA Create Custom ODA Provider")
-*   [Extending an ODA Runtime Driver](/Use_Case_-_Extending_an_ODA_Runtime_Driver "Use Case - Extending an ODA Runtime Driver")
-*   [Consuming ODA Data Sources](/Use_Case_-_Consuming_ODA_Data_Sources "Use Case - Consuming ODA Data Sources")
+*   [Creating a Custom ODA Data Source](./UC_CONN_ODA_Create_Custom_ODA_Provider "UC CONN ODA Create Custom ODA Provider")
+*   [Extending an ODA Runtime Driver](./Use_Case_-_Extending_an_ODA_Runtime_Driver "Use Case - Extending an ODA Runtime Driver")
+*   [Consuming ODA Data Sources](./Use_Case_-_Consuming_ODA_Data_Sources "Use Case - Consuming ODA Data Sources")
 
 #### SQL Dev Tools
 
-*   [Extending SQL Editor Framework](/Use_Case_-_Extending_SQL_Editor_Framework "Use Case - Extending SQL Editor Framework")
+*   [Extending SQL Editor Framework](./Use_Case_-_Extending_SQL_Editor_Framework "Use Case - Extending SQL Editor Framework")
 

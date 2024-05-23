@@ -3,7 +3,7 @@
 Use Case - Extending SQL Editor Framework
 =========================================
 
-← [Back to API Use Case Page](/DTP_1_0_API_USE_CASES "DTP 1 0 API USE CASES")
+← [Back to API Use Case Page](./DTP_1_0_API_USE_CASES "DTP 1 0 API USE CASES")
 
 Contents
 --------

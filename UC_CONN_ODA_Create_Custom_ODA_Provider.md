@@ -3,8 +3,6 @@
 Use Case - Create a Custom ODA Data Source
 ==========================================
 
-(Redirected from [UC CONN ODA Create Custom ODA Provider](/index.php?title=UC_CONN_ODA_Create_Custom_ODA_Provider&redirect=no "UC CONN ODA Create Custom ODA Provider"))
-
 Contents
 --------
 
@@ -60,6 +58,6 @@ Exemplary Clients
     *   org.eclipse.datatools.enablement.oda.xml and org.eclipse.datatools.enablement.oda.xml.ui plug-ins
 *   Web Services data source -
     *   org.eclipse.datatools.enablement.oda.ws and org.eclipse.datatools.enablement.oda.ws.ui plug-ins
-*   [BIRT](/BIRT "BIRT") JDBC data source -
+*   [BIRT](https://wiki.eclipse.org/BIRT) JDBC data source -
     *   org.eclipse.birt.report.data.oda.jdbc and org.eclipse.birt.report.data.oda.jdbc.ui plug-ins
 
