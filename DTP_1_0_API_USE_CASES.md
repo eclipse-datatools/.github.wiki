@@ -27,13 +27,13 @@ In each section below, use cases are provided for each DTP project, to demonstra
 
 ### Model Base
 
-*   [Capturing Database Specific Details with the Database Definition Model](/index.php?title=UC_MB_Capture_Vendor_Details&action=edit&redlink=1 "UC MB Capture Vendor Details (page does not exist)")
-*   [Specializing the SQL Model for Specific Databases](/index.php?title=UC_MB_Specialize_SQL_Model&action=edit&redlink=1 "UC MB Specialize SQL Model (page does not exist)")
+*   Capturing Database Specific Details with the Database Definition Model
+*   Specializing the SQL Model for Specific Databases
 
 ### Connectivity
 
 *   [Managing Data Source Drivers with DTP](/UC_CONN_Define_Driver_Definition "UC CONN Define Driver Definition")
-*   [Connecting to a Data Source with DTP](/index.php?title=UC_CONN_Define_Connection_Profile&action=edit&redlink=1 "UC CONN Define Connection Profile (page does not exist)")
+*   Connecting to a Data Source with DTP
 
 #### Open Data Access (ODA)
 

@@ -43,7 +43,7 @@ DTP 1.0 Pages
 *   [API Use Cases](./DTP_1_0_API_USE_CASES "DTP 1 0 API USE CASES")
 *   [API Readiness](./DTP_1_0_API_Readiness "DTP 1 0 API Readiness")
 *   [Retrospective on DTP 0.7, 0.9, and 1.0 releases](./DTP_Retrospective,_January_2007 "DTP Retrospective, January 2007")
-*   [Release Engineering (preliminary)](./Data_Tools_Platform:Release_Engineering "Data Tools Platform:Release Engineering")
+*   [Release Engineering (preliminary)](./Data_Tools_Platform_Release_Engineering "Data Tools Platform:Release Engineering")
 *   [Component Catalog](./DTP_Component_Catalog "DTP Component Catalog")
 
 DTP 0.7 and 0.9 Pages
