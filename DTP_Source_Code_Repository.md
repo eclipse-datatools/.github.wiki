@@ -134,11 +134,11 @@ Resources for getting familiarized with Git
 **Some Useful EGit/Git Documentation**  
 
 *   [Platform-releng/Git Workflows](https://wiki.eclipse.org/Platform-releng/Git_Workflows "Platform-releng/Git Workflows") by Paul Webster for committers migrating from CVS
-*   [http://wiki.eclipse.org/EGit/Git_For_Eclipse_Users](https://wiki.eclipse.org/EGit/Git_For_Eclipse_Users)
-*   [http://wiki.eclipse.org/EGit/User_Guide](https://wiki.eclipse.org/EGit/User_Guide)
+*   [EGit/Git_For_Eclipse_Users](https://wiki.eclipse.org/EGit/Git_For_Eclipse_Users)
+*   [EGit/User_Guide](https://wiki.eclipse.org/EGit/User_Guide)
 *   [Pro Git book](http://progit.org/book/) - especially chapter 3
 *   [The Git Parable](http://tom.preston-werner.com/2009/05/19/the-git-parable.html)
-*   [http://wiki.eclipse.org/Git/Migrating_to_Git](https://wiki.eclipse.org/Git/Migrating_to_Git) - Migration Steps from CVS or SVN
+*   [Git/Migrating_to_Git](https://wiki.eclipse.org/Git/Migrating_to_Git) - Migration Steps from CVS or SVN
 *   [Git](https://wiki.eclipse.org/Git "Git") page by Denis Roy - Eclipse infrastructure, Legal stuff, pulling from external repos
 
 **Temporary Test Git Repositories**  
