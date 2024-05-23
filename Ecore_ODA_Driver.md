@@ -159,7 +159,7 @@ The primary consumer of ODA data sources is [BIRT](https://wiki.eclipse.org/BIRT
 
 ### Create an Ecore ODA Data Source
 
-Any ODA driver registered with the platform show up within BIRT as data source types, each with a wizard to allow for the entry of connection information. In the case of the Ecore ODA Driver, the only information required by the connection is the path to a serialized Ecore model of a registered model type. (If you aren't familiar with registering EMF models, see [this question](https://wiki.eclipse.org/EMF./FAQ#I_get_a_PackageNotFoundException:_e.g..2C_.22Package_with_uri_.27http:.2F.2Fcom.example.company.ecore.27_not_found..22_What_do_I_need_to_do..md "EMF./FAQ").md in the [EMF./FAQ](https://wiki.eclipse.org/EMF/FAQ.md "EMF./FAQ").).md Attempting to load a serialized model for an unregistered package will result in an error.
+Any ODA driver registered with the platform show up within BIRT as data source types, each with a wizard to allow for the entry of connection information. In the case of the Ecore ODA Driver, the only information required by the connection is the path to a serialized Ecore model of a registered model type. (If you aren't familiar with registering EMF models, see [this question](https://wiki.eclipse.org/EMF/FAQ#I_get_a_PackageNotFoundException:_e.g..2C_.22Package_with_uri_.27http:.2F.2Fcom.example.company.ecore.27_not_found..22_What_do_I_need_to_do.3F) in the [EMF/FAQ](https://wiki.eclipse.org/EMF/FAQ) ) Attempting to load a serialized model for an unregistered package will result in an error.
 
 ### Create an Ecore ODA Data Set
 
