@@ -22,3 +22,5 @@ Future Meetings (Feel free to contribute items to the agendas)
 *   December 22, 2008 (No Meeting)
 *   December 29, 2008 (No Meeting)
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_2008,_October_through_December](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_2008,_October_through_December)

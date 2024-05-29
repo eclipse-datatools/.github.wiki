@@ -23,3 +23,5 @@ Minutes
 *   Brian P. has started getting Eclipse Architecture Council e-mails, so he is apparently now on the Architecture Council list
 *   Brian P. gave a quick recap of the Eclipse Planning Council meeting that he attended last week.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_Minutes:_September_8,_2009](https://wiki.eclipse.org/DTP_PMC_Meeting_Minutes:_September_8,_2009)

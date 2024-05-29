@@ -28,3 +28,5 @@ DTP PMC and Project Lead Meeting Minutes: 2007, June through December
 *   [December 3, 2007](./DTP_PMC_and_Project_Lead_Meeting__December_3,_2007 "DTP PMC and Project Lead Meeting: December 3, 2007")
 *   [December 17, 2007](./DTP_PMC_and_Project_Lead_Meeting__December_17,_2007 "DTP PMC and Project Lead Meeting: December 17, 2007")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_2007,_June_through_December](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_2007,_June_through_December))

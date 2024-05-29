@@ -24,3 +24,5 @@ Minutes
     *   We noticed that WTP has 18 sub-features. So there is precedent for having lots of sub-features.
     *   Linda will check with the Build team about this.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_November_2,_2009](https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_November_2,_2009)

@@ -21,3 +21,5 @@ Minutes
 *   Brian finally has DTP build based on the 1.8.2a stream from Git working. He will put information on the build and the updated build scripts on the wiki.
 *   We need to update our metadata for Kepler. Linda will add the 1.11 release to Bugzilla. We also need to update our DTP wiki page for Kepler; Brian will do that. We will wait on the other Eclipse metatdata changes until the updated Eclipse portal is ready.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_August_15,_2012](https://wiki.eclipse.org/DTP_project_meeting,_August_15,_2012)

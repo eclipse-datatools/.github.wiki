@@ -21,3 +21,5 @@ Minutes
 *   Hemant said he still needs to look into the Modelbase defect that has a target of 1.7.2
 *   Fitz said that as of the last time he checked, the Sybase was on track for delivering the doc source files to DTP by the end of October
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_October_5,_2009](https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_October_5,_2009)

@@ -51,3 +51,5 @@ Attendees
 *   Larry Dunnel
 *   Linda Chan
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_November_9,_2006](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_November_9,_2006)

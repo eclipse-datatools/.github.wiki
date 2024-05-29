@@ -17,3 +17,5 @@ Minutes
 
 No meeting minutes were taken for this meeting.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_Minutes:_August_11,_2009](https://wiki.eclipse.org/DTP_PMC_Meeting_Minutes:_August_11,_2009)

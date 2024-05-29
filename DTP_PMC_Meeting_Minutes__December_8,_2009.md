@@ -25,3 +25,5 @@ Minutes
     *   There is a new version of the document to review. (See [\[1\]](https://www.eclipse.org/helios/planning/EclipseSimultaneousRelease.php).)
 *   Random news item: there is a new version of the ICU plugin coming in Helios. We should be OK given our plugin tolerance setting for the ICU plugin.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_Minutes:_December_8,_2009](https://wiki.eclipse.org/DTP_PMC_Meeting_Minutes:_December_8,_2009)

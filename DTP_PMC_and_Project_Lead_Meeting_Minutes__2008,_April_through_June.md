@@ -18,3 +18,5 @@ DTP PMC and Project Lead Meeting Minutes: 2008, April through June
 *   [June 23, 2008](./DTP_PMC_and_Project_Lead_Meeting_Minutes__June_23,_2008 "DTP PMC and Project Lead Meeting Minutes: June 23, 2008")
 *   [June 30, 2008](./DTP_PMC_and_Project_Lead_Meeting_Minutes__June_30,_2008 "DTP PMC and Project Lead Meeting Minutes: June 30, 2008")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_2008,_April_through_June](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_2008,_April_through_June)

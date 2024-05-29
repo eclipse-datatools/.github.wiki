@@ -54,3 +54,5 @@ Action Items
 
 *   **(John):** 1 or 2 sentence summary of plans for each project.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting:_October_1,_2007](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting:_October_1,_2007)

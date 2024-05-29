@@ -36,3 +36,5 @@ Minutes were not taken for this meeting.
 Action Items
 ------------
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_June_22,_2009](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_June_22,_2009)

@@ -21,3 +21,5 @@ Attendees
 *   Rob Cernich
 *   Linda Chan
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_November_16,_2006](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_November_16,_2006)

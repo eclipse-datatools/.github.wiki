@@ -61,3 +61,5 @@ Action Items
 *   **Project Leads:** DTP 1.0 API set to John by Wed
 *   **Project Leads:** Provide plug-in list to John and review IP log by Friday
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_November_13,_2006](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_November_13,_2006)

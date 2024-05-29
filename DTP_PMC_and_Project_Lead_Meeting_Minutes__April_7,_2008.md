@@ -61,3 +61,5 @@ Action Items
 
 *   Asked folks to take a look at BZ entries without milestones to start setting them for M7 or future as necessary
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_April_7,_2008](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_April_7,_2008)

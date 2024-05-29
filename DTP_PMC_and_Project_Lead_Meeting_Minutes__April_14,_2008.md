@@ -55,3 +55,5 @@ Action Items
 *   Need to test 3.3/3.4 manifest fix to support old lazy start and new bundle-activation-policy properties to make sure we don't break anything
     *   If test goes well, we will create one BZ entry for each sub-project and have someone from each sub-project go through and update the relevant plug-ins accordingly
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_April_14,_2008](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_April_14,_2008)

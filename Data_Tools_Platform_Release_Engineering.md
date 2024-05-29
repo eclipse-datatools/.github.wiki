@@ -311,3 +311,5 @@ Set to true to remove any existing build directory (only for cruise/build.xml)
 
 \[TBD\]
 
+
+(Migrated from [https://wiki.eclipse.org/Data_Tools_Platform:Release_Engineering](https://wiki.eclipse.org/Data_Tools_Platform:Release_Engineering))

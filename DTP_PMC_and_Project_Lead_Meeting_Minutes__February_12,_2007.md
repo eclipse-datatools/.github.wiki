@@ -58,3 +58,5 @@ Action Items
 *   **Project leads:** IBM Enablement test cases by 3/5.
 *   **All:** Test DTP 1.5M5 I-build from today for promotion to Europa by end of this week (starting Wed, if possible)
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_February_12,_2007](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_February_12,_2007)

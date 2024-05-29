@@ -25,3 +25,5 @@ Attendees
 *   Rob Cernich
 *   Brian Fitzpatrick
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_November_30,_2006](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_November_30,_2006)

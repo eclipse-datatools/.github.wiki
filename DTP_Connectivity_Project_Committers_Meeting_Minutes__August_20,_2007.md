@@ -19,7 +19,7 @@ For Ganymede -
 *   Connectivity Ganymede High-level Project Plan by 10/1, draft by 9/17
 *   Begin determining what Connectivity features/BZ entries should go into Ganymede
 
-Link to PMC/Team Lead meeting minutes [\[1\]](http://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting:_August_20%2C_2007)
+Link to PMC/Team Lead meeting minutes [\[1\]](./DTP_PMC_and_Project_Lead_Meeting__August_20%2C_2007)
 
 Minutes
 -------
@@ -53,3 +53,5 @@ Larry Dunnell
 
 Linda Chan
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_August_20,_2007](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_August_20,_2007)

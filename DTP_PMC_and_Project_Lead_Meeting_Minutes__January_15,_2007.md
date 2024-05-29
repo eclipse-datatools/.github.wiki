@@ -69,3 +69,5 @@ Action Items
 *   **PMC:** Publish high-level plan for DTP 1.5 by end of January
 *   **Project Leads:** Publish detailed project plans by Feb 16
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_January_15,_2007](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_January_15,_2007)

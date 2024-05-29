@@ -59,3 +59,5 @@ Action Items
 *   Brian Payton and Hung Hsi will be discussing SQL Dev Tools issues tomorrow
 *   Hung Hsi is going to investigate BZ 227523 ([https://bugs.eclipse.org/bugs/show_bug.cgi?id=227523](https://bugs.eclipse.org/bugs/show_bug.cgi?id=227523)) and get back to Sheila Sholars if additional help from IBM/WTP is necessary
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_May_12,_2008](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_May_12,_2008)

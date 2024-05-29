@@ -22,3 +22,5 @@ Minutes
     *   We don't know how talk slots are being allocated this year. Fitz suggested we get in contact with Oisin Hurley to find out how things are being handled this year.
 *   Linda said that the temporary branching for the feature projects and releng project is done.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_Minutes:_December_1,_2009](https://wiki.eclipse.org/DTP_PMC_Meeting_Minutes:_December_1,_2009)

@@ -55,3 +55,5 @@ Action Items
 *   Ping Xiaoying to have her list the final M1 build as a separate entity from 1.6.2M2 nightlies for public consumption
 *   Send e-mail to dtp-dev list regarding plug-in versioning policy reminder
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_November_10,_2008](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_November_10,_2008)

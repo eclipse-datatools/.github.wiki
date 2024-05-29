@@ -21,3 +21,5 @@ Minutes
 *   Fitz sent Linda and Brian P. a link to the DTP web stuff in CVS
 *   Brian P. suggested that the PMC do a group edit of the Helios project plan. Brian P. will do a first pass and then Linda and Fitz can edit. We will try to finalize the plan at the next PMC meeting.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_Minutes:_September_29,_2009](https://wiki.eclipse.org/DTP_PMC_Meeting_Minutes:_September_29,_2009)

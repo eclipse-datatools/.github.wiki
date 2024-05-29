@@ -16,3 +16,5 @@ Minutes
 Attendees
 ---------
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_August_27,_2007](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_August_27,_2007)

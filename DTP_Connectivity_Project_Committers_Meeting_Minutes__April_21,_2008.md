@@ -49,3 +49,5 @@ Action Items
 
 *   Just need to come up with an example of command line utility to wrap this functionality
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_April_21,_2008](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_April_21,_2008)

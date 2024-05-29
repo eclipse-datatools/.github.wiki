@@ -10,3 +10,5 @@ DTP Connectivity Project Committers Meeting Minutes: 2006
 *   [November 30, 2006](./DTP_Connectivity_Project_Committers_Meeting_Minutes__November_30,_2006 "DTP Connectivity Project Committers Meeting Minutes: November 30, 2006")
 *   [December 7, 2006](./DTP_Connectivity_Project_Committers_Meeting_Minutes__December_7,_2006 "DTP Connectivity Project Committers Meeting Minutes: December 7, 2006")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_2006](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_2006)

@@ -23,3 +23,5 @@ Minutes
 *   The Helios project plan has not been created yet. We will discuss the project plan at the PMC meeting tomorrow.
 *   Hemant will investigate 286382 and get back to us
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_September_28,_2009](https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_September_28,_2009)

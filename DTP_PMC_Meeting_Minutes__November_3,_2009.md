@@ -26,3 +26,5 @@ Minutes
     *   We will set translation issue bugs assigned to Neil Wang to target release v1.8
     *   274954: Linda will handle this one
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_Minutes:_November_3,_2009](https://wiki.eclipse.org/DTP_PMC_Meeting_Minutes:_November_3,_2009)

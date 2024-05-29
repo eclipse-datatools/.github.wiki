@@ -20,3 +20,5 @@ Minutes
 *   We discussed David Williams' new "How to be a good Eclipse Release Train Citizen" proposal. Fitz wasn't keen on the wordy new style, preferring the old list of "Do's" and "Don'ts"
 *   No PMC meeting this week.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_October_19,_2009](https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_October_19,_2009)

@@ -53,3 +53,5 @@ Action Items
 *   **(John):** Update Versioning Policy as above
     *   **Update (11/12):** Done.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting:_November_5,_2007](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting:_November_5,_2007)

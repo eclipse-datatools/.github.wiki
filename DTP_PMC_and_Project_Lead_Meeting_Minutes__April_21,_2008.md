@@ -51,3 +51,5 @@ Action Items
 
 *   Brian F will try and work on the manifest.mf question since nobody volunteered to help
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_April_21,_2008](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_April_21,_2008)

@@ -25,3 +25,5 @@ Minutes
 *   Hemant has two bug fixes to check in.
 *   No PMC meeting tomorrow.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_December_14,_2009](https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_December_14,_2009)

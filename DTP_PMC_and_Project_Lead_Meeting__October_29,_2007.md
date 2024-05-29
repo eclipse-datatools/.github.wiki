@@ -45,3 +45,5 @@ Action Items
 
 *   **(All):** Review the plug-in versioning proposal for final discussion in next week's meeting
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting:_October_29,_2007](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting:_October_29,_2007)

@@ -32,3 +32,5 @@ This meeting did double-duty as the DTP PMC meeting this week.
 *   When do we do the branch for 1.8? Earlier, we discussed branching in November. Is that still the plan?
 *   The experimental API that Linda is working on should become "official" in the 1.8 release
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_September_21,_2009](https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_September_21,_2009)

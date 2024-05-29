@@ -47,3 +47,5 @@ Action Items
 *   **PMC:** Determine DTP API policy. The base suggestion is to model after the Eclipse platform
 *   **Project Leads:** Finalize discussion on API review plan (see above) by **November 3 (Fri.)**. If no objections requiring modification to the above plan are registered by 5EST on 11/3, the PMC will consider that all project leads have agreed to it and committed to delivery on the dates mentioned in the plan
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_October_30,_2006](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_October_30,_2006)

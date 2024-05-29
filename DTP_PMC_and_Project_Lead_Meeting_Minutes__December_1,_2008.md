@@ -52,3 +52,5 @@ Action Items
 *   Need to determine what to do about the tutorial slot. John has 2 hours. Brian P and Linda have content for the other half, but we'd like to split it up to better advertise both talks (one talk description might be confusing). Ask at EC Program Committee meeting tomorrow. Also ask about "How to make tutorials more enticing?" to try and increase attendance
 *   How many people attended last year's DTP tutorial(s)?
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_December_1,_2008](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_December_1,_2008)

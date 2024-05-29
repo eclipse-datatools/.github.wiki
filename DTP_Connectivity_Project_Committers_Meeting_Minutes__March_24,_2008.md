@@ -26,3 +26,5 @@ To Do
 *   Keep chugging to M6 and beyond!
 *   Need to contemplate a way to deploy a driver jar/path from a ODA wrapped db profile for BIRT
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_March_24,_2008](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_March_24,_2008)

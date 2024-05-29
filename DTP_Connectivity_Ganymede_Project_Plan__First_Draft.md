@@ -170,3 +170,11 @@ Refactoring: 20, 22, 24, 26
 
 Usability: 3, 5, 7, 8, 15, 19
 
+* * *
+
+Must Haves (24): 1, 2, 3, 4, 5, 7, 9, 11, 14, 17, 18, 19, 20, 21, 22, 23, 24, 26, 27, 28, 29, 30, ODA-1, ODA-2
+
+Like To Haves (9): 6, 8, 10, 12, 13, 15, 16, 25, ODA-3
+
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Ganymede_Project_Plan:_First_Draft](https://wiki.eclipse.org/DTP_Connectivity_Ganymede_Project_Plan:_First_Draft))

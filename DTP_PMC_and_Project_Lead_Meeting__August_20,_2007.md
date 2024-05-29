@@ -67,3 +67,5 @@ Action Items
 
 *   **(Project leads):** DTP Ganymede detailed project plans for 10/1. Drafts available by mid-September.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting:_August_20,_2007](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting:_August_20,_2007)

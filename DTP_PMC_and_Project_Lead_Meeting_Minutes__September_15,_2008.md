@@ -51,3 +51,5 @@ Action Items
 *   E-mail Hemant about bug 247195
 *   E-mail dtp-dev about 9/18 last day for getting bug fixes in. 5am 9/19 SH time will be the "final" build for 1.6.1. Reminder about "time" for last minute check-ins (early 9/18 afternoon)
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_September_15,_2008](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_September_15,_2008)

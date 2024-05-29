@@ -27,3 +27,5 @@ This meeting did double-duty as the DTP PMC meeting this week.
 *   No Monday meeting next week, due to the Labor Day holiday
 *   Linda will notify the build team to do the branch for 1.7.1/1.7.2 when it's time, which is September 11 (Thursday).
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_August_31,_2009](https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_August_31,_2009)

@@ -55,3 +55,5 @@ Attendees
 *   Larry Dunnel
 *   Linda Chan
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_January_15,_2007](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_January_15,_2007)

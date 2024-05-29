@@ -29,3 +29,5 @@ To Do
 
 *   Connection Profile interrupt connect issue, Linda will create BZ for -- Brian still investigating
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_April_7,_2008](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_April_7,_2008)

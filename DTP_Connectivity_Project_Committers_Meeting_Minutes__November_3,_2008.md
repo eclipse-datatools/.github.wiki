@@ -38,3 +38,5 @@ Action Items
 
 *   Linda will create three bugs (for the db vendor/version bits, the connection profile provider ID bits, and the transient profile bits) and tie them together with a fourth bug that has those three as dependencies. Also, in the fourth bug we'll document the use case so we can write JUnit tests to beef up these new areas and provide an example
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_November_3,_2008](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_November_3,_2008)

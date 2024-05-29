@@ -95,3 +95,5 @@ _</Chenhong Xia>_
 
 Please keep in mind that we will be continuing to solicit comments and feedback even past the Ganymede release, as usability can ALWAYS be improved and new requirements are always popping up. So don't let the fact that I'm getting started on some code keep you from putting in your opinions, suggestions, and comments!</brianf>
 
+
+(Migrated from [https://wiki.eclipse.org/Connectivity:Usability:High_Level_Design_Comments](https://wiki.eclipse.org/Connectivity:Usability:High_Level_Design_Comments))

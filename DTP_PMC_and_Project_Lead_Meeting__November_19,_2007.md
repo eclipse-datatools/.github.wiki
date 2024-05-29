@@ -53,3 +53,5 @@ Action Items
 *   **(John):** Reassign Brian Fitz's bugs to dtp.connectivity-inbox
     *   **Update, 11/19:** Done.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting:_November_19,_2007](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting:_November_19,_2007)

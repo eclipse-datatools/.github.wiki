@@ -25,3 +25,5 @@ To Do Items
 
 *   Work on prototype/design doc for filtering using regex & eclipse expressions plug-in
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_November_5,_2007](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_November_5,_2007)

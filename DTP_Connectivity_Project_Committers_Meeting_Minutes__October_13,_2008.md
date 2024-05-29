@@ -38,3 +38,5 @@ Minutes
 Action Items
 ------------
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_October_13,_2008](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_October_13,_2008)

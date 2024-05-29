@@ -24,3 +24,5 @@ Minutes
 *   Fitz says a customer is looking for a particular plugin in the IBM Data Studio product (which is built on DTP). Hemant says there might be a product "Tech Note" for that.
 *   Sybase sent the raw DITA source for the DTP doc files. We don't really know what to do with it. Brian will ask one of the IBM doc people for assistance.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_November_9,_2009](https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_November_9,_2009)

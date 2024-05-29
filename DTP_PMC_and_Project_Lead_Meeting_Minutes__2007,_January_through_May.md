@@ -22,3 +22,5 @@ DTP PMC and Project Lead Meeting Minutes: 2007, January through May
 *   [May 14, 2007](./DTP_PMC_and_Project_Lead_Meeting_Minutes__May_14,_2007 "DTP PMC and Project Lead Meeting Minutes: May 14, 2007")
 *   [May 21, 2007](./DTP_PMC_and_Project_Lead_Meeting_Minutes__May_21,_2007 "DTP PMC and Project Lead Meeting Minutes: May 21, 2007")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_2007,_January_through_May](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_2007,_January_through_May)

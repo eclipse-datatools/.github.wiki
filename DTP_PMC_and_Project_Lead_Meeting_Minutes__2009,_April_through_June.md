@@ -27,3 +27,5 @@ DTP PMC and Project Lead Meeting Minutes: 2009, April through June
 *   [June 22, 2009](./DTP_PMC_and_Project_Lead_Meeting_Minutes__June_22,_2009 "DTP PMC and Project Lead Meeting Minutes: June 22, 2009") \-\- No meeting held
 *   [June 29, 2009](./DTP_PMC_and_Project_Lead_Meeting_Minutes__June_29,_2009 "DTP PMC and Project Lead Meeting Minutes: June 29, 2009") \-\- No meeting held
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_2009,_April_through_June](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_2009,_April_through_June)

@@ -32,3 +32,5 @@ Items
 
 *   Send Larry an example of how to migrate the profile's driver ID from one release to the next using the profile migration case - Fitz looking into this
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_October_15,_2007](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_October_15,_2007)

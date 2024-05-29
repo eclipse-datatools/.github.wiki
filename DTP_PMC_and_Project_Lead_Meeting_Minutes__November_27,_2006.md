@@ -58,3 +58,5 @@ Action Items
 *   **Project Leads:** Review DTP API statement and submit any questions to [dtp-pmc](mailto:dtp-pmc@eclipse.org).
     *   Update, 12/4: Changed to action item for 12/4 meeting, due 12/11
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_November_27,_2006](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_November_27,_2006)

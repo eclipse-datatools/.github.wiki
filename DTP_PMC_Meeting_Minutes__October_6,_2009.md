@@ -21,3 +21,5 @@ Minutes
 *   We discussed what release-to-release compatibility means, plus compatibility with the platform version. Our goal is for 1.8 to be binary compatible for DTP applications built using DTP 1.7
 *   We will continue editing the project plan and discuss via email until we agree that it is what we want, then modify the project meta-data to point to the new file
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_Minutes:_October_6,_2009](https://wiki.eclipse.org/DTP_PMC_Meeting_Minutes:_October_6,_2009)

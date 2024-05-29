@@ -22,3 +22,5 @@ Minutes
 *   We also need to go over David William's list of rules for participating in the Eclipse Release Train.
 *   We discussed when to branch DTP for 1.7.2/1.8. Linda said she is still making changes for 1.7.2 (that should also go into 1.8), so it would be inconvenient to branch now.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_Minutes:_October_27,_2009](https://wiki.eclipse.org/DTP_PMC_Meeting_Minutes:_October_27,_2009)

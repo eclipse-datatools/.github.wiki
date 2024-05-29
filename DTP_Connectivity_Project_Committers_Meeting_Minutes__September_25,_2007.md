@@ -26,3 +26,5 @@ Items
 
 *   Linda will work on determining which DTP plug-ins the BIRT RCP distribution uses so we don't accidentally add new dependencies and break RCP applications. This will be added to \[BZ 202644[\[1\]](https://bugs.eclipse.org/bugs/show_bug.cgi?id=202644)\]
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_September_25,_2007](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_September_25,_2007)

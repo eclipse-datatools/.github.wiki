@@ -54,3 +54,5 @@ Action Items
 *   **John:** Add query for bugs with no target milestone to [Useful Queries](./DTP_1.0_Useful_Bugzilla_Queries "DTP 1.0 Useful Bugzilla Queries") page
     *   Update, 11/7: Done
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_November_6,_2006](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_November_6,_2006)

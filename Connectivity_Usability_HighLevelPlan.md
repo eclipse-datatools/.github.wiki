@@ -95,3 +95,5 @@ In addition, we welcome feedback at all points in the process, so feel free to c
 
 The goal is to make DTP better for users and adopters alike and that can only be done with your (the DTP and Eclipse community) involvement. Thanks!
 
+
+(Migrated from [https://wiki.eclipse.org/Connectivity:Usability:HighLevelPlan](https://wiki.eclipse.org/Connectivity:Usability:HighLevelPlan))

@@ -25,3 +25,5 @@ Minutes
 *   Brian asked Fitz to take a look at the fix in 294290.
 *   Linda brought up the questions from Teradata. Apparently they are interested in the same thing that Zend just proposed a patch for. (See the notes in the dtp-dev mailing list).
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_Minutes:_November_17,_2009](https://wiki.eclipse.org/DTP_PMC_Meeting_Minutes:_November_17,_2009)

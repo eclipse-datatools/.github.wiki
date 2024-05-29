@@ -19,3 +19,5 @@ Minutes
 *   Linda sent a note to Teradata welcoming them to DTP and asking if we can include their project info on the DTP Community page.
 *   Next week we will meet Monday instead of Tuesday, during the DTP PMC meeting timeslot.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_November_23,_2009](https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_November_23,_2009)

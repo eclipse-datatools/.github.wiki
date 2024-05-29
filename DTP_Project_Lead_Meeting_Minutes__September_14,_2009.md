@@ -25,3 +25,5 @@ This meeting did double-duty as the DTP PMC meeting this week.
 *   Fitz told the Eclipse Architecture Council that Brian P. will replace him.
 *   No new news on the transfer of the documentation source files from Sybase to DTP CVS. Fitz will check with Emily at Sybase if we haven't heard anything by end of September.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_September_14,_2009](https://wiki.eclipse.org/DTP_Project_Lead_Meeting_Minutes:_September_14,_2009)

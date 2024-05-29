@@ -60,3 +60,5 @@ Action Items
     *   Update, 12/5: Complete; added query to [Use Queries](./DTP_1.0_Useful_Bugzilla_Queries "DTP 1.0 Useful Bugzilla Queries") page.
 *   **Project Leads:** Review DTP API statement and submit any questions to [dtp-pmc](mailto:dtp-pmc@eclipse.org)
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_December_4,_2006](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_December_4,_2006)

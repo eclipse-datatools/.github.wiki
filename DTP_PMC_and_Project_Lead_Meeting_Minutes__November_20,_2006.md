@@ -59,3 +59,5 @@ Action Items
 *   **Project Leads:** Review/clean up 1.0 target milestone bug list
 *   **Project Leads:** Review/clean up bugs that do not have target milestone
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_November_20,_2006](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_November_20,_2006)

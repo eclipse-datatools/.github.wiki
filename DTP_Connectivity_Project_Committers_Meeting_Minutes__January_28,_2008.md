@@ -83,3 +83,5 @@ Larry's Repository/Profile Injection Discussion
 
 3\. Determine how BIRT is shipping a Derby driver. Is it in Orbit? Ask John
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_January_28,_2008](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_January_28,_2008)

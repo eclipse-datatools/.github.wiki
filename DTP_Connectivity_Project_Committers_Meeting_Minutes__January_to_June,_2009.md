@@ -51,3 +51,5 @@ Future Meetings (Feel free to contribute items to the agendas)
 
 ### April 2009
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_January_to_June,_2009](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_January_to_June,_2009)

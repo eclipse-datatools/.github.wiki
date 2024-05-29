@@ -27,3 +27,5 @@ Minutes
 *   [June 16, 2008](./DTP_Connectivity_Project_Committers_Meeting_Minutes__June_16,_2008 "DTP Connectivity Project Committers Meeting Minutes: June 16, 2008")
 *   [June 30, 2008](./DTP_Connectivity_Project_Committers_Meeting_Minutes__June_30,_2008 "DTP Connectivity Project Committers Meeting Minutes: June 30, 2008")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_January_to_June,_2008](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_January_to_June,_2008)

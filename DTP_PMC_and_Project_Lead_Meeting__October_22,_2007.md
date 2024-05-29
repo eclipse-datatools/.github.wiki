@@ -47,3 +47,5 @@ Action Items
 
 *   (All): Review versioning policy for discussion next week
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting:_October_22,_2007](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting:_October_22,_2007)

@@ -101,3 +101,5 @@ Simple connection wizard, which contains just one page whould make configuration
 Data Source Explorer (DSE)
 --------------------------
 
+
+(Migrated from [https://wiki.eclipse.org/Connectivity:Usability](https://wiki.eclipse.org/Connectivity:Usability)

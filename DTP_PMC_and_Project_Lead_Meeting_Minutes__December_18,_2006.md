@@ -59,3 +59,5 @@ Action Items
 
 *   **All committers:** Watch incomming bugs for any stop-ship items before DTP 1.0 release
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_December_18,_2006](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_December_18,_2006)

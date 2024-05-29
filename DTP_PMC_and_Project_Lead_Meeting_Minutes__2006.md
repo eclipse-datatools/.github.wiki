@@ -17,3 +17,5 @@ Minutes
 *   [December 11, 2006](./DTP_PMC_and_Project_Lead_Meeting_Minutes__December_11,_2006 "DTP PMC and Project Lead Meeting Minutes: December 11, 2006")
 *   [December 18, 2006](./DTP_PMC_and_Project_Lead_Meeting_Minutes__December_18,_2006 "DTP PMC and Project Lead Meeting Minutes: December 18, 2006")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_2006](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_2006))

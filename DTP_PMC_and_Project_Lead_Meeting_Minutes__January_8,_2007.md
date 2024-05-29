@@ -51,3 +51,5 @@ Action Items
 *   **Project leads:** Retrospective on DTP process, releases, etc. with teams
 *   **Project leads:** Planning for DTP 1.5 and beyond
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_January_8,_2007](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_January_8,_2007)

@@ -53,3 +53,5 @@ Action Items
 *   Raise the common servers view discussion in dtp-dev
 *   Push for the option of having the DSE and common servers view,
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_October_27,_2008](https://wiki.eclipse.org/DTP_PMC_and_Project_Lead_Meeting_Minutes:_October_27,_2008)

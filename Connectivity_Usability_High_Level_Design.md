@@ -117,3 +117,5 @@ Comments should go on the above page link and we will integrate them in with the
 
 We look forward to your feedback and suggestions!
 
+
+(Migrated from [https://wiki.eclipse.org/Connectivity:Usability:High_Level_Design](https://wiki.eclipse.org/Connectivity:Usability:High_Level_Design))

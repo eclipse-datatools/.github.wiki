@@ -26,3 +26,5 @@ To Do
 
 *   Check on the version # of the DSE plug-in (should be 1.1.0 and is 1.0.1), need to update
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_February_25,_2008](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_February_25,_2008)

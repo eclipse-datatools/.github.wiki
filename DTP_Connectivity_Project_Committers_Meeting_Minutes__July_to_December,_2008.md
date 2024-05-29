@@ -43,3 +43,5 @@ Future Meetings (Feel free to contribute items to the agendas)
 *   December 22, 2008 - no meeting
 *   December 29, 2008 - no meeting
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_July_to_December,_2008](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting_Minutes:_July_to_December,_2008)
