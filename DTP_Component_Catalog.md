@@ -93,3 +93,5 @@ S
 *   Subproject: Model Base
 *   Status: Provisional
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Component_Catalog](https://wiki.eclipse.org/DTP_Component_Catalog)

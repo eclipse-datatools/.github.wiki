@@ -25,3 +25,5 @@ Minutes
 *   We will start cleaning up the bug list next meeting
 *   We discussed whether to move the 1.11.1 build up to a newer Eclipse release (ie, 4.2.2). We decided to not move it up, since it's a service release. When we start building the 1.12 stream, we will move it up.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_July_11,_2013](https://wiki.eclipse.org/DTP_project_meeting,_July_11,_2013)

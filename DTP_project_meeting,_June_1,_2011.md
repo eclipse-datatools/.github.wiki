@@ -23,3 +23,5 @@ Minutes
 *   Fitz checked in a fix for Ingres enablement so that the enablement plugin will check more specifically for Ingres. See [https://bugs.eclipse.org/bugs/show_bug.cgi?id=347164](https://bugs.eclipse.org/bugs/show_bug.cgi?id=347164)
 *   Linda has been investigating Git and GitHub. Actuate did some tests to create repositories in GitHub. Based on her initial understanding, we should go with separate repos for our sub-projects rather than one big repo for all of DTP. Linda will send out links to the repos.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_June_1,_2011](https://wiki.eclipse.org/DTP_project_meeting,_June_1,_2011)

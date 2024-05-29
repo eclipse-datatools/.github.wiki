@@ -43,3 +43,5 @@ Action Items
 Tabled for Later Discussion
 ---------------------------
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting,_September_2,_2008](https://wiki.eclipse.org/DTP_PMC_Meeting,_September_2,_2008)

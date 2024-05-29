@@ -28,3 +28,5 @@ Minutes
 *   Integration with Java (or more generally, language) tooling
 *   Console integration
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Requirements_Council_Nov_6_2006](https://wiki.eclipse.org/DTP_Requirements_Council_Nov_6_2006)

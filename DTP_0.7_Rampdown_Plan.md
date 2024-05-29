@@ -63,3 +63,5 @@ DTP 0.7 Endgame Plan
 *   Test cases (automated or otherwise) separate from build plug-ins allowed at any time
 *   Test cases (automated or otherwise) incorporated into build plug-ins subject to _Bug Fix_ policies above
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_0.7_Rampdown_Plan](https://wiki.eclipse.org/DTP_0.7_Rampdown_Plan)

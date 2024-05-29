@@ -21,3 +21,5 @@ Minutes
 *   Linda reopened the SQLQuerySourceWriter bug, since the fix wasn't complete.
 *   Brian P. has a bunch of SQL Dev Tools bugs that need their target milestone set
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_August_3,_2010](https://wiki.eclipse.org/DTP_project_meeting,_August_3,_2010)

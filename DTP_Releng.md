@@ -58,3 +58,5 @@ It depends on which sub-project you like to check out.
 
 This should load all projects defined in map file into your workspace, with the tag in map file.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Releng](https://wiki.eclipse.org/DTP_Releng)

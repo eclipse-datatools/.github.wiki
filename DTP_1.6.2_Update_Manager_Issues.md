@@ -41,3 +41,5 @@ This worked for me at least once:
 2.  Remove or rename the folder p2/org.eclipse.equinox.p2.core/cache in your Eclipse installation
 3.  Start Eclipse
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.6.2_Update_Manager_Issues](https://wiki.eclipse.org/DTP_1.6.2_Update_Manager_Issues)

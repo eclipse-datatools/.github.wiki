@@ -22,3 +22,5 @@ Minutes
 *   Brian noted that we don't have anything in our "New & Noteworthy" link. (It's an empty link.) Linda will check to see if there is anything to document.
 *   We need to run some tests on Eclipse 4.2 and 3.8. Brian will try to find some time for that.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_June_6,_2012](https://wiki.eclipse.org/DTP_project_meeting,_June_6,_2012)

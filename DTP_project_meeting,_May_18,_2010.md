@@ -22,3 +22,5 @@ Minutes
 *   Actuate has been doing some performance testing, and has found some memory leaks. Linda will continue investigating
 *   The Helios release review is coming up
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_May_18,_2010](https://wiki.eclipse.org/DTP_project_meeting,_May_18,_2010)

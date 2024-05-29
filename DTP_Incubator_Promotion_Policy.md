@@ -82,3 +82,5 @@ Q: What is the best time to consider promoting my incubator project?
 
 A: In most cases, we would consider promoting an incubator project during a major release. Eclipse policy prohibits adding new features or plug-ins during maintenance releases, so the window for a major release is the best option. In addition, the feature freeze milestone is typically the M7 milestone, so any new features such as those represented by an incubator project would need to be delivered and part of the main DTP build cycle by the API freeze milestone (typically M6). Note however that the PMC can consider promotions as late as the feature freeze (typically M7) milestone if the need is warranted.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Incubator_Promotion_Policy](https://wiki.eclipse.org/DTP_Incubator_Promotion_Policy)

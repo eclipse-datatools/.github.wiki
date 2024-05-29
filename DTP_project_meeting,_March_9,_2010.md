@@ -28,3 +28,5 @@ Minutes
 *   Brian P. will be able to attend the "Eclipse Members Meeting" (which is Monday concurrent with EclipseCon), since it is free.
 *   Fitz said he will get his bug fixes in by the end of M6
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_March_9,_2010](https://wiki.eclipse.org/DTP_project_meeting,_March_9,_2010)

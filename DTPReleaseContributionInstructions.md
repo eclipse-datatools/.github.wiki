@@ -134,7 +134,7 @@ Prepare a DTP GA Release
 ------------------------
 
 DTP contributes to the Eclipse Simultaneous Release, which has specific schedule for all contributing projects to make each of their GA releases visible to the public.  
-See [Simultaneous Release FAQ](http://wiki.eclipse.org/SimRel/Simultaneous_Release_FAQ#How_is_a_final_build_made_.22invisible.22_until_release.3F) for related guidelines.
+See [Simultaneous Release FAQ](https://wiki.eclipse.org/SimRel/Simultaneous_Release_FAQ#How_is_a_final_build_made_.22invisible.22_until_release.3F) for related guidelines.
 
 To promote a Release Candidate build to be the GA build, login to “_build.eclipse.org_” with shell access to manually update the GA Release update site directory.
 
@@ -233,3 +233,5 @@ For example, if updating the DTP build version to "1.12.0", change the:
 
 The plugin source is kept in the _org.eclipse.datatools.doc_ Git repository.
 
+
+(Migrated from [https://wiki.eclipse.org/DTPReleaseContributionInstructions](https://wiki.eclipse.org/DTPReleaseContributionInstructions)

@@ -29,3 +29,5 @@ Minutes
     *   Helios review June 11
     *   Helios release June 28
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_May_11,_2010](https://wiki.eclipse.org/DTP_project_meeting,_May_11,_2010)

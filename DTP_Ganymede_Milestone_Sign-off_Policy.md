@@ -53,3 +53,5 @@ Process
     *   Absence of reports from DTP Framework Project leads.
     *   PMC override of DTP Framework Project lead declines.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Ganymede_Milestone_Sign-off_Policy](https://wiki.eclipse.org/DTP_Ganymede_Milestone_Sign-off_Policy)

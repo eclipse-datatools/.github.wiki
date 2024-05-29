@@ -181,3 +181,5 @@ M6: Est 03/26/08
 
 M7: Est 05/07/08
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_SQL_Query_Builder_Ganymede_Project_Plan](https://wiki.eclipse.org/DTP_SQL_Query_Builder_Ganymede_Project_Plan)

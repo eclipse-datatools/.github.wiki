@@ -42,3 +42,5 @@ Action Items
     *   Post release review to web site
         *   **Update, 6/18:** Logo now on DTP download page. Release review posted to web site.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_June_12,_2007](https://wiki.eclipse.org/DTP_PMC_Meeting_June_12,_2007)

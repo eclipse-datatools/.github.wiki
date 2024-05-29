@@ -162,3 +162,5 @@ DTP 1.0 contains a number of [EMF](https://www.eclipse.org/emf) based domain mod
 
 (_Note that roughly half of the API packages are for the domain models._)
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1_0_API_Readiness](https://wiki.eclipse.org/DTP_1_0_API_Readiness)

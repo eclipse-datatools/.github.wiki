@@ -21,3 +21,5 @@ Minutes
 *   The build team has created a 1.8.3 branch in CVS. It is built on demand. Actuate is using this for some ODA changes. This build is not published, so anyone needing something from this build needs to work with the build team.
 *   Linda has updated the DTP wiki with the Git process steps, including tagging.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_August_24,_2011](https://wiki.eclipse.org/DTP_project_meeting,_August_24,_2011)

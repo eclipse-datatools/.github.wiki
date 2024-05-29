@@ -33,3 +33,5 @@ Following items have been identified as potential candidate requirements for the
     *   Basic SQB functionality should work for any vendor database without requiring any changes
     *   Vendor-neutrality, ease of adoption, and backward compatibility
 
+
+(Migrated from [https://wiki.eclipse.org/Visual_SQL_Builder_Requirements](https://wiki.eclipse.org/Visual_SQL_Builder_Requirements)

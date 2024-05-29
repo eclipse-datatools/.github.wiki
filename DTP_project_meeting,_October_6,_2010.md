@@ -27,3 +27,5 @@ Minutes
 *   It's time to update the project metadata for the next release (we're getting nag notes from EMO)
 *   We are thinking we should branch for DTP 1.9 sooner rather than later. Brian P. is checking on some things at IBM, but outlook is that we can branch in a few weeks. The DTP 1.8.2 branch will be only for high-priority bug fixes
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_October_6,_2010](https://wiki.eclipse.org/DTP_project_meeting,_October_6,_2010)

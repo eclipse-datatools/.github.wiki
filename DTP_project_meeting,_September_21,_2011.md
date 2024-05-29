@@ -25,3 +25,5 @@ Minutes
 *   Linda is working on a new extension point for 1.9.2 that allows extenders to specify the encryption to use for connections. She is still working on the spec, so hasn't create a Bugzilla for this yet.
 *   Linda has signed up to man the Eclipse.org booth at the Java One trade show in October in San Francisco. She doesn't know what the machine setup will be, so she doesn't yet know if she will be able to demo DTP. But she should be able to at least tell people about it.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_September_21,_2011](https://wiki.eclipse.org/DTP_project_meeting,_September_21,_2011)

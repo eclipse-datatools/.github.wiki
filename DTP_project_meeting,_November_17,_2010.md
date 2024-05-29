@@ -24,3 +24,5 @@ Minutes
 *   There is a question in the news group regarding editing data and schemas. Brian P. will respond.
 *   Brian P. and Hemant will continue working on updating the DB2 database definitions.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_November_17,_2010](https://wiki.eclipse.org/DTP_project_meeting,_November_17,_2010)

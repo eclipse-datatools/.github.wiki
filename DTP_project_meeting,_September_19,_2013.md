@@ -23,3 +23,5 @@ Minutes
 *   We looked at some of the recent DTP bug reports in Bugzilla. We don't understand a set of patches in bug 416975 and have asked the submitter for more information.
 *   Brian needs to address all the bugs related to support for recent versions of DB2.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_September_19,_2013](https://wiki.eclipse.org/DTP_project_meeting,_September_19,_2013)

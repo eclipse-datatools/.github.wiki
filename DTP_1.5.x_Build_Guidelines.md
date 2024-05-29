@@ -49,3 +49,5 @@ Thus, if bugs are fixed but do not have a 1.5.x target milestone, then a DTP bui
 
 The phrase "at a maximum" indicates DTP 1.5.x builds will happen when resources are available to run them. Especially during the summer holiday months, there may be periods when resources to run DTP builds are not present. Please contact [dtp-pmc](mailto:dtp-pmc@eclipse.org) if this presents problems for you.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.5.x_Build_Guidelines](https://wiki.eclipse.org/DTP_1.5.x_Build_Guidelines)

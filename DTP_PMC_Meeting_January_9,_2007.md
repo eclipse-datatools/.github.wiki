@@ -38,3 +38,5 @@ Action Items
 *   **John:** Send JVM policy for DTP Europa to dtp-dev
 *   **PMC:** Specify supported OS in DTP Europa project plan
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_January_9,_2007](https://wiki.eclipse.org/DTP_PMC_Meeting_January_9,_2007)

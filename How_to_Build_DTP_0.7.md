@@ -33,3 +33,5 @@ Building DTP 0.7
 *   When the build is done, look in the _org.eclipse.datatools.build_ project. You should see a _download\\eclipse\\plugins_ directory structure containing the plug-ins built.
 *   The build scripts are designed to fail on compile errors, so a successful build means that all code compiled.
 
+
+(Migrated from [https://wiki.eclipse.org/How_to_Build_DTP_0.7](https://wiki.eclipse.org/How_to_Build_DTP_0.7)

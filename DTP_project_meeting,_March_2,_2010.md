@@ -26,3 +26,5 @@ Minutes
 *   Fitz is working on his EclipseCon talk. He said Motorola can have 2/3 the time, since Brian P. won't be able to participate.
 *   Linda and Fitz will host a "Birds of a Feather" session on DTP during EclipseCon. Fitz will find out how to arrange this. The BOF submission deadline is this week Friday
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_March_2,_2010](https://wiki.eclipse.org/DTP_project_meeting,_March_2,_2010)

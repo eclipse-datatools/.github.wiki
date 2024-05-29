@@ -27,3 +27,5 @@ Extending Connectivity
 Database Support
 ----------------
 
+
+(Migrated from [https://wiki.eclipse.org/Connectivity_Developer_Documentation](https://wiki.eclipse.org/Connectivity_Developer_Documentation)

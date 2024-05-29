@@ -21,3 +21,5 @@ Minutes
 *   Fitz has summarized his survey on his blog
 *   There are a couple of new appends in the newsgroup. Fitz and Linda will respond. The ODA question is in regard to an Incubator item, which Linda isn't all that familiar with. (The Incubator contributors have disappeared.)
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_November_3,_2010](https://wiki.eclipse.org/DTP_project_meeting,_November_3,_2010)

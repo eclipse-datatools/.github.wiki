@@ -23,3 +23,5 @@ Minutes
 *   We have received nag notes from the EMO which we need to address. We need to update the DTP 1.8.2 release status to "completed".
 *   Since JDK 1.5 (Java 5) is going out of service, we should switch our build to JDK 1.6. That might cause a problem with JDBC interfaces, which change from release to release. We might be using a 1.5 compatibility setting for the JDBC issue. We need to find out what the platform's position on this is. We will do whatever the platform does.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_April_13,_2011](https://wiki.eclipse.org/DTP_project_meeting,_April_13,_2011)

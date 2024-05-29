@@ -84,3 +84,5 @@ Target for **M6**
 
 Target for **M7**
 
+
+(Migrated from [https://wiki.eclipse.org/SQL_Dev_Tools_Europa_Features](https://wiki.eclipse.org/SQL_Dev_Tools_Europa_Features)

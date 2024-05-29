@@ -26,3 +26,5 @@ Minutes
 *   There are lots of SQL Dev Tools bugs still to address.
 *   DTP 1.7.2 RC1 is coming up soon, so we need to make any final 1.7.2 fixes now.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_January_12,_2010](https://wiki.eclipse.org/DTP_project_meeting,_January_12,_2010)

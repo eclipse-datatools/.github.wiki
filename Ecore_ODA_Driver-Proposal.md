@@ -42,3 +42,5 @@ Contributors
 *   [Jeff Ramsdale](https://wiki.eclipse.org/User:Jeff.ramsdale.gmail.com "User:Jeff.ramsdale.gmail.com")
 *   [Tim Myer](https://wiki.eclipse.org/User:Timezra.gmail.com "User:Timezra.gmail.com")
 
+
+(Migrated from [https://wiki.eclipse.org/Ecore_ODA_Driver-Proposal](https://wiki.eclipse.org/Ecore_ODA_Driver-Proposal)

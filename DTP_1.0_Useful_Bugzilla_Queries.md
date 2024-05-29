@@ -54,3 +54,5 @@ What enhancements were added to DTP 1.0? [This query](https://bugs.eclipse.org/b
 
 [This query](https://bugs.eclipse.org/bugs/buglist.cgi?query_format=advanced&short_desc_type=allwordssubstr&short_desc=&classification=DataTools&target_milestone=1.0&target_milestone=1.0M1&target_milestone=1.0M2&target_milestone=1.0M3&target_milestone=1.0RC0&target_milestone=1.0RC1&target_milestone=1.0RC2&target_milestone=1.0RC3&target_milestone=1.0RC4&target_milestone=1.0RC5&target_milestone=1.0RC6&long_desc_type=allwordssubstr&long_desc=&bug_file_loc_type=allwordssubstr&bug_file_loc=&status_whiteboard_type=allwordssubstr&status_whiteboard=&keywords_type=allwords&keywords=&bug_status=NEW&bug_status=ASSIGNED&emailtype1=substring&email1=&emailtype2=substring&email2=&bugidtype=include&bug_id=&votes=&chfieldfrom=&chfieldto=Now&chfieldvalue=&cmdtype=doit&order=Reuse+same+sort+as+last+time&field0-0-0=noop&type0-0-0=noop&value0-0-0=) produces a list of all bugs open against DTP 1.0.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.0_Useful_Bugzilla_Queries](https://wiki.eclipse.org/DTP_1.0_Useful_Bugzilla_Queries)

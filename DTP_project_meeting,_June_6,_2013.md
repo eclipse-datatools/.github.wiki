@@ -27,3 +27,5 @@ Minutes
 *   Brian will update the project metadata to indicate the current release for the projects.
 *   Linda fixed a memory leak in the connection profiles bug 406521. This bug was most likely to appear when DTP was used in a server context, opening connections many times.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_June_6,_2013](https://wiki.eclipse.org/DTP_project_meeting,_June_6,_2013)

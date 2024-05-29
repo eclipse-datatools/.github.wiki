@@ -55,3 +55,5 @@ BOF Session
 
 [(4182) DTP BOF](http://www.eclipsecon.org/2007/index.php?page=sub/&id=4182): Come meet members of the DTP in person for informal chats about and around DTP.
 
+
+(Migrated from [https://wiki.eclipse.org/EclipseCon_2007_DTP_Related_Sessions](https://wiki.eclipse.org/EclipseCon_2007_DTP_Related_Sessions)

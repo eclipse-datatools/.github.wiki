@@ -40,3 +40,5 @@ Action Items
 
 *   **John:** Send out notification of Requirements Council calls to known DTP extenders
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_November_7,_2006](https://wiki.eclipse.org/DTP_PMC_Meeting_November_7,_2006)

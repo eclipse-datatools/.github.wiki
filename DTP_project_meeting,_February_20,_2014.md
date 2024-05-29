@@ -24,3 +24,5 @@ Minutes
 *   Brian needs to respond to DTP news group entries, particularly regarding the problem with enablement for DB2 for LUW.
 *   We discussed how we should update the platform dependency for build and test. Should we go to Eclipse platform version 3.8 or 4.2? We didn't make a decision yet on this one.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_February_20,_2014](https://wiki.eclipse.org/DTP_project_meeting,_February_20,_2014)

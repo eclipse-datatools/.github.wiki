@@ -46,3 +46,5 @@ Other
 *   [Eclipse Data Tools Platform (DTP) Bof](http://www.eclipsecon.org/2008/?page=sub/&id=560)
 *   [Eclipse Community Awards Reception and Eclipse Jeopardy](http://www.eclipsecon.org/2008/?page=sub/&id=539)
 
+
+(Migrated from [https://wiki.eclipse.org/EclipseCon_2008_DTP_Sessions](https://wiki.eclipse.org/EclipseCon_2008_DTP_Sessions)

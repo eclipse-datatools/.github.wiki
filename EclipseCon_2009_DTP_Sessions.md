@@ -48,3 +48,5 @@ Other Non-DTP
 *   [(UI/RCP) Max and John's Excellent Plug-in Adventure: The Highlight Reel](http://www.eclipsecon.org/2009/sessions?id=338)
 *   [(Web Tools) Dali JPA Tools: What's New in 2.2!](http://www.eclipsecon.org/2009/sessions?id=369)
 
+
+(Migrated from [https://wiki.eclipse.org/EclipseCon_2009_DTP_Sessions](https://wiki.eclipse.org/EclipseCon_2009_DTP_Sessions)

@@ -45,3 +45,5 @@ In each section below, use cases are provided for each DTP project, to demonstra
 
 *   [Extending SQL Editor Framework](./Use_Case_-_Extending_SQL_Editor_Framework "Use Case - Extending SQL Editor Framework")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1_0_API_USE_CASES](https://wiki.eclipse.org/DTP_1_0_API_USE_CASES)

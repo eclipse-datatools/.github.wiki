@@ -148,3 +148,5 @@ Sometimes we need to construct a key dynamically, such as: `getString("key" + i)
         }
       }	
 
+
+(Migrated from [https://wiki.eclipse.org/Message_Bundle_Conversion_Tool](https://wiki.eclipse.org/Message_Bundle_Conversion_Tool)

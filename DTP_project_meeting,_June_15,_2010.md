@@ -23,3 +23,5 @@ Minutes
 *   We need to clean up the build page. Linda will work with the build team to handle it
 *   We will create a 1.8.1 schedule after Helios is finalized
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_June_15,_2010](https://wiki.eclipse.org/DTP_project_meeting,_June_15,_2010)

@@ -27,3 +27,5 @@ DTP PMC Meeting from 2009, October through December
 *   December 22, 2009 (page does not exist)
 *   December 29, 2009 (page does not exist)
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_from_2009,_October_through_December](https://wiki.eclipse.org/DTP_PMC_Meeting_from_2009,_October_through_December)

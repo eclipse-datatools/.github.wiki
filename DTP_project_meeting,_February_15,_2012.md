@@ -22,3 +22,5 @@ Minutes
 *   Linda asked about the update of the DB2 Database Definitions again. No status change there.
 *   Linda is going to EclipseCon 2012! She wonders if she will see anyone else she knows, since it will be on the east coast this year. She probably won't hold a BOF for DTP if nobody else from the DTP PMC is there.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_February_15,_2012](https://wiki.eclipse.org/DTP_project_meeting,_February_15,_2012)

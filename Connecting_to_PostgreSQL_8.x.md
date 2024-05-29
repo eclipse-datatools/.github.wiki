@@ -34,3 +34,5 @@ Next, create the connection profile:
 
 **Note** that you might have to tweak these values for your case. Results in a partial tree in Data Source Explorer, and can be used with the SQL Editor.
 
+
+(Migrated from [https://wiki.eclipse.org/Connecting_to_PostgreSQL_8.x](https://wiki.eclipse.org/Connecting_to_PostgreSQL_8.x)

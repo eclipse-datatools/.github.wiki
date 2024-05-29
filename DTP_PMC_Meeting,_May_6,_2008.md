@@ -48,3 +48,5 @@ Action Items
 *   contact information for PMC members (phone #s, instant messenger Ids, etc.) - a) are they necessary? b) when should they be used? (move to next week)
 *   Discuss DTP charter change to simplify addition of a committer to two or more subprojects at the same time without going through separate committer elections (postpone until next week)
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting,_May_6,_2008](https://wiki.eclipse.org/DTP_PMC_Meeting,_May_6,_2008)

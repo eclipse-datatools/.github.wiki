@@ -23,3 +23,5 @@ We assume that you worked through [Getting Started with DTP](./Getting_Started_w
 *   [Connecting to SQLite](./Connecting_to_SQLite "Connecting to SQLite")
 *   [Connecting to SAP MaxDB 7.7+](./Connecting_to_SAP_MaxDB_7.7 "Connecting to SAP MaxDB 7.7+")
 
+
+(Migrated from [https://wiki.eclipse.org/How_Do_I_Connect_to...](https://wiki.eclipse.org/How_Do_I_Connect_to...)

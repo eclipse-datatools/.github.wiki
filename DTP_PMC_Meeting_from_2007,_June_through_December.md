@@ -27,3 +27,5 @@ DTP PMC Meeting from 2007, June through December
 *   [December 11, 2007](./DTP_PMC_Meeting_December_11,_2007 "DTP PMC Meeting December 11, 2007")
 *   [December 18, 2007](./DTP_PMC_Meeting_December_18,_2007 "DTP PMC Meeting December 18, 2007")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_from_2007,_June_through_December](https://wiki.eclipse.org/DTP_PMC_Meeting_from_2007,_June_through_December)

@@ -36,7 +36,7 @@ Agenda
     *   Feb 25 (Publicly available)
     *   Bug 265071 and DTP 1.6.2 inclusion ([https://bugs.eclipse.org/bugs/show_bug.cgi?id=265071](https://bugs.eclipse.org/bugs/show_bug.cgi?id=265071)) \- all approved
     *   (Rampdown policy [\[1\]](./DTP_1.6.2_Schedule_and_Rampdown_Policy))
-    *   (Release train dates [\[2\]](http://wiki.eclipse.org/Ganymede#Coordinated_Service_Releases_.28Proposed.29))
+    *   (Release train dates [\[2\]](https://wiki.eclipse.org/Ganymede#Coordinated_Service_Releases_.28Proposed.29))
 *   EclipseCon 2009
     *   Tutorial - abstract due 2/20, outline due 2/27, slides due 3/6, exercises due 3/3
     *   Need to decide about Duncan's short talk - do we cancel? does one of us do the talk -- 10 mins
@@ -57,3 +57,5 @@ Action Items
 Tabled for Later Discussion
 ---------------------------
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting,_February_17,_2009](https://wiki.eclipse.org/DTP_PMC_Meeting,_February_17,_2009)

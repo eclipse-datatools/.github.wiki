@@ -26,3 +26,5 @@ Minutes
 *   Linda asked about the DB Definitions for DB2. Brian P. said he needs to do some more work, since they are shipped in IBM products outside of DTP.
 *   There is a scheduled EclipseCon talk that talks about an EMF-ODA bridge.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_January_26,_2011](https://wiki.eclipse.org/DTP_project_meeting,_January_26,_2011)

@@ -19,3 +19,5 @@ Minutes
 
 *   The entire meeting was devoted to going through the list of DTP bugs without a target milestone.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_February_2,_2010](https://wiki.eclipse.org/DTP_project_meeting,_February_2,_2010)

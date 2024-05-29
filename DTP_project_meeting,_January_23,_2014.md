@@ -21,3 +21,5 @@ Minutes
 *   The build team is considering moving their open-source builds (BIRT at least) to the Eclipse Hudson build server. This implies moving the build to the Eclipse CBI (Common Build Infrastructure). Brian and Linda discussed this and decided that if BIRT is moved over to the CBI, DTP should be moved also. This should make the build more accessible.
 *   BIRT is also planning to move the Git repository from git.eclipse.org to GitHub. This is to encourage more contributions from the development community. We decided that there isn't much advantage to moving DTP to GitHub, so we will take a wait-and-see position on this, to see what the BIRT experience is.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_January_23,_2014](https://wiki.eclipse.org/DTP_project_meeting,_January_23,_2014)

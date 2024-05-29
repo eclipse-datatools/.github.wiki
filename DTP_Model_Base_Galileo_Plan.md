@@ -22,3 +22,5 @@ Work Items
 
 *   Individual BZ entries
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Model_Base_Galileo_Plan](https://wiki.eclipse.org/DTP_Model_Base_Galileo_Plan)

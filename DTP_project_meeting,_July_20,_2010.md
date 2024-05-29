@@ -22,3 +22,5 @@ Minutes
 *   Fitz is working with someone on the newsgroup regarding a Connectivity issue
 *   Linda has opened bug 320150 for a SQLQuerySourceWriter problem
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_July_20,_2010](https://wiki.eclipse.org/DTP_project_meeting,_July_20,_2010)

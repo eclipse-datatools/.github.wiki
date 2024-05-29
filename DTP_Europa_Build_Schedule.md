@@ -53,3 +53,5 @@ DTP 1.5 M-build and RC Dates
 
 These are determined by the Europa schedule and can be found [here](https://wiki.eclipse.org/Europa_Simultaneous_Release "Europa Simultaneous Release"), Milestones and Release Candidates section.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Europa_Build_Schedule](https://wiki.eclipse.org/DTP_Europa_Build_Schedule)

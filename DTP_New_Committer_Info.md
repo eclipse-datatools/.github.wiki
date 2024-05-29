@@ -96,3 +96,5 @@ To create a patch:
 
 Pretty simple!
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_New_Committer_Info](https://wiki.eclipse.org/DTP_New_Committer_Info)

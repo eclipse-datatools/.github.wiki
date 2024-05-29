@@ -22,3 +22,5 @@ Minutes
 *   Linda will send Brian a list of prioritized defects on the SQL Dev Tools and SQL Builder. Brian might get some help from a colleague to address some of them.
 *   Linda and Brian created the DTP 1.9.1 and 1.9.2 release and ramp-down schedule pages in the wiki.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_July_13,_2011](https://wiki.eclipse.org/DTP_project_meeting,_July_13,_2011)

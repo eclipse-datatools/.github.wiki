@@ -17,3 +17,5 @@ For the tutorial, you will need a working installation of the Eclipse Platform w
 *   [GEF M6 download](https://www.eclipse.org/gef/download.php?file=/tools/gef/downloads/drops/3.5.0/S200903161602/GEF-ALL-3.5.0M6.zip)
 *   [DTP M6 download](https://www.eclipse.org/downloads/download.php?file=/datatools/downloads/drops/N_DTP_1.7/dtp-1.7.0M6-200903160500.zip)
 
+
+(Migrated from [https://wiki.eclipse.org/EclipseCon_2009_DTP_Tutorial_Prerequisites](https://wiki.eclipse.org/EclipseCon_2009_DTP_Tutorial_Prerequisites)

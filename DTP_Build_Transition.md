@@ -82,3 +82,5 @@ There are a number of ways to contact the build team:
 *   Create a Bugzilla entry for DTP, using the "releng" component
 *   Send mail to the [DTP development](mailto:dtp-dev@eclipse.org) mailing list
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Build_Transition](https://wiki.eclipse.org/DTP_Build_Transition)

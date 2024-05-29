@@ -128,3 +128,5 @@ Committers
 *   Lin Zhu (Actuate)
 *   Loic Julien (IBM)
 
+
+(Migrated from [https://wiki.eclipse.org/Connectivity](https://wiki.eclipse.org/Connectivity)

@@ -30,3 +30,5 @@ Work Items
     *   JNDI Connection Support ([https://bugs.eclipse.org/bugs/show_bug.cgi?id=202640](https://bugs.eclipse.org/bugs/show_bug.cgi?id=202640))
     *   (More to be created soon)
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Galileo_Plan](https://wiki.eclipse.org/DTP_Connectivity_Galileo_Plan)

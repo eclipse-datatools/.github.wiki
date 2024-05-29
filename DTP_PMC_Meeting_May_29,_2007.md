@@ -46,3 +46,5 @@ Action Items
 *   **(John):** Prototype end user feature/support category for RC3
     *   Update, 6/5: Done. Proposal found in [agenda](./DTP_PMC_Meeting_June_5,_2007 "DTP PMC Meeting June 5, 2007") for 6/5 PMC meeting.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_May_29,_2007](https://wiki.eclipse.org/DTP_PMC_Meeting_May_29,_2007)

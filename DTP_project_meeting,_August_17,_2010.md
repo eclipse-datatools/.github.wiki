@@ -21,3 +21,5 @@ Minutes
 *   We discussed the recent newsgroup entry regarding a SQL parser for DDL
 *   Hemant said he will return as WONT FIX the bug requesting that we trim schema names. We decided the problem (such as it is) should be handled in product code, not DTP
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_August_17,_2010](https://wiki.eclipse.org/DTP_project_meeting,_August_17,_2010)

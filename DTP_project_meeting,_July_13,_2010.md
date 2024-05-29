@@ -25,3 +25,5 @@ Minutes
 *   Hemant will send Brian P. an updated version of the SQL model/Query model
 *   Linda requested that any API changes for 1.8.1 be put out for review before being committed
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_July_13,_2010](https://wiki.eclipse.org/DTP_project_meeting,_July_13,_2010)

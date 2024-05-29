@@ -20,3 +20,5 @@ Minutes
 *   We still need to update the DTP metadata for the Kepler release
 *   Linda asked about IBM updating the IBM database drivers. Brian has that on his todo list...
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_August_30,_2012](https://wiki.eclipse.org/DTP_project_meeting,_August_30,_2012)

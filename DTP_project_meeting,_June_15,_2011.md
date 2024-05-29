@@ -27,3 +27,5 @@ Minutes
 *   Linda will ask the build team to branch 1.9 and 1.9.1 (HEAD). She will discuss Git build with them also.
 *   Fitz is dropping out of the DTP PMC. He will continue to be involved in the news groups. He will also continue to lead Connectivity and Enablement. He will send an email to the EMO about this.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_June_15,_2011](https://wiki.eclipse.org/DTP_project_meeting,_June_15,_2011)

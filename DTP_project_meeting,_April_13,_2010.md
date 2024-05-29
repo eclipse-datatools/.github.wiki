@@ -26,3 +26,5 @@ Minutes
 *   Hemant hasn't heard back from the IBMers who requested the 1.6.2 respin. Linda isn't sure that we even have the infrastructure to do that any more
 *   Linda says Actuate no longer needs a 1.7.3 release of DTP
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_April_13,_2010](https://wiki.eclipse.org/DTP_project_meeting,_April_13,_2010)

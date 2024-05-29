@@ -43,3 +43,5 @@ Action Items
 
 *   (John): Check with Hung and his team about SDO removal
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_March_4,_2008](https://wiki.eclipse.org/DTP_PMC_Meeting_March_4,_2008)

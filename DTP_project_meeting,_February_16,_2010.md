@@ -29,3 +29,5 @@ Minutes
     *   Fitz suggested he ask for help on dtp-dev
     *   Hemant will first ask for help, and if there is no response, he will try it himself.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_February_16,_2010](https://wiki.eclipse.org/DTP_project_meeting,_February_16,_2010)

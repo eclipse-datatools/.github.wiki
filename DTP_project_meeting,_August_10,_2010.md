@@ -26,3 +26,5 @@ Minutes
 *   Fitz requested that we look at his fix for 321931
 *   We are being asked to test DTP on the e4 platform. Fitz said he will try it out
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_August_10,_2010](https://wiki.eclipse.org/DTP_project_meeting,_August_10,_2010)

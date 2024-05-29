@@ -9,7 +9,7 @@ DTP Developer Information
 This page contains DTP development guidelines and work items for use by DTP developers, committers and project leads. Everyone working on DTP should read and understand the following information. Please note that these areas evolve, so periodic attention to updates is necessary.
 
 *   **Eclipse IP Policies:** A very important part of Eclipse is definition and compliance with Intellectual Property (IP) policies. [Here](https://www.eclipse.org/legal/#Committers) is a good place to start reading about this area. Note that IP violations are viewed very seriously by the community, and could involve legal exposure to all involved parties.
-*   **Eclipse Development Guidelines:** Eclipse has established a set of [Development Conventions and Guidelines](http://wiki.eclipse.org/index.php/Development_Conventions_and_Guidelines) and [Development Process](http://wiki.eclipse.org/index.php/Development_Process_2006_Revision_Final). The practices expressed in these documents form a common set of expectations, especially for projects on coordinated releases (Callisto/Europa) such as DTP.
+*   **Eclipse Development Guidelines:** Eclipse has established a set of [Development Conventions and Guidelines](https://wiki.eclipse.org/index.php/Development_Conventions_and_Guidelines) and [Development Process](https://wiki.eclipse.org/index.php/Development_Process_2006_Revision_Final). The practices expressed in these documents form a common set of expectations, especially for projects on coordinated releases (Callisto/Europa) such as DTP.
 *   **Eclipse Quality Statement:** The [Eclipse Quality](https://www.eclipse.org/projects/dev_process/eclipse-quality.php) statement defines expectations for API declarations.
 *   **Component Ownership:** DTP components (sets of plug-ins) fall under the responsibility of component leads and their associated project leads. It is very important that you **do not** change code in DTP CVS (even if technically you have access rights) for other components' plug-ins. Rather, you should contact the plug-in/component/project owner and discuss a solution. The PMC reserves the right to revert any inappropriate source changes due to plug-in ownership. The PMC can also authorize non-component owners to make changes as circumstances dictate.
 *   **Build Environment:** DTP must be developed in the correct target platform. [Here](./DTP_Ganymede_Development_Environment "DTP Ganymede Development Environment") are the details.
@@ -47,3 +47,5 @@ This page contains DTP development guidelines and work items for use by DTP deve
 
 For more information about where to get DTP code and how to contribute patches back, check out [DTP New Committer Info](./DTP_New_Committer_Info "DTP New Committer Info")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Developer_Information](https://wiki.eclipse.org/DTP_Developer_Information)

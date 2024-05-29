@@ -23,3 +23,5 @@ Minutes
 *   Fitz mentioned there is lots of activity recently in the news group.
 *   We went through the list of open defects.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_January_26,_2010](https://wiki.eclipse.org/DTP_project_meeting,_January_26,_2010)

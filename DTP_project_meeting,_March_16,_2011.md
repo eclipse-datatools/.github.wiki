@@ -24,3 +24,5 @@ Minutes
 *   We won't be having a DTP meeting next week Wednesday due to EclipseCon.
 *   Note: after the meeting, Linda gave us a status update regarding the OSGi work. She said the found some issues when running in an OSGi-less environment. She is working on fixes for this before soliciting more testing from the community. She should have a patch available for review sometime today or tomorrow.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_March_16,_2011](https://wiki.eclipse.org/DTP_project_meeting,_March_16,_2011)

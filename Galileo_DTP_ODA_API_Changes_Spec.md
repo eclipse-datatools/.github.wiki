@@ -443,3 +443,5 @@ Add JavaObject data type to the list of ODA scalar data type names.
            </simpleType>
     </attribute>
 
+
+(Migrated from [https://wiki.eclipse.org/Galileo_DTP_ODA_API_Changes_Spec](https://wiki.eclipse.org/Galileo_DTP_ODA_API_Changes_Spec)

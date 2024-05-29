@@ -52,3 +52,5 @@ FAQ
 *   **Q:** Is DTP open to suggestions or help in evolving the DTP build process?
     *   **A:** Yes, of course we're happy to receive help. Please be aware, however, that such suggestions are much more likely to be adopted if the offer evolutionary improvement to the current system. Larger changes, such as moving to the PDE base builder, would be considered only if there were associated staffing willing to take ownership and responsibility for the DTP builds going forward.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Ganymede_Build_Instructions](https://wiki.eclipse.org/DTP_Ganymede_Build_Instructions)

@@ -78,3 +78,5 @@ Note that the primary test environment will be used to validate all milestone, r
 
 As always, DTP would welcome additional help from the community in testing wider/deeper. Please contact the [DTP PMC](mailto:dtp-pmc@eclipse.org), if you would like to establish a testing schedule.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.5_Build_Environment](https://wiki.eclipse.org/DTP_1.5_Build_Environment)

@@ -51,3 +51,5 @@ Set up a connection profile
 
 **Note** This is only an example which should work with the most installation, but you still might need to tweak the proposed values.
 
+
+(Migrated from [https://wiki.eclipse.org/Connecting_to_SAP_MaxDB_7.7](https://wiki.eclipse.org/Connecting_to_SAP_MaxDB_7.7)

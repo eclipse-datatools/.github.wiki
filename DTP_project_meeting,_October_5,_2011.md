@@ -23,3 +23,5 @@ Minutes
 *   We discussed moving to Eclipse 4.2. Will we have a problem with version tolerance ranges? From tests that Brian did a while back, the it should be pretty painless to compile and run on top of Eclipse 4.2. For now we will continue to compile with Eclipse 3.6.2 and then test running on Eclipse 3.8 and 4.2.
 *   For the first time, EclipseCon will be held on the East Coast rather than in Santa Clara in 2012. Linda said she would still like to go, but Brian P. said he won't be able to go, due to travel restrictions. (Santa Clara, CA is local for both Linda and Brian P., so they didn't require any travel budget to attend in past years).
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_October_5,_2011](https://wiki.eclipse.org/DTP_project_meeting,_October_5,_2011)

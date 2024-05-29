@@ -24,3 +24,5 @@ Minutes
 *   Brian P. needs to contact Loic Julien (IBM) regarding the DB2 database definition updates.
 *   Fitz and Brian P. will be out the last two weeks of December, so we will not have a DTP meeting those weeks.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_December_1,_2010](https://wiki.eclipse.org/DTP_project_meeting,_December_1,_2010)

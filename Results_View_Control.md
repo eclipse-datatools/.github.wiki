@@ -107,3 +107,5 @@ SQLBuilderDialog also defines a filter for the results history section of the Re
 For more information about the example dialog, see [Example SQL Builder Dialog](./SQL_Query_Builder_Component_API#Example_SQLBuilder_Dialog "SQL Query Builder Component API"). The dialog is shown below, with its _SQL Results_ tab selected. This tab hosts the ResultsViewControl:  
 ![DTPSQLQueryBuilderDlgResults.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/DTPSQLQueryBuilderDlgResults.JPG)
 
+
+(Migrated from [https://wiki.eclipse.org/Results_View_Control](https://wiki.eclipse.org/Results_View_Control)

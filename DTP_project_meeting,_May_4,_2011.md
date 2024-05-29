@@ -23,3 +23,5 @@ Minutes
 *   There is an append in the DTP newsgroup regarding running Sybase scripts that needs looking into.
 *   We discussed going to a bi-weekly meeting schedule, since we don't have that much going on each week. We will probably do that after the Indigo release is out.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_May_4,_2011](https://wiki.eclipse.org/DTP_project_meeting,_May_4,_2011)

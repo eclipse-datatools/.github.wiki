@@ -62,3 +62,5 @@ Tabled for Later Discussion
     *   Perhaps in the future come up with a Component architecture document that shows DTP dependencies to consumers
     *   Schedule a "scrubbing" pass of the bug backlog after 1.6 (over the summer) to close bugs that we won't ever fix (minor tweaks, things that have been obsoleted along the way, etc.) to try and reduce the bug count
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting,_June_10,_2008](https://wiki.eclipse.org/DTP_PMC_Meeting,_June_10,_2008)

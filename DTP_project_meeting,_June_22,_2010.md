@@ -24,3 +24,5 @@ Minutes
 *   The newsgroup needs some attention. There is an inquiry from Ingres
 *   Linda asked about supporting the M'soft SQL Server concat variation in the SQLQuerySourceWriter. Apparently SQL Server uses "+" rather than "||"
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_June_22,_2010](https://wiki.eclipse.org/DTP_project_meeting,_June_22,_2010)

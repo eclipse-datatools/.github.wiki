@@ -56,3 +56,5 @@ Action Items
 *   **John:** Alert project leads that in next week's meeting (11/20), the PMC will ask for a complete and accurate picture of what features/bugs will be contained in DTP 1.0 and what will not be
     *   Update, 11/17: Done.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_November_14,_2006](https://wiki.eclipse.org/DTP_PMC_Meeting_November_14,_2006)

@@ -48,3 +48,5 @@ Rampdown Cycles
 *   **September 26 (Wednesday):** Last possible DTP 1.5.1 Build
 *   **September 28 (Friday):** DTP 1.5.1 Release
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.5.1_Rampdown_Policy](https://wiki.eclipse.org/DTP_1.5.1_Rampdown_Policy)

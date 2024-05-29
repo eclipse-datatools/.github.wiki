@@ -24,3 +24,5 @@ Minutes
 *   We discussed whether there is any problem with our DTP web pages that were stored in CVS. Linda tried the links, and they appear to work correctly.
 *   There are plenty of Bugzilla reports to respond to :-(
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_January_3,_2013](https://wiki.eclipse.org/DTP_project_meeting,_January_3,_2013)

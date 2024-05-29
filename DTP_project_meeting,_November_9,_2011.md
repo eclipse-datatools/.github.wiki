@@ -23,3 +23,5 @@ Minutes
 *   Should we move to building DTP with JDK 6? There's no hard requirement to move, or to stay on 1.5. We can announce our plan to change in the mailing list and the newsgroup, and move if nobody objects. we will post a notice that we will make the change in Juno M5. (We will continue to build 1.9.2 using JDK 5.)
 *   We intend to branch Juno from Indigo for Juno M5 in early January.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_November_9,_2011](https://wiki.eclipse.org/DTP_project_meeting,_November_9,_2011)

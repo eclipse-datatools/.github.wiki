@@ -34,3 +34,5 @@ For example, define the system property in a VM argument:
 _-Dorg.eclipse.datatools_workspacepath=E:/myworkspace/.metadata/.plugins_  
 _-Dorg.eclipse.datatools.connectivity_workspacepath=E:/workspace/.metadata/.plugins/org.eclipse.datatools.connectivity_
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.9_New_and_Noteworthy](https://wiki.eclipse.org/DTP_1.9_New_and_Noteworthy)

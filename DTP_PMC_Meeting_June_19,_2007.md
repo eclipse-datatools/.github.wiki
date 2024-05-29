@@ -47,3 +47,5 @@ Action Items
 *   **(John):** Update Rampdown Policy accordingly and announce to dtp-dev
     *   Update, 6/19: Complete.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_June_19,_2007](https://wiki.eclipse.org/DTP_PMC_Meeting_June_19,_2007)

@@ -29,3 +29,5 @@ Minutes
 *   We need to update our license text to the latest version
 *   Linda is working with the build team to resolve the feature organization problem
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_April_6,_2010](https://wiki.eclipse.org/DTP_project_meeting,_April_6,_2010)

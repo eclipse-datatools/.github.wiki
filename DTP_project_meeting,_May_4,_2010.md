@@ -26,3 +26,5 @@ Minutes
 *   Bill Pugh of the University of Maryland "Find Bugs" project has pointed out some issues in our code, via a DTP news group posting
 *   We have yet to update our license text
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_May_4,_2010](https://wiki.eclipse.org/DTP_project_meeting,_May_4,_2010)

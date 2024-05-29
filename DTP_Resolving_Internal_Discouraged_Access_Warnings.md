@@ -31,3 +31,5 @@ An access rule exception needs to be set for the plug-in project's build configu
 
 *   The **internal** _Discouraged Access_ warnings should disappear for that plug-in
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Resolving_Internal_Discouraged_Access_Warnings](https://wiki.eclipse.org/DTP_Resolving_Internal_Discouraged_Access_Warnings)

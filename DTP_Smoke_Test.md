@@ -38,3 +38,5 @@ DTP Smoke Test
 *   Right-click in the SQL editor and select "Execute All"
 *   The sql statement executes, and the output displays in the SQL Results view
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Smoke_Test](https://wiki.eclipse.org/DTP_Smoke_Test)

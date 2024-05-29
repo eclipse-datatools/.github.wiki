@@ -98,3 +98,5 @@ Initial Version for New Plug-ins
 
 Plug-ins newly added to a DTP release cycle normally will start with a "1.0.0.Qualifier" version number, unless the plug-in is considered to be a "tech preview" version for that release. Committers adding new plug-ins to a DTP release should confirm the initial version with their project lead.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Plug-in_Versioning_Policy](https://wiki.eclipse.org/DTP_Plug-in_Versioning_Policy)

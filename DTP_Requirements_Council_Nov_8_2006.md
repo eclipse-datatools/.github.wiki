@@ -28,3 +28,5 @@ Minutes
 *   Mentioned the [Connectivity UI discussion](./Connectivity_Usability "Connectivity:Usability") happening now on the Connectivity wiki
 *   Update on the Visual SQL Query Builder contribution: discussed the need to make the expression editor component generic.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Requirements_Council_Nov_8_2006](https://wiki.eclipse.org/DTP_Requirements_Council_Nov_8_2006)

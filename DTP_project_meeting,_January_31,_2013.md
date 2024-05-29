@@ -20,3 +20,5 @@ Minutes
 *   Brian "Fitz" Fitzpatrick has confirmed, with regrets, that he can no longer be involved with DTP, which means that he will no longer be a committer.
 *   Linda will be attending EclipseCon in Boston this year :-)
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_January_31,_2013](https://wiki.eclipse.org/DTP_project_meeting,_January_31,_2013)

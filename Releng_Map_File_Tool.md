@@ -41,3 +41,5 @@ How to install
 *   It’s a plugin that you can plug into your Eclipse
 *   It can be found at the bottom of any Eclipse platform build download page, e.g.: [http://download.eclipse.org/eclipse/downloads/drops/S-3.4M5-200802071530/index.php](http://download.eclipse.org/eclipse/downloads/drops/S-3.4M5-200802071530/index.php)
 
+
+(Migrated from [https://wiki.eclipse.org/Releng_Map_File_Tool](https://wiki.eclipse.org/Releng_Map_File_Tool)

@@ -27,3 +27,5 @@ Minutes
 *   We need to triage all the defects still set to 1.7.2.
 *   Fitz added a comment to bug 299344, which is about the Capabilities bundles.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_January_19,_2010](https://wiki.eclipse.org/DTP_project_meeting,_January_19,_2010)

@@ -38,3 +38,5 @@ Minutes
 
 *   [November 7, 2006](./DTP_Requirements_Council_Nov_6_2006 "DTP Requirements Council Nov 6 2006"), [November 8, 2006](./DTP_Requirements_Council_Nov_8_2006 "DTP Requirements Council Nov 8 2006")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Requirements_Council](https://wiki.eclipse.org/DTP_Requirements_Council)

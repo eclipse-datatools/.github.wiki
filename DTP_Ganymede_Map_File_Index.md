@@ -212,3 +212,5 @@ Index
 *   org.eclipse.datatools.sqltools.tablewizard
     *   sqldevtools-plugins.map
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Ganymede_Map_File_Index](https://wiki.eclipse.org/DTP_Ganymede_Map_File_Index)

@@ -75,3 +75,5 @@ SQL Parsers
 
 [Parsers Overview](https://www.eclipse.org/datatools/project_sqldevtools/sqltools_doc/SQL%20Query%20Parser%20User%20documentation.htm)
 
+
+(Migrated from [https://wiki.eclipse.org/Specialized_Database_Support](https://wiki.eclipse.org/Specialized_Database_Support)

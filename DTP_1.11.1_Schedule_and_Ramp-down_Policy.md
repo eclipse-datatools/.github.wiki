@@ -19,7 +19,7 @@ This document defines a schedule and set of ramp-down policies for the DTP 1.11.
 Schedule
 --------
 
-DTP is on the Kepler SR1 release train as a +1 project. Those dates are [\[here](http://wiki.eclipse.org/Kepler/Simultaneous_Release_Plan#SR1)\].
+DTP is on the Kepler SR1 release train as a +1 project. Those dates are [\[here](https://wiki.eclipse.org/Kepler/Simultaneous_Release_Plan#SR1)\].
 
 *   1.11.1 RC1 - 8/19/2013
 *   1.11.1 RC2 - 9/2/2013
@@ -63,3 +63,5 @@ Ramp-down Cycles
 
 *   Release
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.11.1_Schedule_and_Ramp-down_Policy](https://wiki.eclipse.org/DTP_1.11.1_Schedule_and_Ramp-down_Policy)

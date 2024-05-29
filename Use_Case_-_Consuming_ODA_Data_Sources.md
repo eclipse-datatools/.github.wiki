@@ -45,3 +45,5 @@ The Eclipse [BIRT](https://www.eclipse.org/birt) project actively consumes the O
 
 BIRT's oda consumer component can be found in its CVS source repository in the org.eclipse.birt.data/org.eclipse.birt.data.engine.odaconsumer package.
 
+
+(Migrated from [https://wiki.eclipse.org/Use_Case_-_Consuming_ODA_Data_Sources](https://wiki.eclipse.org/Use_Case_-_Consuming_ODA_Data_Sources)

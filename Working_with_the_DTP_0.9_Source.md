@@ -78,3 +78,5 @@ The following plug-in comprise the DTP 0.9 code line:
 *   org.eclipse.datatools.sqltools.sqleditor
 *   org.eclipse.datatools.sqltools.sqlscrapbook
 
+
+(Migrated from [https://wiki.eclipse.org/Working_with_the_DTP_0.9_Source](https://wiki.eclipse.org/Working_with_the_DTP_0.9_Source)

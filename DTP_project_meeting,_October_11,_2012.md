@@ -22,3 +22,5 @@ Minutes
 *   We still need to migrate our project web pages that are stored in CVS to Git. There is instructions at [https://wiki.eclipse.org/Git/Migrating_to_Git#Migrating_Your_Project_Website](https://wiki.eclipse.org/Git/Migrating_to_Git#Migrating_Your_Project_Website)
 *   Brian has to do accessibility testing for DTP (an IBM requirement). This might possibly generate some new bugs.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_October_11,_2012](https://wiki.eclipse.org/DTP_project_meeting,_October_11,_2012)

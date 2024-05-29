@@ -167,3 +167,5 @@ Once a data source has been created for your Ecore model, use the New Data Set w
 
 _...to be continued... Feature changes in process--screen shots forthcoming..._
 
+
+(Migrated from [https://wiki.eclipse.org/Ecore_ODA_Driver](https://wiki.eclipse.org/Ecore_ODA_Driver)

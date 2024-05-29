@@ -25,7 +25,7 @@ This document defines a schedule and set of ramp-down policies for DTP 1.9.2. Th
 Schedule
 --------
 
-DTP is on the Indigo SR2 release train as a +1 project. Those dates are [ [here](http://wiki.eclipse.org/Indigo/Simultaneous_Release_Plan) ].
+DTP is on the Indigo SR2 release train as a +1 project. Those dates are [\[here](https://wiki.eclipse.org/Indigo/Simultaneous_Release_Plan)\].
 
 *   1.9.2RC1 - 1/17/12
 *   1.9.2RC2 - 1/31/12
@@ -43,7 +43,7 @@ Things to Keep in Mind
 *   DTP builds will take place at [5am (Shanghai time)](http://www.timeanddate.com/worldclock/fixedtime.html?month=2&day=29&year=2008&hour=5&min=0&sec=0&p1=237).
 *   In general, builds occur Mon - Fri at 5am Shanghai time, which is equivalent to Sun - Thu 2pm PST.
 *   **DTP committers should refrain from updating map files for +/- 30 minutes around the start of the build, to avoid version inconsistencies in the map file set.**
-*   See the Build Transition page for additional details about regular [DTP builds](http://wiki.eclipse.org/DTP_Build_Transition)
+*   See the Build Transition page for additional details about regular [DTP builds](./DTP_Build_Transition)
 
 Integration Builds
 ------------------
@@ -85,3 +85,5 @@ Rampdown Cycles
 
 *   Release
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.9.2_Schedule_and_Rampdown_Policy](https://wiki.eclipse.org/DTP_1.9.2_Schedule_and_Rampdown_Policy)

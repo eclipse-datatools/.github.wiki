@@ -27,3 +27,5 @@ DTP PMC Meeting from 2008, October through December
 *   December 23, 2008 (no meeting)
 *   December 30, 2008 (no meeting)
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_from_2008,_October_through_December](https://wiki.eclipse.org/DTP_PMC_Meeting_from_2008,_October_through_December)

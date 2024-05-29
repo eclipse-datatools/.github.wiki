@@ -47,3 +47,5 @@ Contents
 1\. Export table under schema to EMF(OO definition).  
 2\. Import EMF(OO definition) to Database Model.
 
+
+(Migrated from [https://wiki.eclipse.org/Model_Base_Callisto_Features](https://wiki.eclipse.org/Model_Base_Callisto_Features)

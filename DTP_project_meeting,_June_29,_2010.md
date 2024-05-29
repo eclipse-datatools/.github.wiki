@@ -25,3 +25,5 @@ Minutes
 *   Fitz has delivered two fixes for 1.8.1
 *   Hemant will see if there are any modelbase changes we need to do for 1.8.1
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_June_29,_2010](https://wiki.eclipse.org/DTP_project_meeting,_June_29,_2010)

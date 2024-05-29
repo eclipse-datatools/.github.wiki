@@ -20,3 +20,5 @@ Minutes
 *   We need to update the release information in the portal for each DTP project. M7 is coming up!
 *   There are a bunch of bugs that need attention.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_April_25,_2012](https://wiki.eclipse.org/DTP_project_meeting,_April_25,_2012)

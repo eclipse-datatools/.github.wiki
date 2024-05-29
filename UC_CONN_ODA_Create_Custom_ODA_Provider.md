@@ -61,3 +61,5 @@ Exemplary Clients
 *   [BIRT](https://wiki.eclipse.org/BIRT) JDBC data source -
     *   org.eclipse.birt.report.data.oda.jdbc and org.eclipse.birt.report.data.oda.jdbc.ui plug-ins
 
+
+(Migrated from [https://wiki.eclipse.org/UC_CONN_ODA_Create_Custom_ODA_Provider](https://wiki.eclipse.org/UC_CONN_ODA_Create_Custom_ODA_Provider)

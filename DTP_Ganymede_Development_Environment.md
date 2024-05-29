@@ -42,3 +42,5 @@ Also, you'll want to be sure that the default compiler level is set to a 1.4 VM:
 
 The main point is, however, that DTP Ganymede code **must** be developed using a Eclipse 3.3.x and 1.4.2 VM target platform.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Ganymede_Development_Environment](https://wiki.eclipse.org/DTP_Ganymede_Development_Environment)

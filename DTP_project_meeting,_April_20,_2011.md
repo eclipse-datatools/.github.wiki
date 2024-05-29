@@ -21,3 +21,5 @@ Minutes
 *   No action yet on the JDK issue (see last week's meeting notes). Brian P. to try to find out the platform's JDK level position.
 *   Fitz updated the project information for connectivity and enablement.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_April_20,_2011](https://wiki.eclipse.org/DTP_project_meeting,_April_20,_2011)

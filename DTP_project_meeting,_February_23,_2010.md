@@ -22,3 +22,5 @@ Minutes
 *   Linda: somebody has volunteered to work on bug 113029, "Insert JDBC code in Java files" again. Does this fit in DTP? Linda will respond
 *   Linda: the Incubator committers have disappeared (gone silent). We should revoke their committer rights. There are now some new volunteers. Linda will contact them and see if they are interested in becoming Incubator committers
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_February_23,_2010](https://wiki.eclipse.org/DTP_project_meeting,_February_23,_2010)

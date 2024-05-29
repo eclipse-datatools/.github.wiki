@@ -19,3 +19,5 @@ Topics that require some input The following topics require some feedback from t
 
 • Apache Derby Tutorial • Routine Objects • Running a Routine Object • Executing a SQL File • Terminating Results from SQL Results View
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.0_Final_Draft_User_Guide_README](https://wiki.eclipse.org/DTP_1.0_Final_Draft_User_Guide_README)

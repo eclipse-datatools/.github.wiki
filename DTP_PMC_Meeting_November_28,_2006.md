@@ -48,3 +48,5 @@ Action Items
 *   **PMC:** Continue to work with project leads through RC2 to ensure that bug list is an accurate reflection of DTP status
     *   Update, 12/5: Substantial progress made. On-going checks will continue.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_November_28,_2006](https://wiki.eclipse.org/DTP_PMC_Meeting_November_28,_2006)

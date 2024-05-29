@@ -79,3 +79,5 @@ The following bugs have been opened to track resolution of _Discouraged Access_ 
     *   [201136](https://bugs.eclipse.org/bugs/show_bug.cgi?id=201136): Connectivity
     *   [201139](https://bugs.eclipse.org/bugs/show_bug.cgi?id=201139): SQL Dev Tools
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Ganymede_Resolving_Discouraged_Access_Warnings](https://wiki.eclipse.org/DTP_Ganymede_Resolving_Discouraged_Access_Warnings)

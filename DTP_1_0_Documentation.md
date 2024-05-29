@@ -61,3 +61,5 @@ Welcome Page
 
 [Media:org.eclipse.datatools.intro_1.0.0.200612041.zip](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Org.eclipse.datatools.intro_1.0.0.200612041.zip "Org.eclipse.datatools.intro 1.0.0.200612041.zip")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1_0_Documentation](https://wiki.eclipse.org/DTP_1_0_Documentation)

@@ -21,3 +21,5 @@ Minutes
 *   At today's Eclipse Architecture Council meeting, Brian learned that Eclipse.org is changing how changes from non-committers are handled. Each contributor will need to have a Eclipse Contributor Agreement in place (which they only have to do once.) The author marked on Git commits will need to have an active agreement.
 *   Brian ran into an issue with a patch that required JDK 1.6, but the plugin was marked as using 1.5. It seems like a good time to update our manifests to use 1.6. He will go ahead and update the manifests when he's making other changes to those plugins.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_February_14,_2013](https://wiki.eclipse.org/DTP_project_meeting,_February_14,_2013)

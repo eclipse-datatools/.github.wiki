@@ -159,3 +159,5 @@ Pages for Previous DTP Releases
 
 *   [Assorted Wiki pages from previous DTP releases](./DTP_Wiki_Page_Archive "DTP Wiki Page Archive")
 
+
+(Migrated from [https://wiki.eclipse.org/Data_Tools_Platform_Project](https://wiki.eclipse.org/Data_Tools_Platform_Project)

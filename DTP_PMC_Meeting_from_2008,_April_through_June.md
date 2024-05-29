@@ -18,3 +18,5 @@ DTP PMC Meeting from 2008, April through June
 *   [June 17, 2008](./DTP_PMC_Meeting,_June_17,_2008 "DTP PMC Meeting, June 17, 2008")
 *   [June 24, 2008](./DTP_PMC_Meeting,_June_24,_2008 "DTP PMC Meeting, June 24, 2008")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_from_2008,_April_through_June](https://wiki.eclipse.org/DTP_PMC_Meeting_from_2008,_April_through_June)

@@ -20,3 +20,5 @@ DTP PMC Meeting from 2008, July through September
 *   [September 23, 2008](./DTP_PMC_Meeting,_September_23,_2008 "DTP PMC Meeting, September 23, 2008")
 *   [September 30, 2008](./DTP_PMC_Meeting,_September_30,_2008 "DTP PMC Meeting, September 30, 2008")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_from_2008,_July_through_September](https://wiki.eclipse.org/DTP_PMC_Meeting_from_2008,_July_through_September)

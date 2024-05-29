@@ -23,3 +23,5 @@ Minutes
 *   1.8.1 release date is 9/24.
 *   Shortly after the meeting, Linda said she had set up our meta-data for 1.8.2
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_September_7,_2010](https://wiki.eclipse.org/DTP_project_meeting,_September_7,_2010)

@@ -74,3 +74,5 @@ Currently in Enablement project, support for Sybase ASE is limited to dbdefiniti
 *   Customized content provider for DSE;
 *   Revised ASE database definition model.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Enablement_Ganymede_Project_Plan](https://wiki.eclipse.org/DTP_Enablement_Ganymede_Project_Plan)

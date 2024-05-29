@@ -47,3 +47,5 @@ Action Items
     *   Investigate whether Enablement has scope for the Java Integration Feature
     *   Talk to the doc team about a review and approval cycle for the current proposal
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_May_1,_2007](https://wiki.eclipse.org/DTP_PMC_Meeting_May_1,_2007)

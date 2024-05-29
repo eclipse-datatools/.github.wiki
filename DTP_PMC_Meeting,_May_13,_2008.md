@@ -46,3 +46,5 @@ Action Items
 *   Schedule a "scrubbing" pass of the bug backlog after 1.6 (over the summer) to close bugs that we won't ever fix (minor tweaks, things that have been obsoleted along the way, etc.) to try and reduce the bug count (holdover from last week)
 *   Will send reply to David Williams' e-mail about smoke testing - already doing smoke testing, what other testing do we need?
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting,_May_13,_2008](https://wiki.eclipse.org/DTP_PMC_Meeting,_May_13,_2008)

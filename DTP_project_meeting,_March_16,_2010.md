@@ -27,3 +27,5 @@ Minutes
 *   The Eclipse Architecture Council meeting this month is to be held on Sunday (just before EclipseCon)
 *   The DTP PMC will meet on Monday at EclipseCon rather than Tuesday next week
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_March_16,_2010](https://wiki.eclipse.org/DTP_project_meeting,_March_16,_2010)

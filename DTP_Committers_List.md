@@ -21,3 +21,5 @@ Like all Eclipse projects, DTP is staffed by a team of committers. Below is an a
 | Yang, Da-fan | SQL Results view (org.eclipse.datatools.sqltools.results) |
 | Zhu, Lin | XML Enablement for ODA (org.eclipse.datatools.enablement.oda*) |
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Committers_List](https://wiki.eclipse.org/DTP_Committers_List)

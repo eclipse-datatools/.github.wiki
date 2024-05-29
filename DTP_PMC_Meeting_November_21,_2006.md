@@ -51,3 +51,5 @@ Action Items
 *   **John:** Initiate Eclipse legal review for including LPG 1.1 with DTP.
     *   Update, 12/5: Per 12/4 team meeting, postpone this request until we determine if 1.1 or 1.2 is appropriate for DTP Europa.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_November_21,_2006](https://wiki.eclipse.org/DTP_PMC_Meeting_November_21,_2006)

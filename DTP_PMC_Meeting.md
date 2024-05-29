@@ -46,3 +46,5 @@ Minutes
 
 *   [2006](./DTP_PMC_Meetings_from_2006 "DTP PMC Meetings from 2006")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting](https://wiki.eclipse.org/DTP_PMC_Meeting)

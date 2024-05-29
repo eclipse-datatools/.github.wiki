@@ -95,3 +95,5 @@ Confusing Terminology
 
 Labels and instructions should be specific to the connection type being created (rather than generic), and use commonly accepted terminology whenever possible.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Ganymede_Connection_Wizards_Discussion](https://wiki.eclipse.org/DTP_Ganymede_Connection_Wizards_Discussion)

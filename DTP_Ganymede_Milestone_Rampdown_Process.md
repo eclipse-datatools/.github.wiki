@@ -28,3 +28,5 @@ Process
     *   If the current code line for the involved plug-in(s) is acceptable for use in the milestone, the committer makes the necessary bug fix, the build team moves the milestone tag ahead for the involved plug-in(s), and a new milestone build is produced using this code base.
     *   If the current code base has changes that should not be included in the milestone, the committer(s) responsible for the impacted plug-in(s) takes a copy of those plug-ins from the milestone tag, creates a new folder in their CVS module called "R1.6X" where "X" is the milestone/release candidate number, resolves the bug on the plug-in(s) in that new folder, and the build team produces a new milestone build using that folder for the involved plug-in(s) and the milestone tag for the rest.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Ganymede_Milestone_Rampdown_Process](https://wiki.eclipse.org/DTP_Ganymede_Milestone_Rampdown_Process)

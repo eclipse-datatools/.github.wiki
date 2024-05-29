@@ -131,3 +131,5 @@ SQL Development Tools
 
 A: <TBA>
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_FAQ](https://wiki.eclipse.org/DTP_FAQ)

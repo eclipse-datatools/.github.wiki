@@ -22,3 +22,5 @@ Minutes
 *   Brian P. asked John Arthorne on the Platform team about the Platform's plans for moving to Java 6. He said that or Juno, the help system will require Java 6 to run. Brian will post something in the DTP mailing list about moving to Java 6 to get feed back from the community.
 *   Both BIRT and WTP depend on DTP, and would be affected by DTP moving. Linda is already engaged with the BIRT team. Brian P. will check with David Williams (WTP lead) to see if they have any problem with DTP moving.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_November_30,_2011](https://wiki.eclipse.org/DTP_project_meeting,_November_30,_2011)

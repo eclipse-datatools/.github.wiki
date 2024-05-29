@@ -22,3 +22,5 @@ Minutes
     *   We decided to leave things as they are.
 *   We discussed bugs 264135 and 273549 with Hemant. He will investigate and give us status. Hemant said he will regen the Sybase model
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_July_27,_2010](https://wiki.eclipse.org/DTP_project_meeting,_July_27,_2010)

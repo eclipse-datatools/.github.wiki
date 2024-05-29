@@ -27,3 +27,5 @@ Minutes
 *   There has been discussion in the cross-projects forum regarding formatting settings that are saved with a project. This could be very helpful, particularly for the Modelbase plugins, since they contain a lot of generated code.
 *   Linda is getting back to working on a non-OSGi implementation of DTP. She is currently dealing with an issue where without OSGi, the connectivity code doesn't know how to find its default folder. She is thinking of using an environment variable that will be used when OSGi is not there.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_February_16,_2011](https://wiki.eclipse.org/DTP_project_meeting,_February_16,_2011)

@@ -31,3 +31,5 @@ With [\[BZ 232925](http://bugs.eclipse.org/232925)\], we now have great Ingres s
 
 With help from the community as [\[BZ 250302](http://bugs.eclipse.org/250302)\], we now have additional functionality for SQL Server we didn't have in prior releases. Thanks to everyone who provided patches!
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.7_M5_New_and_Noteworthy](https://wiki.eclipse.org/DTP_1.7_M5_New_and_Noteworthy)

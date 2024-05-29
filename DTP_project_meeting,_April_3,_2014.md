@@ -23,3 +23,5 @@ Minutes
 *   Linda updated the platform dependencies for DTP to Eclipse 4.2.2, EMF 2.8.3, and GEF 3.8.2.
 *   Brian was able to attend the "Java 8 Day" at EclipseCon, so Brian and Linda got together for lunch that day at the show.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_April_3,_2014](https://wiki.eclipse.org/DTP_project_meeting,_April_3,_2014)

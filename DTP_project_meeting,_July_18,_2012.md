@@ -24,3 +24,5 @@ Minutes
 *   We need to update our "New and Noteworthy" page for DTP 1.10 to say something. It's currently an empty link. Need to say that there were only bug fixes in 1.10.
 *   Brian ran through the translation test cases (for SQL Dev tools) on Eclipse 4.2 and ran into some NPEs. He will investigate.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_July_18,_2012](https://wiki.eclipse.org/DTP_project_meeting,_July_18,_2012)

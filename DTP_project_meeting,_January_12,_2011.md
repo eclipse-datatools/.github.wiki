@@ -22,3 +22,5 @@ Minutes
 *   Brian P. still has some patches to put in for 1.8.2.
 *   Charles Eutsler (TeraData) has agreed to be a committer for the SQL Dev Tools project! Brian P. will start the committer nomination process.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_January_12,_2011](https://wiki.eclipse.org/DTP_project_meeting,_January_12,_2011)

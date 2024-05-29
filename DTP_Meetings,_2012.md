@@ -34,3 +34,5 @@ Most recent meetings are listed first.
 *   [January 18](./DTP_project_meeting,_January_18,_2012 "DTP project meeting, January 18, 2012")
 *   [January 4](./DTP_project_meeting,_January_4,_2012 "DTP project meeting, January 4, 2012")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Meetings,_2012](https://wiki.eclipse.org/DTP_Meetings,_2012)

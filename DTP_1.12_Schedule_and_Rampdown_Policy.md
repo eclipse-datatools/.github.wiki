@@ -23,7 +23,7 @@ This document defines a schedule and set of ramp-down policies for DTP 1.12 (Lun
 Schedule
 --------
 
-DTP is on the Luna release train as a +1 project. Those dates are [\[here](http://wiki.eclipse.org/Luna/Simultaneous_Release_Plan#Schedule)\].
+DTP is on the Luna release train as a +1 project. Those dates are [\[here](https://wiki.eclipse.org/Luna/Simultaneous_Release_Plan#Schedule)\].
 
 *   1.12 M1 - August 19, 2013 (publicly available 8/23/13)
 *   1.12 M2 - September 30, 2013 (publicly available 10/4/13)
@@ -76,3 +76,5 @@ Ramp-down Cycles
 
 *   Release
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.12_Schedule_and_Rampdown_Policy](https://wiki.eclipse.org/DTP_1.12_Schedule_and_Rampdown_Policy)

@@ -46,3 +46,5 @@ A weekly meeting for DTP project leads plus anyone else who is interested in DTP
 
 *   [**2006**](./DTP_PMC_and_Project_Lead_Meeting_Minutes__2006 "DTP PMC and Project Lead Meeting Minutes: 2006")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Project_Lead_Meeting](https://wiki.eclipse.org/DTP_Project_Lead_Meeting)

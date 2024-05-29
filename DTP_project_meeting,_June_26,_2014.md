@@ -25,3 +25,5 @@ Minutes
 *   BIG NEWS: Linda is no longer with Actuate Corp., and is resigning from her DTP PMC and project lead positions. Thank you Linda for all your hard work over the years for DTP, often "above and beyond"! You've been involved with DTP since the beginning, and it's sad that you will be leaving. Let's hope you can find a way to continue to participate.
 *   Given the above, there isn't much point in having regular PMC/Project meetings any more. (It would be a meeting of one.) So this will be the last DTP project meeting entry, at least for a while.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_June_26,_2014](https://wiki.eclipse.org/DTP_project_meeting,_June_26,_2014)

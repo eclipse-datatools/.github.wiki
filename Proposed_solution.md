@@ -25,3 +25,5 @@ The connection factory will be modified as follows: a) A DatabaseDefinition base
 
 Specifying the vendor and version, even when database recognizers are available is a way to specify the default DatabaseDefinition for when a version is unrecognized such as when a new version of the database is released but the database recognizers have not been updated to recognize it yet. Once database recognizers are available for a specific vendor, then the versions can be removed from the driver definition UI for that specific vendor.
 
+
+(Migrated from [https://wiki.eclipse.org/Proposed_solution](https://wiki.eclipse.org/Proposed_solution)

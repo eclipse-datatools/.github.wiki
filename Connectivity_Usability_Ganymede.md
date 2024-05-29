@@ -127,3 +127,5 @@ The major difference between this version and previous versions is that we've go
 
 ![Newdriverprefs.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Newdriverprefs.JPG)
 
+
+(Migrated from [https://wiki.eclipse.org/Connectivity_Usability_Ganymede](https://wiki.eclipse.org/Connectivity_Usability_Ganymede)

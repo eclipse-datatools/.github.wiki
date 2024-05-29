@@ -49,3 +49,5 @@ Action Items
 
 *   **(John):** Annonce bug closure effort during next week's PMC/Project lead meeting
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_June_26,_2007](https://wiki.eclipse.org/DTP_PMC_Meeting_June_26,_2007)

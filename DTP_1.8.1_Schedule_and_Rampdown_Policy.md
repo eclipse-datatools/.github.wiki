@@ -35,7 +35,7 @@ Schedule
 *   1.8.1RC3 - 9/7/10
 *   1.8.1RC4 - 9/14/10
 *   1.8.1 Release - 9/24/10 (last Friday of September)
-    *   Helios SR1 release train as a +1 project. Those dates are [ [here](http://wiki.eclipse.org/Helios/Simultaneous_Release_Plan) ].
+    *   Helios SR1 release train as a +1 project. Those dates are [\[here](https://wiki.eclipse.org/Helios/Simultaneous_Release_Plan)\].
 
 Things to Keep in Mind
 ----------------------
@@ -49,7 +49,7 @@ Things to Keep in Mind
 *   DTP builds will take place at [5am (Shanghai time)](http://www.timeanddate.com/worldclock/fixedtime.html?month=2&day=29&year=2008&hour=5&min=0&sec=0&p1=237).
 *   In general, builds occur Mon - Fri at 2pm Shanghai time, which is equivalent to Sun - Thu 2pm PST.
 *   **DTP committers should refrain from updating map files for +/- 30 minutes around the start of the build, to avoid version inconsistencies in the map file set.**
-*   See the Build Transition page for additional details about regular [DTP builds](http://wiki.eclipse.org/DTP_Build_Transition)
+*   See the Build Transition page for additional details about regular [DTP builds](./DTP_Build_Transition)
 
 Integration Builds
 ------------------
@@ -92,3 +92,5 @@ Rampdown Cycles
 
 *   1.8.1 Release - 9/24/10
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.8.1_Schedule_and_Rampdown_Policy](https://wiki.eclipse.org/DTP_1.8.1_Schedule_and_Rampdown_Policy)

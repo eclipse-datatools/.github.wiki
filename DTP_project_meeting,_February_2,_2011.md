@@ -24,3 +24,5 @@ Minutes
 *   Still need to set milestone dates for SQL Dev Tools bugs
 *   There's been some questions in the DTP newsgroup, particularly on connectivity. Fitz has responded.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_February_2,_2011](https://wiki.eclipse.org/DTP_project_meeting,_February_2,_2011)

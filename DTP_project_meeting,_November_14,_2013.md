@@ -22,3 +22,5 @@ Minutes
 *   Linda and Brian continued scrubbing the DTP defect list, ending with bug 191304.
 *   The next meeting would fall on Thanksgiving Day (US), so we will skip that meeting and meet again on December 12.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_November_14,_2013](https://wiki.eclipse.org/DTP_project_meeting,_November_14,_2013)

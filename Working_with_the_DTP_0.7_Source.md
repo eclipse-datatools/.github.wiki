@@ -96,3 +96,5 @@ DTP 0.7 was developed for use on Eclipse 3.1 and 3.2. To reuse the main code lin
 
 The latter two were snapshots taken from the Eclipse 3.2M5 stream, and the first contains code ports from the same stream. We do not recommend that you keep these in your development environment -- just install binary in your plugins folder.
 
+
+(Migrated from [https://wiki.eclipse.org/Working_with_the_DTP_0.7_Source](https://wiki.eclipse.org/Working_with_the_DTP_0.7_Source)

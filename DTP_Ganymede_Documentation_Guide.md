@@ -22,3 +22,5 @@ DTP Ganymede Project Documents
 *   [Milestone Rampdown Policy](./DTP_Ganymede_Milestone_Rampdown_Process "DTP Ganymede Milestone Rampdown Process"): Describes how we handle the gap between DTP milestone and Ganymede milestone completion.
 *   [Resolving Discouraged Access Warnings](./DTP_Ganymede_Resolving_Discouraged_Access_Warnings "DTP Ganymede Resolving Discouraged Access Warnings"): A priority for DTP Ganymede is to resolve as many _Discouraged Access_ warnings as possible. This document discusses the details.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Ganymede_Documentation_Guide](https://wiki.eclipse.org/DTP_Ganymede_Documentation_Guide)

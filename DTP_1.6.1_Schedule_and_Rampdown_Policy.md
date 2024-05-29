@@ -37,7 +37,7 @@ Schedule
 *   1.6.1RC2 - September 9, 2008
 *   1.6.1RC3 - September 16, 2008
 *   1.6.1 Release - September 24, 2008
-    *   Ganymede SR1 release train as a +1 project. Those dates are [\[here](http://wiki.eclipse.org/Ganymede#Coordinated_Service_Releases_.28Proposed.29)\].
+    *   Ganymede SR1 release train as a +1 project. Those dates are [\[here](https://wiki.eclipse.org/Ganymede#Coordinated_Service_Releases_.28Proposed.29)\].
 
 ![1.6.1 calendar 20080820.jpg](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/1.6.1_calendar_20080820.jpg)
 
@@ -90,3 +90,5 @@ Rampdown Cycles
     *   Though we would like to have our final RC3 candidate build ready by September 15, we can perform builds as late as September 21st to be ready for EPP packaging on September 22nd. We would prefer to have a RC3 candidate done by September 18th at the latest, but can build (if a critical, showstopper bug appears) as late as September 21st.
 *   1.6.1 Release - September 24, 2008
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.6.1_Schedule_and_Rampdown_Policy](https://wiki.eclipse.org/DTP_1.6.1_Schedule_and_Rampdown_Policy)

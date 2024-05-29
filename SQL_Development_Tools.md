@@ -33,3 +33,5 @@ DTP SQL Development Tools Project Wiki
 
 *   [Results View Control](./Results_View_Control "Results View Control")
 
+
+(Migrated from [https://wiki.eclipse.org/SQL_Development_Tools](https://wiki.eclipse.org/SQL_Development_Tools)

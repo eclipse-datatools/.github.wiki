@@ -21,3 +21,5 @@ Minutes
 *   Brian responded to a request from new committer Charles Eutsler on check-in process information
 *   We discussed moving to Java 6 some more. We remembered that moving to Java 6 probably means implementing some new JDBC interface methods. For now we will keep the current plan of moving in Juno M5.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_November_16,_2011](https://wiki.eclipse.org/DTP_project_meeting,_November_16,_2011)

@@ -39,3 +39,5 @@ Prior to 2010, there were separate PMC and Project Lead meetings, plus other mee
 *   [DTP Requirements Council](./DTP_Requirements_Council "DTP Requirements Council")
 *   [DTP Connectivity Project Committers' Meeting](./DTP_Connectivity_Project_Committers_Meeting "DTP Connectivity Project Committers Meeting")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Meetings](https://wiki.eclipse.org/DTP_Meetings)

@@ -97,3 +97,5 @@ Conclusion
 
 While this guide only scratches the surface of DTP frameworks and tools, we believe that it will give you enough familarity with DTP to continue exploring it on your own. Please feel free to engage the DTP team with bug reports, feature requests, and general comments, since the strength of DTP depends on involvement from the community to a large extent.
 
+
+(Migrated from [https://wiki.eclipse.org/Getting_Started_with_DTP](https://wiki.eclipse.org/Getting_Started_with_DTP)

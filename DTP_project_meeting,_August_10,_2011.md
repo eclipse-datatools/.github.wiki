@@ -26,3 +26,5 @@ Minutes
 *   Chris Aniszczyk has requested that we update our DTP metadata to point to our new Git repos. We asked him whether we need to list both CVS and Git repos', or only Git, and he responded that we only need to list the Git ones.
 *   Actuate might make some changes in the 1.8.2 branch and build it from CVS. At some point in the future, we will remove the content from the HEAD branch to remove any confusion about what is the active development stream.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_August_10,_2011](https://wiki.eclipse.org/DTP_project_meeting,_August_10,_2011)

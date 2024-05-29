@@ -21,3 +21,5 @@ Minutes
 *   The committer election for Charles Eutsler was successful (4+ out of 4 eligible voters). We have completed the process on our side, now it's up to Charles and the EMO to finish off the paperwork.
 *   We need to create a project plan for the Indigo release by the end of January (from a posting to the cross-project mailing list by Wayne Beaton).
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_January_19,_2011](https://wiki.eclipse.org/DTP_project_meeting,_January_19,_2011)

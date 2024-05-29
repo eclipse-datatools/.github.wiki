@@ -44,3 +44,5 @@ How do I connect to... a SQLite database?
 
 18) In the Data Source Explorer, right-click on the new profile and select Connect. You should see content appear in the tree beneath the profile. Browse through your database to view available tables and their columns.
 
+
+(Migrated from [https://wiki.eclipse.org/Connecting_to_SQLite](https://wiki.eclipse.org/Connecting_to_SQLite)

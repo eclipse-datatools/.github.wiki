@@ -25,3 +25,5 @@ Minutes
 *   Linda noticed that SQL Server enablement is looking for a SQL Server JDBC driver that we don't include with DTP. Fitz said that code was contributed by the CodeHoop guys. Fitz suggested posting to the Enablement or Connectivity mailing list to ask about this.
 *   Not too much activity on the newsgroup this week.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_March_30,_2011](https://wiki.eclipse.org/DTP_project_meeting,_March_30,_2011)

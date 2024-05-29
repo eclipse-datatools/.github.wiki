@@ -21,3 +21,5 @@ Minutes
 *   The IP Log for DTP 1.10 is due now.
 *   We still need to update the project meta-data for the DTP 1.10 release.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_May_23,_2012](https://wiki.eclipse.org/DTP_project_meeting,_May_23,_2012)

@@ -323,3 +323,5 @@ Either a SOAP response schema, or a SOAP response message, or both, must be prov
 
 The subsequent dialogs duplicate the XML to relational mapping dialogs of the DTP-XML ODA data source.
 
+
+(Migrated from [https://wiki.eclipse.org/BPS50](https://wiki.eclipse.org/BPS50)

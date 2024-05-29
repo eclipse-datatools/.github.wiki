@@ -23,3 +23,5 @@ Minutes
 *   We should go through the bug list and get rid of those that we have no plan to fix or are now invalid. Brian will schedule some time with Linda to go through the bug list together.
 *   We will set the SR1 schedule at the next DTP meeting.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_June_20,_2013](https://wiki.eclipse.org/DTP_project_meeting,_June_20,_2013)

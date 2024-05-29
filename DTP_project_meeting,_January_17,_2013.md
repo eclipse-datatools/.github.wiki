@@ -25,3 +25,5 @@ Minutes
 *   Eclipse.org has noticed that Fitz is no longer an active committer. We will contact him to see whether he wants to stay on as a committer.
 *   Linda will add project info our project page for the Kepler release.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_January_17,_2013](https://wiki.eclipse.org/DTP_project_meeting,_January_17,_2013)

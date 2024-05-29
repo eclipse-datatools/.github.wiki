@@ -21,3 +21,5 @@ What this allows us to do is avoid hardcoding the profile provider ID as part of
 *   [Galileo (1.7) M6 New and Noteworthy](./DTP_1.7_M6_New_and_Noteworthy "DTP 1.7 M6 New and Noteworthy")
 *   [Galileo (1.7) M7 New and Noteworthy](./DTP_1.7_M7_New_and_Noteworthy "DTP 1.7 M7 New and Noteworthy")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.7_RC1_New_and_Noteworthy](https://wiki.eclipse.org/DTP_1.7_RC1_New_and_Noteworthy)

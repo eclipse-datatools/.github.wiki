@@ -20,3 +20,5 @@ Minutes
 *   With the help of Actuate's build team, Brian has been trying to reproduce the DTP build locally so that he can create a build based on DTP 1.8.2 with selected fixes. That work is still on-going.
 *   Linda will make sure she has the right permissions in the new version of the portal, which will go live after the Juno release.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_April_11,_2012](https://wiki.eclipse.org/DTP_project_meeting,_April_11,_2012)

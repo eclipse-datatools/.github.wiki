@@ -52,3 +52,5 @@ DTP 0.7 and 0.9 Pages
 *   [How to Build DTP 0.7](./How_to_Build_DTP_0.7 "How to Build DTP 0.7")
 *   [DTP 0.9 Plug-ins Details](./DTP_0.9_Plug-ins_Details "DTP 0.9 Plug-ins Details")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Wiki_Page_Archive](https://wiki.eclipse.org/DTP_Wiki_Page_Archive)

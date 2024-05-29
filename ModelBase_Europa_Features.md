@@ -38,3 +38,5 @@ Improve White paper for specialized model and extension.
 
 Update deprecated API access between database/catalog/schema **M6**
 
+
+(Migrated from [https://wiki.eclipse.org/ModelBase_Europa_Features](https://wiki.eclipse.org/ModelBase_Europa_Features)

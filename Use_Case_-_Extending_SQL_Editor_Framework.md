@@ -34,3 +34,5 @@ Exemplary Clients
 
 DTP 1.0 contains 2 sample extension to the dbConfigurations extension point, including the generic db implementation and derby implementation. The generic db implementation would be used by the framework when no other specific implementations can be found.
 
+
+(Migrated from [https://wiki.eclipse.org/Use_Case_-_Extending_SQL_Editor_Framework](https://wiki.eclipse.org/Use_Case_-_Extending_SQL_Editor_Framework)

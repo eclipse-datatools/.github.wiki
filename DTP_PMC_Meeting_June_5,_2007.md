@@ -70,3 +70,5 @@ Action Items
 *   **(John):** Ask Bjorn if we can use dtp-pmc for next Actuate committer until portal Enablement list is sorted out
     *   Update, 6/5: Email sent.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_June_5,_2007](https://wiki.eclipse.org/DTP_PMC_Meeting_June_5,_2007)

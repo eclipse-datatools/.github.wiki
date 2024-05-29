@@ -52,3 +52,5 @@ Exemplary Clients
 
 See the sample driver bridge implementation attached in [Bugzilla 135246](https://bugs.eclipse.org/bugs/show_bug.cgi?id=135246#c4). It extends the BIRT oda.jdbc runtime driver to use an externally supplied JDBC connection.
 
+
+(Migrated from [https://wiki.eclipse.org/Use_Case_-_Extending_an_ODA_Runtime_Driver](https://wiki.eclipse.org/Use_Case_-_Extending_an_ODA_Runtime_Driver)

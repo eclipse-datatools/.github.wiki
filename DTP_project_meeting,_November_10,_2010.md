@@ -26,3 +26,5 @@ Minutes
 *   There is an item in the cross-topics forum about org.eclipse.core.resources moving to Java 1.5. We don't think this should affect us, since we already build with 1.5.
 *   Someone is complaining in bug 284104 about MS SQL Server enablement not working. We don't have any expertise in that area, so it's hard to fix or respond.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_November_10,_2010](https://wiki.eclipse.org/DTP_project_meeting,_November_10,_2010)

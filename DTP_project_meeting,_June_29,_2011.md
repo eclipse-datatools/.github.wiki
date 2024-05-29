@@ -21,3 +21,5 @@ Minutes
 *   The Build team has already branched out DTP 1.9. They are not currently building 1.9.1; they are planning to wait until after the migration to Git.
 *   Linda has created the target milestone for DTP 1.9.1 in Bugzilla. We still need to set up the milestone schedule for 1.9.1 in the wiki and the project info.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_June_29,_2011](https://wiki.eclipse.org/DTP_project_meeting,_June_29,_2011)

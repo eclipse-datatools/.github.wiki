@@ -24,3 +24,5 @@ Minutes
     *   Actuate might need to do this (that is, update and build an existing release level)
     *   Our current thinking is that we will go with the first suggestion
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_July_27,_2011](https://wiki.eclipse.org/DTP_project_meeting,_July_27,_2011)

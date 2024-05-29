@@ -175,3 +175,5 @@ To browse the content of a remote Git repo, use a web browser with the remote re
 *   [https://github.com/YongJiang/DTP_connectivity](https://github.com/YongJiang/DTP_connectivity)
 *   [https://github.com/YongJiang/DTP\_enablement\_oda](https://github.com/YongJiang/DTP_enablement_oda)
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Source_Code_Repository](https://wiki.eclipse.org/DTP_Source_Code_Repository)

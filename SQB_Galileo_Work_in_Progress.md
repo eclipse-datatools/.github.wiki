@@ -33,3 +33,5 @@ This document provides the status for SQL Query Builder items planned for the DT
 |   223133[\[19\]](http://bugs.eclipse.org/223133)   | select * confusing | Done |
 |   250470[\[20\]](http://bugs.eclipse.org/250470)   | SQB does not recognize when statement type has changed | Done |
 
+
+(Migrated from [https://wiki.eclipse.org/SQB_Galileo_Work_in_Progress](https://wiki.eclipse.org/SQB_Galileo_Work_in_Progress)

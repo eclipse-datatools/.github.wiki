@@ -84,3 +84,5 @@ Tabled for Later Discussion
     *   Perhaps in the future come up with a Component architecture document that shows DTP dependencies to consumers
     *   Things to consider for next major release (June 2009) - JDK 1.4 end of life, move to JDK 1.5 in next release? Depends on platform support. Something to discuss going forward
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting,_July_29,_2008](https://wiki.eclipse.org/DTP_PMC_Meeting,_July_29,_2008)

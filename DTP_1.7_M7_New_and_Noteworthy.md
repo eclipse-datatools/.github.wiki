@@ -66,3 +66,5 @@ In prior releases, the order of columns in the SQL Results View has been static.
 *   [Galileo (1.7) M5 New and Noteworthy](./DTP_1.7_M5_New_and_Noteworthy "DTP 1.7 M5 New and Noteworthy")
 *   [Galileo (1.7) M6 New and Noteworthy](./DTP_1.7_M6_New_and_Noteworthy "DTP 1.7 M6 New and Noteworthy")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.7_M7_New_and_Noteworthy](https://wiki.eclipse.org/DTP_1.7_M7_New_and_Noteworthy)

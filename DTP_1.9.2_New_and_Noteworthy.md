@@ -12,3 +12,5 @@ A new extension point (_org.eclipse.datatools.connectivity.cipherProvider_) is n
 
 See the Extension Point reference in the Help content under "Data Tools Platform Plug-in Developer Guide" (or the source _schema/cipherProvider.exsd_ in org.eclipse.datatools.connectivity project) for the schema definition and documentation of the new extension point.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.9.2_New_and_Noteworthy](https://wiki.eclipse.org/DTP_1.9.2_New_and_Noteworthy)

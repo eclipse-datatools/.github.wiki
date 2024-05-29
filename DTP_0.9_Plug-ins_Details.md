@@ -54,3 +54,5 @@ As of the **DTP 0.9 5/2** build:
 
 † The _org.eclipse.datatools.connectivity.oda*_ plug-ins are version 3.X for BIRT compatibility.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_0.9_Plug-ins_Details](https://wiki.eclipse.org/DTP_0.9_Plug-ins_Details)

@@ -57,3 +57,5 @@ Support Levels
 | Sybase ASE | 12.x | Sybase JDBC Driver | **A** | hhsi | Delivered in Ganymede (1.6) |
 | Sybase ASE | 15.x | Sybase JDBC Driver | **A** | hhsi | Delivered in Ganymede (1.6) |
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Supported_Databases](https://wiki.eclipse.org/DTP_Supported_Databases)

@@ -23,3 +23,5 @@ Minutes
 *   We will be branching off 1.11.2 soon, with new development continuing in the HEAD stream. At that point, it would be good to merge current HEAD changes into the existing 1.12 branch. Rather than abandoning the current 1.12 branch, Brian thought it might be good to use that branch for a set of projected contributions from IBM, until they are building properly and tested, at which point they could be merged into the HEAD stream.
 *   The Eclipse Planning Council is encouraging projects to put a Git source link into their manifest files. It is optional at this point, so we decided to not do this right now.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_February_6,_2014](https://wiki.eclipse.org/DTP_project_meeting,_February_6,_2014)

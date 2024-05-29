@@ -34,3 +34,5 @@ Action Items
 *   **John:** Create the "Ganymede" version in BZ and notify dtp-dev about it
     *   Update, 3/27: Complete
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_March_20,_2007](https://wiki.eclipse.org/DTP_PMC_Meeting_March_20,_2007)

@@ -49,3 +49,5 @@ Tabled for Later Discussion
 
 *   Fitz unavailable for meeting 11/18 and may take 11/25 as vacation
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting,_October_28,_2008](https://wiki.eclipse.org/DTP_PMC_Meeting,_October_28,_2008)

@@ -21,3 +21,5 @@ Minutes
 *   The build team is building DTP 1.10.2.
 *   No DTP meeting on Nov. 22, due to the Thanksgiving holiday. Next meeting will be on Dec. 6
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_November_8,_2012](https://wiki.eclipse.org/DTP_project_meeting,_November_8,_2012)

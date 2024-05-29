@@ -92,3 +92,5 @@ Roman Rokytskyy (Firebird Project)
 
 I like the idea of _Omit current schema from generated SQL_ too, but please also respect the value of the supportsSchema() call from the database definition. In other words for those databases that do not support schemas (I speak about Firebird in the first place) the setting should be not available at all (disabled and in unchecked state).
 
+
+(Migrated from [https://wiki.eclipse.org/SQL_Query_Builder_-_Omit_Current_Schema](https://wiki.eclipse.org/SQL_Query_Builder_-_Omit_Current_Schema)

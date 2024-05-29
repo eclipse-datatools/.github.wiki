@@ -28,3 +28,5 @@ Minutes
 *   Brian has marked the DTP 1.9.2 projects in the portal as completed. Note: the 1.10 projects do not exist yet
 *   There are some DTP newsgroup appends that Fitz could help with
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_April_4,_2012](https://wiki.eclipse.org/DTP_project_meeting,_April_4,_2012)

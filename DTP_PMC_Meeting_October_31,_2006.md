@@ -37,3 +37,5 @@ Action Items
 *   PMC: Consider API policy statement alternatives for next week
 *   PMC: Contact potentially interested parties about Requirements Council meetings
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_October_31,_2006](https://wiki.eclipse.org/DTP_PMC_Meeting_October_31,_2006)

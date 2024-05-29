@@ -23,3 +23,5 @@ Building the Compatibility Layer
 
 *   Retrieve the compatibility plug-in built from the _download_ folder
 
+
+(Migrated from [https://wiki.eclipse.org/How_to_Build_DTP_0.7_Compatibility](https://wiki.eclipse.org/How_to_Build_DTP_0.7_Compatibility)

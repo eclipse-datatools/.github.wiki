@@ -33,3 +33,5 @@ Exemplary Clients
 
 DTP 1.0 contains a number of sample Driver Definitions, including those for Apache Derby, generic JDBC, and a number of other databases through the DTP Enablement project. Often, all that is required for defining a Driver Definition is declaration using the above extension point. The Java API classes are used by tools leveraging existing Driver Definitions. For example, the Connection Profile tools in DTP use Driver Definitions in their creation wizards.
 
+
+(Migrated from [https://wiki.eclipse.org/UC_CONN_Define_Driver_Definition](https://wiki.eclipse.org/UC_CONN_Define_Driver_Definition)

@@ -66,3 +66,5 @@ Highlight all the column checkboxes in the tables in the SQB graphical tables vi
 
 Now allow the user to change the statement type dynamically by typing in a new statement type in the SQB Source viewer.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.7_M6_New_and_Noteworthy](https://wiki.eclipse.org/DTP_1.7_M6_New_and_Noteworthy)

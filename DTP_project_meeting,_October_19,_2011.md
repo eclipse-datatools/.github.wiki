@@ -22,3 +22,5 @@ Minutes
 *   Linda has finished her security extension point enhancement
 *   We will ask Pierre Quiennec if he wants to become a committer for Enablement (Postgres) due to the quality of his patches.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_October_19,_2011](https://wiki.eclipse.org/DTP_project_meeting,_October_19,_2011)

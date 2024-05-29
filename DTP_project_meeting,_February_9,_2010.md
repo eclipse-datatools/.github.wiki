@@ -36,3 +36,5 @@ Minutes
     *   We might want to update our LPG, since the new version has appeared in Orbit.
 *   Linda mentioned that we need to update the 1.8 plan in the wiki regarding the new stuff we're adding. Should also put something in dtp-dev.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_February_9,_2010](https://wiki.eclipse.org/DTP_project_meeting,_February_9,_2010)

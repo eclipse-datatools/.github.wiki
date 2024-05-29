@@ -306,3 +306,5 @@ The API has been updated to implement the suggestions above. This wiki page has 
 *   use of _ResultsHistoryFilter_ in the example dialog
 *   images of the example editor and dialog have been added
 
+
+(Migrated from [https://wiki.eclipse.org/SQL_Query_Builder_Component_API](https://wiki.eclipse.org/SQL_Query_Builder_Component_API)

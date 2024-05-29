@@ -24,3 +24,5 @@ Minutes
 *   The conference call number we are using is going away. Brian P. will send out a new one to use starting next year.
 *   Hemant is investigating how to support the max length specifier for varchar, varbinary for M'soft SQL Server
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_December_8,_2010](https://wiki.eclipse.org/DTP_project_meeting,_December_8,_2010)

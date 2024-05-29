@@ -40,3 +40,5 @@ Minutes
 
 *   [2006](./DTP_Connectivity_Project_Committers_Meeting_Minutes__2006 "DTP Connectivity Project Committers Meeting Minutes: 2006")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting](https://wiki.eclipse.org/DTP_Connectivity_Project_Committers_Meeting)

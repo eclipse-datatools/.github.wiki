@@ -24,7 +24,7 @@ This document defines a schedule and set of ramp-down policies for DTP 1.10 (Jun
 Schedule
 --------
 
-DTP is on the Juno release train as a +1 project. These dates are based on the [Juno Simultaneous Release Plan](http://wiki.eclipse.org/Juno/Simultaneous_Release_Plan)
+DTP is on the Juno release train as a +1 project. These dates are based on the [Juno Simultaneous Release Plan](https://wiki.eclipse.org/Juno/Simultaneous_Release_Plan)
 
 *   1.10M1 - August 15, 2011 (publicly available 8/19/11)
 *   1.10M2 - September 26, 2011 (publicly available 10/30/11)
@@ -48,7 +48,7 @@ DTP is on the Juno release train as a +1 project. These dates are based on the [
 *   DTP builds will take place at [5am (Shanghai time)](http://www.timeanddate.com/worldclock/fixedtime.html?month=2&day=29&year=2008&hour=5&min=0&sec=0&p1=237).
 *   In general, builds occur Mon - Fri at 2pm Shanghai time, which is equivalent to Sun - Thu 2pm PST.
 *   **DTP committers should refrain from updating map files for +/- 30 minutes around the start of the build, to avoid version inconsistencies in the map file set.**
-*   See the Build Transition page for additional details about regular [DTP builds](http://wiki.eclipse.org/DTP_Build_Transition)
+*   See the Build Transition page for additional details about regular [DTP builds](https://wiki.eclipse.org/DTP_Build_Transition)
 
 Integration Builds
 ------------------
@@ -60,3 +60,5 @@ Testing & Fix Pass
 
 A period of intensive testing, including bug fixes based on the approval policies described below. Nightly builds will be produced during this period as necessary to make bug fixes available to the DTP community.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.10_Schedule_and_Rampdown_Policy](https://wiki.eclipse.org/DTP_1.10_Schedule_and_Rampdown_Policy)

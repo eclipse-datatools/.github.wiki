@@ -46,3 +46,5 @@ As mentioned in the last section, really capabilities boil down to the org.eclip
   
 More fine-grained disabling of particular plug-ins can be done, but this takes care of the high level "switch" to turn off DTP functionality in the workbench via Capabilities.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Capabilities_Location](https://wiki.eclipse.org/DTP_Capabilities_Location)

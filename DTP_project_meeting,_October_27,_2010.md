@@ -26,3 +26,5 @@ Minutes
 *   EclipseCon 2011 is open for talk submissions. Discounts look good this year. So far, Fitz is planning to do a short talk for some JBoss work. Submission deadline is Nov. 30.
 *   Hemant has a question regarding the Sybase vendor docs. Looks like they need to be updated, but Sybase is not around any more.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_October_27,_2010](https://wiki.eclipse.org/DTP_project_meeting,_October_27,_2010)

@@ -21,3 +21,5 @@ Minutes
 *   The IP Log is due today. Will need to submit it. (Can probably reuse the previous one, since there have hardly been any changes since the last release.)
 *   Linda has been investigating Git. She has been reading the User's Guide, now she wants to try it out. Based on her understanding, she is leaning toward having separate repositories for our DTP sub-projects. We rarely make changes in multiple sub-projects at the same time.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_May_18,_2011](https://wiki.eclipse.org/DTP_project_meeting,_May_18,_2011)

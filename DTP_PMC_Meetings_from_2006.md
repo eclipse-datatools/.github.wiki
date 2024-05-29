@@ -13,3 +13,5 @@ DTP PMC Meetings from 2006
 *   [December 5, 2006](./DTP_PMC_Meeting_December_5,_2006 "DTP PMC Meeting December 5, 2006")
 *   [December 11, 2006](./DTP_PMC_Meeting_December_11,_2006 "DTP PMC Meeting December 11, 2006")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meetings_from_2006](https://wiki.eclipse.org/DTP_PMC_Meetings_from_2006)

@@ -107,3 +107,5 @@ Rampdown Cycles
 
 Additional RC builds will be scheduled as necessary.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Ganymede_Rampdown_Policy](https://wiki.eclipse.org/DTP_Ganymede_Rampdown_Policy)

@@ -79,3 +79,5 @@ Work Items
 
 *   Individual BZ entries
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_SQL_Dev_Tools_Galileo_Plan](https://wiki.eclipse.org/DTP_SQL_Dev_Tools_Galileo_Plan)

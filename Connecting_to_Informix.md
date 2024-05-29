@@ -46,3 +46,5 @@ java.sql.SQLException: User (com.informix.asf.IfxASFRemoteException:
 infor...@host.domain)'s password is not correct for the database
 server.
 
+
+(Migrated from [https://wiki.eclipse.org/Connecting_to_Informix](https://wiki.eclipse.org/Connecting_to_Informix)

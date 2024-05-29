@@ -42,7 +42,7 @@ Schedule
 *   1.7.1RC3 - 9/8/09
 *   1.7.1RC4 - 9/15/09
 *   1.7.1 Release - 9/25/09 (last Friday of September)
-    *   Galileo SR1 release train as a +1 project. Those dates are [\[here](http://wiki.eclipse.org/Galileo#Coordinated_Service_Releases)\].
+    *   Galileo SR1 release train as a +1 project. Those dates are [\[here](https://wiki.eclipse.org/Galileo#Coordinated_Service_Releases)\].
 
 Things to Keep in Mind
 ----------------------
@@ -99,3 +99,5 @@ Rampdown Cycles
 
 *   1.7.1 Release - 9/25/09
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.7.1_Schedule_and_Rampdown_Policy](https://wiki.eclipse.org/DTP_1.7.1_Schedule_and_Rampdown_Policy)

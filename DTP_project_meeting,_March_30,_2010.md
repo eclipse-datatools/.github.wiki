@@ -30,3 +30,5 @@ Minutes
 *   There seems to be some kind of problem with the Connectivity template feature
 *   Brian P. needs to complete the Accessibility Checklist documents by this week Friday
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_March_30,_2010](https://wiki.eclipse.org/DTP_project_meeting,_March_30,_2010)

@@ -21,3 +21,5 @@ Minutes
 *   There are some plugin version updates to do, based on the automated checking tool from the build team.
 *   There are numerous newsgroup postings that need to be responded to. Linda will deal with the BIRT/ODA related ones. Brian will tackle some of the others.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_October_25,_2012](https://wiki.eclipse.org/DTP_project_meeting,_October_25,_2012)

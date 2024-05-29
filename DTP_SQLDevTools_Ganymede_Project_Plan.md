@@ -119,3 +119,5 @@ Target for **M6**; P3; Est: 2 days
 
 Target for **M6**; P3; Est: 2 days
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_SQLDevTools_Ganymede_Project_Plan](https://wiki.eclipse.org/DTP_SQLDevTools_Ganymede_Project_Plan)

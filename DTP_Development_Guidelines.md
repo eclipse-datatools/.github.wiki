@@ -24,7 +24,7 @@ Background Information
 Everyone working on DTP should read and understand the following from the EMO. Note that these areas evolve, so periodic attention to updates is necessary.
 
 *   **Eclipse IP Policies:** A very important part of Eclipse is definition and compliance with Intellectual Property (IP) policies. [Here](https://www.eclipse.org/legal/#Committers) is a good place to start reading about this area. Note that IP violations are viewed very seriously by the community, and could involve legal exposure to all involved parties.
-*   **Eclipse Development Guidelines:** Eclipse has established a set of [Development Conventions and Guidelines](http://wiki.eclipse.org/index.php/Development_Conventions_and_Guidelines) and [Development Process](http://wiki.eclipse.org/index.php/Development_Process_2006_Revision_Final). The practices expressed in these documents form a common set of expectations, especially for projects on coordinated releases (Callisto/Europa) such as DTP.
+*   **Eclipse Development Guidelines:** Eclipse has established a set of [Development Conventions and Guidelines](https://wiki.eclipse.org/index.php/Development_Conventions_and_Guidelines) and [Development Process](https://wiki.eclipse.org/index.php/Development_Process_2006_Revision_Final). The practices expressed in these documents form a common set of expectations, especially for projects on coordinated releases (Callisto/Europa) such as DTP.
 *   **Eclipse Quality Statement:** The [Eclipse Quality](https://www.eclipse.org/projects/dev_process/eclipse-quality.php) statement defines expectations for API declarations. Especially for DTP 1.0, we should pay careful attention to this area.
 
 Reoccurring Items
@@ -67,3 +67,5 @@ Non-reoccurring Items
 *   **Review API Status:** As part of a 1.0 release at eclipse.org, we are expected to make API declarations. We need to determine which subsets of DTP are ready, based on Eclipse API policies.
 *   **Back-fill Unit Tests:** Currently there is a number of plug-ins in DTP that do not have sufficient unit test coverage. Project leads should work with their teams to ensure that unit tests are added for these cases. A separate page will be created and linked here to track this item.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Development_Guidelines](https://wiki.eclipse.org/DTP_Development_Guidelines)

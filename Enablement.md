@@ -19,3 +19,5 @@ Planning
 
 Planning for DTP 1.6 ("Ganymede") is currently underway. The [Enablement project plan](./DTP_Enablement_Ganymede_Project_Plan "DTP Enablement Ganymede Project Plan") has more details.
 
+
+(Migrated from [https://wiki.eclipse.org/Enablement](https://wiki.eclipse.org/Enablement)

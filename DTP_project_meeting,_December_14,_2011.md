@@ -21,3 +21,5 @@ Minutes
 *   BTW, BIRT is planning to move to Java 6 for the Juno release as well.
 *   The Build team is generating reports regarding plugin versions that need to be updated. Linda has taken care of the Connectivity and Enablement projects. Brian P. still needs to handle the SQL Tools plugins.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_December_14,_2011](https://wiki.eclipse.org/DTP_project_meeting,_December_14,_2011)

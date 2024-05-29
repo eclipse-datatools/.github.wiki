@@ -44,3 +44,5 @@ Also, you'll want to be sure that the default compiler level is set to a 1.4 VM:
 
 The main point is, however, that DTP 1.5 code **must** be developed using a Eclipse 3.2.2 and 1.4 VM target platform.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.5_Development_Environment](https://wiki.eclipse.org/DTP_1.5_Development_Environment)

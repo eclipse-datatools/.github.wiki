@@ -20,3 +20,5 @@ Minutes
 *   Linda is improving the JDBC connection driver definition, particularly regarding the jar file handling. She is planning to put it into SR2.
 *   Our next DTP project meeting will be January 9, 2014.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_December_12,_2013](https://wiki.eclipse.org/DTP_project_meeting,_December_12,_2013)

@@ -35,3 +35,5 @@ Action Items
 *   **John:** Schedule documentation discussion meeting
     *   Update, 1/2: Meeting was held on 12/13
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_December_11,_2006](https://wiki.eclipse.org/DTP_PMC_Meeting_December_11,_2006)

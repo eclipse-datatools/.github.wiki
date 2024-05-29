@@ -21,3 +21,5 @@ Minutes
 *   Brian P. still needs to tweak the plugin versions for the SQL Dev Tools plugins, based on the report from the Build team
 *   We still need to do the "docu-ware" for the Juno release.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_January_4,_2012](https://wiki.eclipse.org/DTP_project_meeting,_January_4,_2012)

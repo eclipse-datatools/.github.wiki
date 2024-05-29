@@ -48,3 +48,5 @@ DTP Ganymede M-build and RC Dates
 
 These are determined by the Ganymede schedule and can be found [here](https://wiki.eclipse.org/Ganymede_Simultaneous_Release "Ganymede Simultaneous Release"), Milestones and Release Candidates section.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Ganymede_Build_Schedule](https://wiki.eclipse.org/DTP_Ganymede_Build_Schedule)

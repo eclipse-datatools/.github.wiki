@@ -28,3 +28,5 @@ Minutes
 *   Fitz updated the DTP metadata for 1.8.2
 *   There is a newsgroup entry regarding SQL Builder and the AS keyword; Brian P. should respond.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_October_13,_2010](https://wiki.eclipse.org/DTP_project_meeting,_October_13,_2010)

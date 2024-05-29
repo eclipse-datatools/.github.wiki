@@ -20,3 +20,5 @@ Minutes
 *   Brian is still working on the getting the DB2 enablement support updated.
 *   We will return to scrubbing the DTP defect list next time.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_October_31,_2013](https://wiki.eclipse.org/DTP_project_meeting,_October_31,_2013)

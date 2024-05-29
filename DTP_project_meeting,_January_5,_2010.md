@@ -23,3 +23,5 @@ Minutes
 *   Fitz has opened an IRC (Internet Relay Chat) channel for DTP. It's at irc.freenode.net and is called #eclipse-dtp.
 *   There has been response some response in the EclipseCon submission system regarding our proposed DTP talks, so there is a good chance they will be accepted.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_January_5,_2010](https://wiki.eclipse.org/DTP_project_meeting,_January_5,_2010)

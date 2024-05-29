@@ -20,3 +20,5 @@ Minutes
 *   We need to update the plugin versions for DTP 1.10 for the plugins that have changed. Linda will do Connectivity and Enablement. Brian will do Modelbase and SQL Dev Tools.
 *   Linda has a bug related to multi-threading of connection code. It might be a big fix, so might not be enough time to get it into DTP 1.10.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_May_9,_2012](https://wiki.eclipse.org/DTP_project_meeting,_May_9,_2012)

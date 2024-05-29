@@ -23,3 +23,5 @@ Minutes
 *   We decided to branch out 1.8 from 1.8.1 next week (first week of June)
 *   No DTP meeting next week
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_May_25,_2010](https://wiki.eclipse.org/DTP_project_meeting,_May_25,_2010)

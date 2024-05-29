@@ -67,3 +67,5 @@ Ramp-down Cycles
 
 *   Release
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_1.10.2_Schedule_and_Ramp-down_Policy](https://wiki.eclipse.org/DTP_1.10.2_Schedule_and_Ramp-down_Policy)

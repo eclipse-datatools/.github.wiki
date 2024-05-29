@@ -24,3 +24,5 @@ Notes
 *   There is a fix that Actuate would like to get into DTP. Brian said he will apply it based on a Bugzilla.
 *   Brian said he needs some help with converting the DTP build over to the CBI (Eclipse Common Build Infrastructure). The DTP builds are currently running on "auto-pilot" with the old PDE-based builds done by Actuate. Actuate is moving the BIRT builds over to CBI. Wenbin said he will contact the Actuate build team to see if they can help with the DTP build.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_meeting_with_BIRT_team,_October_24,_2014](https://wiki.eclipse.org/DTP_meeting_with_BIRT_team,_October_24,_2014)

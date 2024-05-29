@@ -28,3 +28,5 @@ Minutes
 *   Went through Connectivity bugs in the DTP bug list that were still at 1.8 milestone
 *   Linda will add the 1.9 milestone for Bugzilla
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_September_22,_2010](https://wiki.eclipse.org/DTP_project_meeting,_September_22,_2010)

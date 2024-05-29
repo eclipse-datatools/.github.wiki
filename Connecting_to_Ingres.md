@@ -38,3 +38,5 @@ Instructions for how to connect to an Ingres database using DTP inside Eclipse
 
 For more information, visit the Ingres Community Wiki here: [http://community.ingres.com/wiki/Eclipse\_DTP\_How_To](http://community.ingres.com/wiki/Eclipse_DTP_How_To)  
 
+
+(Migrated from [https://wiki.eclipse.org/Connecting_to_Ingres](https://wiki.eclipse.org/Connecting_to_Ingres)

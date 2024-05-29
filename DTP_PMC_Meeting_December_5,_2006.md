@@ -42,3 +42,5 @@ Action Items
 
 *   **John:** Schedule documentation discussion meeting
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_December_5,_2006](https://wiki.eclipse.org/DTP_PMC_Meeting_December_5,_2006)

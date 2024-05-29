@@ -27,3 +27,5 @@ DTP PMC Meeting from 2009, July through September
 *   September 22, 2009 -- No meeting held, see DTP Project Lead meeting of September 21
 *   [September 29, 2009](./DTP_PMC_Meeting_Minutes__September_29,_2009 "DTP PMC Meeting Minutes: September 29, 2009")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting_from_2009,_July_through_September](https://wiki.eclipse.org/DTP_PMC_Meeting_from_2009,_July_through_September)

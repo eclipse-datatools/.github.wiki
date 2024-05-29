@@ -21,3 +21,5 @@ Minutes
 *   We have some question about participating in the Kepler release. Unless there's a good reason to do otherwise, we will simply contribute our DTP 10.1 release as the Kepler release train release.
 *   We still need to do the Eclipse portal and DTP wiki pages setup for the Kepler release.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_August_1,_2012](https://wiki.eclipse.org/DTP_project_meeting,_August_1,_2012)

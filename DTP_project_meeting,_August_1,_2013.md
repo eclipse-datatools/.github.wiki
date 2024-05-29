@@ -23,3 +23,5 @@ that depends on the JDBC 1.5.
 
 *   Linda and Brian started a scrub of old DTP defects in Bugzilla (starting with the oldest). We made it through 157929.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_August_1,_2013](https://wiki.eclipse.org/DTP_project_meeting,_August_1,_2013)

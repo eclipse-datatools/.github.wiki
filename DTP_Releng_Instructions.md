@@ -168,3 +168,5 @@ Build Server Directory Structure
 |   /home/adb/releng.dtp/baseLocation/plugins   | where prerequisites plugins locate |
 |   /home/adb/releng.dtp/baseLocation/features   | where prerequisites features locate |
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Releng_Instructions](https://wiki.eclipse.org/DTP_Releng_Instructions)

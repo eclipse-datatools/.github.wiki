@@ -43,3 +43,5 @@ Also, you'll want to be sure that the default compiler level is set to a 1.5 VM:
 
 ![Java compiler setting.JPG](https://raw.githubusercontent.com/wiki/eclipse-datatools/.github/images/Java_compiler_setting.JPG)
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Development_Environment](https://wiki.eclipse.org/DTP_Development_Environment)

@@ -66,3 +66,5 @@ Action Items
 *   Create Wiki page for Incubator Enablement Component promotion
 *   [DTP Incubator Graduation Policy](./DTP_Incubator_Promotion_Policy "DTP Incubator Graduation Policy")
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_PMC_Meeting,_April_15,_2008](https://wiki.eclipse.org/DTP_PMC_Meeting,_April_15,_2008)

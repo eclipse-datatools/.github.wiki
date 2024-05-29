@@ -38,3 +38,5 @@ Minutes
 *   Brian P. asked Linda about whether the build team is going to move the build to the eclipse.org build server. Linda said the build team decided not to. Things are OK as they are
 *   We decided to move our meetings from Tuesday to Wednesday each week
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_September_15,_2010](https://wiki.eclipse.org/DTP_project_meeting,_September_15,_2010)

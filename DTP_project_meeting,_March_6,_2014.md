@@ -23,3 +23,5 @@ Minutes
 *   We discussed moving our platform dependency forward. We decided to move it up to 4.2.2, with EMF 2.8.2 and GEF 3.8.2.
 *   Linda is attending EclipseCon this year. Brian \*might\* be attending.
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_March_6,_2014](https://wiki.eclipse.org/DTP_project_meeting,_March_6,_2014)

@@ -110,3 +110,5 @@ Contents
 
 I think it would also be nice if we could implement an extension point wizard for the connectionProfile extension. I don't think this could be completed prior to Callisto, but think it might be something that could be provided as an "extra" for those willing to try it (i.e. an alpha version of a post-Callisto feature).</rjc>
 
+
+(Migrated from [https://wiki.eclipse.org/Connectivity_Callisto_Features](https://wiki.eclipse.org/Connectivity_Callisto_Features)

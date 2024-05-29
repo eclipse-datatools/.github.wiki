@@ -30,3 +30,5 @@ Work Items
     *   Support for Ingres ([https://bugs.eclipse.org/232925](https://bugs.eclipse.org/232925))
     *   SQL Server 2000/2005/2008 Improvements ([https://bugs.eclipse.org/250302](https://bugs.eclipse.org/250302))
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_Enablement_Galileo_Plan](https://wiki.eclipse.org/DTP_Enablement_Galileo_Plan)

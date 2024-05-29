@@ -24,3 +24,5 @@ Minutes
 *   The 1.8.1 release is ready to go
 *   We discussed whether we can add new API for 1.8.1, or do we need to wait for 1.9? We decided it's OK as long as no changes are required in existing clients
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_June_6,_2010](https://wiki.eclipse.org/DTP_project_meeting,_June_6,_2010)

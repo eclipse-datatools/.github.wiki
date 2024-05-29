@@ -24,3 +24,5 @@ Minutes
 *   Fitz asked Brian P. to respond to a news group posting from Red Hat regarding the Query Plan
 *   Fitz has updated the ramp-down plan
 
+
+(Migrated from [https://wiki.eclipse.org/DTP_project_meeting,_April_27,_2010](https://wiki.eclipse.org/DTP_project_meeting,_April_27,_2010)
